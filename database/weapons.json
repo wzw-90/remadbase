@@ -766,7 +766,7 @@
           "locationId": 9,
           "zoneCode": "-C-",
           "locationTitle": "C-3",
-          "locationName": "",
+          "locationName": "Крематорий",
           "probability": 100,
           "once": true
         }
@@ -850,7 +850,7 @@
           "locationId": 10,
           "zoneCode": "-D-",
           "locationTitle": "D-1",
-          "locationName": "",
+          "locationName": "Блок обеспечения",
           "probability": 1,
           "once": true
         },
@@ -860,7 +860,7 @@
           "locationId": 10,
           "zoneCode": "-D-",
           "locationTitle": "D-1",
-          "locationName": "",
+          "locationName": "Блок обеспечения",
           "probability": 1,
           "once": true
         }
@@ -944,7 +944,7 @@
           "locationId": 12,
           "zoneCode": "-D-",
           "locationTitle": "D-3",
-          "locationName": "",
+          "locationName": "Отопительный блок",
           "probability": 1,
           "once": true
         },
@@ -954,7 +954,7 @@
           "locationId": 12,
           "zoneCode": "-D-",
           "locationTitle": "D-3",
-          "locationName": "",
+          "locationName": "Отопительный блок",
           "probability": 1,
           "once": true
         }
@@ -1550,7 +1550,7 @@
           "locationId": 14,
           "zoneCode": "-E-",
           "locationTitle": "E-2",
-          "locationName": "",
+          "locationName": "Цокольный этаж",
           "probability": 1,
           "once": true
         }
@@ -1639,7 +1639,7 @@
           "locationId": 14,
           "zoneCode": "-E-",
           "locationTitle": "E-2",
-          "locationName": "",
+          "locationName": "Цокольный этаж",
           "probability": 1,
           "once": true
         }
@@ -2222,7 +2222,7 @@
           "locationId": 16,
           "zoneCode": "-F-",
           "locationTitle": "F-1",
-          "locationName": "",
+          "locationName": "Помещения для пыток",
           "probability": 1,
           "once": true
         }
@@ -2306,7 +2306,7 @@
           "locationId": 17,
           "zoneCode": "-F-",
           "locationTitle": "F-2",
-          "locationName": "",
+          "locationName": "Капище фанатика",
           "probability": 1,
           "once": true
         }
@@ -2395,7 +2395,7 @@
           "locationId": 18,
           "zoneCode": "-F-",
           "locationTitle": "F-3",
-          "locationName": "",
+          "locationName": "Канализация",
           "probability": 1,
           "once": true
         }
@@ -2757,7 +2757,7 @@
           "locationId": 24,
           "zoneCode": "-G-",
           "locationTitle": "G-3",
-          "locationName": "",
+          "locationName": "Парадная",
           "probability": 1,
           "once": true
         }
@@ -2841,7 +2841,7 @@
           "locationId": 27,
           "zoneCode": "-H-",
           "locationTitle": "H-3",
-          "locationName": "",
+          "locationName": "Парадная",
           "probability": 1,
           "once": true
         }
@@ -3064,7 +3064,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 1,
           "once": true
         }
@@ -3226,7 +3226,7 @@
           "locationId": 21,
           "zoneCode": "-$-",
           "locationTitle": "$-3",
-          "locationName": "",
+          "locationName": "Кошмар",
           "probability": 5,
           "once": true
         },
@@ -3236,7 +3236,7 @@
           "locationId": 21,
           "zoneCode": "-$-",
           "locationTitle": "$-3",
-          "locationName": "",
+          "locationName": "Кошмар",
           "probability": 5,
           "once": true
         }
@@ -3548,7 +3548,7 @@
           "locationId": 19,
           "zoneCode": "-$-",
           "locationTitle": "$-1",
-          "locationName": "",
+          "locationName": "Бред",
           "probability": 1,
           "once": true
         }
@@ -3637,7 +3637,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 25,
           "once": true
         }
@@ -3796,7 +3796,7 @@
           "locationId": 19,
           "zoneCode": "-$-",
           "locationTitle": "$-1",
-          "locationName": "",
+          "locationName": "Бред",
           "probability": 1,
           "once": true
         }
@@ -3885,7 +3885,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 25,
           "once": true
         }
@@ -4046,7 +4046,7 @@
           "locationId": 28,
           "zoneCode": "-I-",
           "locationTitle": "I-1",
-          "locationName": "",
+          "locationName": "переходы",
           "probability": 10,
           "once": true
         }
@@ -4135,7 +4135,7 @@
           "locationId": 29,
           "zoneCode": "-I-",
           "locationTitle": "I-3",
-          "locationName": "",
+          "locationName": "катакомбы",
           "probability": 10,
           "once": true
         }
@@ -4224,7 +4224,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 1,
           "once": true
         }
@@ -4313,7 +4313,7 @@
           "locationId": 29,
           "zoneCode": "-I-",
           "locationTitle": "I-3",
-          "locationName": "",
+          "locationName": "катакомбы",
           "probability": 10,
           "once": true
         }
@@ -4851,7 +4851,7 @@
           "locationId": 33,
           "zoneCode": "-J-",
           "locationTitle": "J-3",
-          "locationName": "",
+          "locationName": "Мертвецкая долина",
           "probability": 3,
           "once": true
         }
@@ -5012,7 +5012,7 @@
           "locationId": 34,
           "zoneCode": "-K-",
           "locationTitle": "K-1",
-          "locationName": "",
+          "locationName": "Запечатанное хранилище",
           "probability": 3,
           "once": true
         }
@@ -5313,7 +5313,7 @@
           "locationId": 36,
           "zoneCode": "-K-",
           "locationTitle": "K-3",
-          "locationName": "",
+          "locationName": "Камера гелертера",
           "probability": 3,
           "once": true
         }
@@ -5715,7 +5715,7 @@
           "locationId": 38,
           "zoneCode": "-L-",
           "locationTitle": "L-2",
-          "locationName": "",
+          "locationName": "Секретные застенки",
           "probability": 1,
           "once": true
         },
@@ -5725,7 +5725,7 @@
           "locationId": 38,
           "zoneCode": "-L-",
           "locationTitle": "L-2",
-          "locationName": "",
+          "locationName": "Секретные застенки",
           "probability": 1,
           "once": true
         }
@@ -5819,7 +5819,7 @@
           "locationId": 39,
           "zoneCode": "-L-",
           "locationTitle": "L-3",
-          "locationName": "",
+          "locationName": "Покои хирурга",
           "probability": 1,
           "once": true
         },
@@ -5829,7 +5829,7 @@
           "locationId": 39,
           "zoneCode": "-L-",
           "locationTitle": "L-3",
-          "locationName": "",
+          "locationName": "Покои хирурга",
           "probability": 1,
           "once": true
         }
@@ -6421,7 +6421,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 1,
           "once": true
         }
@@ -6515,7 +6515,7 @@
           "locationId": 44,
           "zoneCode": "-N-",
           "locationTitle": "N-2",
-          "locationName": "",
+          "locationName": "Другие закоулки нашей больницы",
           "probability": 0.1,
           "once": true
         }
@@ -6609,7 +6609,7 @@
           "locationId": 45,
           "zoneCode": "-N-",
           "locationTitle": "N-3",
-          "locationName": "",
+          "locationName": "Другие закоулки нашей больницы",
           "probability": 0.1,
           "once": true
         },
@@ -6619,7 +6619,7 @@
           "locationId": 45,
           "zoneCode": "-N-",
           "locationTitle": "N-3",
-          "locationName": "",
+          "locationName": "Другие закоулки нашей больницы",
           "probability": 0.1,
           "once": true
         }
@@ -6713,7 +6713,7 @@
           "locationId": 45,
           "zoneCode": "-N-",
           "locationTitle": "N-3",
-          "locationName": "",
+          "locationName": "Другие закоулки нашей больницы",
           "probability": 0.001,
           "once": true
         }
@@ -7192,7 +7192,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 1.5,
           "once": true
         }
@@ -7286,7 +7286,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 1.5,
           "once": true
         }
@@ -7380,7 +7380,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 1.5,
           "once": true
         }
@@ -7474,7 +7474,7 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "",
+          "locationName": "Ужас",
           "probability": 1.5,
           "once": true
         }
@@ -7568,7 +7568,7 @@
           "locationId": 47,
           "zoneCode": "-O-",
           "locationTitle": "O-2",
-          "locationName": "",
+          "locationName": "Подземелье чистой ярости",
           "probability": 0.01,
           "once": true
         }
@@ -7662,7 +7662,7 @@
           "locationId": 47,
           "zoneCode": "-O-",
           "locationTitle": "O-2",
-          "locationName": "",
+          "locationName": "Подземелье чистой ярости",
           "probability": 0.01,
           "once": true
         }
@@ -7756,7 +7756,7 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "",
+          "locationName": "Подземелье чистой ярости",
           "probability": 0.01,
           "once": true
         }
@@ -7850,7 +7850,7 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "",
+          "locationName": "Подземелье чистой ярости",
           "probability": 0.01,
           "once": true
         }
@@ -7944,7 +7944,7 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "",
+          "locationName": "Подземелье чистой ярости",
           "probability": 0.01,
           "once": true
         }
@@ -8038,7 +8038,7 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "",
+          "locationName": "Подземелье чистой ярости",
           "probability": 0.01,
           "once": true
         }

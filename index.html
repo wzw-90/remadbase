@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-t1lhcgF834KUXcm6E6O0DbM9QPG9azul+sb4qGF7AHQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-x4Tf+h6TmPJnWfdwSJCUKCBgVARL60BuYI3RzSuWCUg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2871,22 +2871,27 @@
       return room.showInMarket ? 'Бесплатно' : 'Не продается';
     }
 
-    function formatRoomBaseStats(room) {
-      const stats = room.baseStats || [];
-      if (stats.length === 0) return '';
-      return stats.map(stat => `+${Number(stat.count).toLocaleString('ru-RU')} ${getStatLabel(stat.name)}`).join(', ');
-    }
+    function formatRoomStats(room) {
+      const stats = new Map();
+      const addStat = (name, count) => {
+        const value = Number(count);
+        if (!(value > 0)) return;
+        const definition = getStatDefinition(name);
+        const key = definition ? definition.key : name;
+        if (!stats.has(key)) stats.set(key, { name, count: value });
+      };
 
-    function formatRoomBonuses(room) {
-      return Object.entries(room.bonus || {})
-        .filter(([, count]) => Number(count) > 0)
-        .map(([name, count]) => `+${Number(count).toLocaleString('ru-RU')} ${getStatLabel(name)}`)
+      (room.baseStats || []).forEach(stat => addStat(stat.name, stat.count));
+      Object.entries(room.bonus || {}).forEach(([name, count]) => addStat(name, count));
+
+      return [...stats.values()]
+        .map(stat => `+${stat.count.toLocaleString('ru-RU')} ${getStatLabel(stat.name)}`)
         .join(', ');
     }
 
     function renderRoomCard(room) {
       const bosses = (room.sources && room.sources.bosses) || [];
-      const stats = formatRoomBaseStats(room) || formatRoomBonuses(room) || 'Без бонусов';
+      const stats = formatRoomStats(room) || 'Без бонусов';
       const badgeSource = bosses.length > 0
         ? `<span style="font-size:0.68rem;color:var(--accent-blue);background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.3);padding:1px 5px;border-radius:2px;" title="${escapeHtml(bosses.map(boss => boss.bossTitle).join(', '))}">🏥 ${bosses.length === 1 ? 'Босс' : 'Боссы'}</span>`
         : room.showInMarket
@@ -2902,9 +2907,9 @@
                 <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${escapeHtml(room.title)}">${escapeHtml(room.title)}</span>
                 ${badgeSource}
               </div>
-              <div style="font-size:0.75rem;color:var(--accent-green);font-weight:700;display:flex;align-items:center;gap:0.35rem;margin-top:2px;">
-                <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(stats)}</span>
-                <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;margin-left:auto;">#${room.id}</span>
+              <div style="font-size:0.75rem;color:var(--accent-green);font-weight:700;display:flex;align-items:flex-start;gap:0.35rem;margin-top:2px;">
+                <span style="flex:1;min-width:0;line-height:1.3;white-space:normal;overflow-wrap:anywhere;">${escapeHtml(stats)}</span>
+                <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;margin-left:auto;flex-shrink:0;">#${room.id}</span>
               </div>
             </div>
           </div>
@@ -2921,16 +2926,6 @@
       const fallbackTitle = String(drop.title || '').replace(/^Доступ:\s*/, '').replace(/^Палата\s*/, '');
       const title = room ? room.title : fallbackTitle || `Палата #${drop.id}`;
       return `<a href="#" class="drop-link" data-action="open-room" data-id="${escapeHtml(drop.id)}" data-from-boss="${escapeHtml(fromBossId)}" title="Открыть карточку палаты: ${escapeHtml(title)}">${escapeHtml(title)}</a>`;
-    }
-
-    function renderRoomRequirement(requirement, rooms) {
-      if (requirement.type !== 'room') {
-        return escapeHtml(`${requirement.type || 'Требование'} #${requirement.id ?? ''}`);
-      }
-      const room = rooms.find(item => item.id === requirement.id);
-      const title = room ? room.title : `Палата #${requirement.id}`;
-      const place = requirement.place != null ? ` (место ${escapeHtml(requirement.place)})` : '';
-      return `<a href="#" class="drop-link" data-action="open-room" data-id="${escapeHtml(requirement.id)}" title="Открыть карточку требуемой палаты">${escapeHtml(title)} #${escapeHtml(requirement.id)}</a>${place}`;
     }
 
     const BOSS_REWARD_DEFINITIONS = [
@@ -3009,9 +3004,13 @@
       return optimizer.objectiveStats || [];
     }
 
-    function getStatLabel(name) {
+    function getStatDefinition(name) {
       const contract = getStatContract();
-      const stat = contract[name] || Object.values(contract).find(item => item.key === name);
+      return contract[name] || Object.values(contract).find(item => item.key === name);
+    }
+
+    function getStatLabel(name) {
+      const stat = getStatDefinition(name);
       return stat ? stat.label : name;
     }
 
@@ -6187,9 +6186,7 @@
       if (!room) return;
 
       const bosses = (room.sources && room.sources.bosses) || [];
-      const baseStats = formatRoomBaseStats(room);
-      const bonuses = formatRoomBonuses(room);
-      const requirements = (room.requiresAccess || []).map(item => renderRoomRequirement(item, rooms)).join(', ');
+      const stats = formatRoomStats(room);
       const boss = fromBossId ? data.bosses.find(item => item.id === fromBossId) : null;
       const backBtnHtml = boss ? `
         <div style="margin-bottom:0.75rem;">
@@ -6230,9 +6227,7 @@
           <div style="font-size:0.74rem;color:var(--text-muted);margin-top:2px;">Идентификатор в базе: #${room.id}</div>
         </div>
         <table class="modal-table">
-          <tr><th>Характеристики</th><td>${baseStats ? `<span style="color:var(--accent-green);font-weight:700;">${escapeHtml(baseStats)}</span>` : '<span style="color:var(--text-muted);">Нет</span>'}</td></tr>
-          <tr><th>Бонус комнаты</th><td>${bonuses ? `<span style="color:var(--accent-green);font-weight:700;">${escapeHtml(bonuses)}</span>` : '<span style="color:var(--text-muted);">Нет</span>'}</td></tr>
-          <tr><th>Требования</th><td>${requirements || 'Нет'}</td></tr>
+          <tr><th>Характеристики</th><td>${stats ? `<span style="color:var(--accent-green);font-weight:700;">${escapeHtml(stats)}</span>` : '<span style="color:var(--text-muted);">Нет</span>'}</td></tr>
           <tr><th>Цена в игре</th><td style="color:var(--accent-gold);font-weight:600;">${escapeHtml(formatRoomPrice(room))}</td></tr>
           <tr><th>В магазине игры</th><td>${room.showInMarket ? 'Да' : 'Нет'}</td></tr>
         </table>
