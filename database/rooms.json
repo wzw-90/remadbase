@@ -1,0 +1,2922 @@
+[
+  {
+    "id": 1,
+    "title": "Палата",
+    "image": "images/rooms/room-1.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/afa9f9cd640404611a3f28a3db826a1c0b3ba1eaf141ddb85c65fe0a90191d8f.webp",
+    "imageSha256": "afa9f9cd640404611a3f28a3db826a1c0b3ba1eaf141ddb85c65fe0a90191d8f",
+    "sourceSha256": "cbf4df8809ff56afea4645a0f65042ffe1a1a5f1616b1a0fca536a668bf2d0b6",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 1500,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "requiresAccess": [],
+    "bonus": {
+      "aggression": 0,
+      "madness": 0
+    },
+    "baseStats": [],
+    "showInMarket": false,
+    "sources": {
+      "bosses": []
+    }
+  },
+  {
+    "id": 2,
+    "title": "Смотровая",
+    "image": "images/rooms/room-2.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/d8f0daec7785edb2f9b4750e85b71ace480540217fc0c6c9e24d71684a6415e5.webp",
+    "imageSha256": "d8f0daec7785edb2f9b4750e85b71ace480540217fc0c6c9e24d71684a6415e5",
+    "sourceSha256": "2b8b31c3821f6bcc1412be609b2b9948b09e026d1e0651403ec26728df9bc7aa",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 2,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 1,
+          "bossTitle": "Амалия Банши",
+          "probability": 100
+        },
+        {
+          "bossId": 9,
+          "bossTitle": "Генри Литен",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "title": "Игровая комната",
+    "image": "images/rooms/room-3.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/df0d100e8191380e46df436f18389d68735439a702061108f8e7f628a924bdaf.webp",
+    "imageSha256": "df0d100e8191380e46df436f18389d68735439a702061108f8e7f628a924bdaf",
+    "sourceSha256": "87af8a629792778d9cb21339a15715926cdcdcddd5df94e340926852f5675b72",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 3,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 2,
+          "bossTitle": "\"Малыш\" Джон",
+          "probability": 10
+        },
+        {
+          "bossId": 6,
+          "bossTitle": "Крошка \"Сью\"",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "title": "Камера",
+    "image": "images/rooms/room-4.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/da162e347e3d215da26f8854dae0ec72e042165d9092c1f6fcdbd5eaccb3aa25.webp",
+    "imageSha256": "da162e347e3d215da26f8854dae0ec72e042165d9092c1f6fcdbd5eaccb3aa25",
+    "sourceSha256": "3088d540423d66f9aa087dfc279a21f1fa1842005b809e2220863f13e7fc3ed9",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 4,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 11,
+          "bossTitle": "Олаф Слатер",
+          "probability": 0.1
+        },
+        {
+          "bossId": 12,
+          "bossTitle": "Сестра Каролайн",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "title": "Изолятор",
+    "image": "images/rooms/room-5.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/7b48982ae2b5c737fdcdd9979831f376c043edfab1131405d9ae381778c76c65.webp",
+    "imageSha256": "7b48982ae2b5c737fdcdd9979831f376c043edfab1131405d9ae381778c76c65",
+    "sourceSha256": "ca070197ac8531cde9e1d7c6fe2e7893f8a354dee3bac55143942d49d9b337be",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 5,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 8,
+          "bossTitle": "Дорин Гамбринто",
+          "probability": 1
+        },
+        {
+          "bossId": 10,
+          "bossTitle": "Бруно Цугенкноф",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "title": "Кабинет",
+    "image": "images/rooms/room-6.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/af2796127faf4d4102c0ea765fb570c1644db2f079d8469beb20c9abed3880d2.webp",
+    "imageSha256": "af2796127faf4d4102c0ea765fb570c1644db2f079d8469beb20c9abed3880d2",
+    "sourceSha256": "2aa40a962c15d4768a4f5abbf141496f3688ab0d1bb1cd9850b4988dc3c46d55",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 6,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 4,
+          "bossTitle": "Аксель Шварценштайн",
+          "probability": 10
+        },
+        {
+          "bossId": 5,
+          "bossTitle": "Агнет \"Балерина\"",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "title": "Пост",
+    "image": "images/rooms/room-7.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/81d9918241d8503b0d1387b9f1b1150b5006d893a33e364d1eb0fc3f54125dda.webp",
+    "imageSha256": "81d9918241d8503b0d1387b9f1b1150b5006d893a33e364d1eb0fc3f54125dda",
+    "sourceSha256": "fab66c16fc15e2ffd35a5b5cb238e8a1dfa5de5c7feedaeaabdf25e17989c66d",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 7,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 3,
+          "bossTitle": "Охранник Манфред",
+          "probability": 10
+        },
+        {
+          "bossId": 7,
+          "bossTitle": "Руди \"Аналитик\"",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "title": "Коридор",
+    "image": "images/rooms/room-8.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/2228b9af5e19f6361a287e41ce07924c84f9d59681b0c4879b99d10685bdea4c.webp",
+    "imageSha256": "2228b9af5e19f6361a287e41ce07924c84f9d59681b0c4879b99d10685bdea4c",
+    "sourceSha256": "9f351366f07cb27afe28072d89131da21a7452408e94b63c9d94b5fab7e081d3",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": []
+    }
+  },
+  {
+    "id": 9,
+    "title": "Туалет",
+    "image": "images/rooms/room-9.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/813d2ce210cb19eb766a9ea8157fb9a9e9d518731afb5efbcd96278506f0dce8.webp",
+    "imageSha256": "813d2ce210cb19eb766a9ea8157fb9a9e9d518731afb5efbcd96278506f0dce8",
+    "sourceSha256": "752c3f2f10355aa5d55307f2bec280556e1cd60deb7e0fd4ba5e8b7482161060",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": []
+    }
+  },
+  {
+    "id": 10,
+    "title": "Комната архивов",
+    "image": "images/rooms/room-10.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/3fae5cdb73c3448693f1aaedcdfbaabeb2b70ded1a39f91a0f913d74a5b33d9e.webp",
+    "imageSha256": "3fae5cdb73c3448693f1aaedcdfbaabeb2b70ded1a39f91a0f913d74a5b33d9e",
+    "sourceSha256": "51dd2548378f973fed85ca6c91a7b9bc27ee03b45de05a6e696ee1b9314eefa1",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 10,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 27,
+          "bossTitle": "Гордон Кирбероуз",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "title": "Морг",
+    "image": "images/rooms/room-11.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/6a1af5b3f9beaa525cd71738b39055a825f9f08b3f553c532d252cb804f0d14b.webp",
+    "imageSha256": "6a1af5b3f9beaa525cd71738b39055a825f9f08b3f553c532d252cb804f0d14b",
+    "sourceSha256": "bc8d7f27149f0c6971a13c27b8d8729a8714bc957210184b9b8a1da8819ea392",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 11,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 19,
+          "bossTitle": "Броуди Кавальери",
+          "probability": 1
+        },
+        {
+          "bossId": 20,
+          "bossTitle": "Франческа Де ла Пизани",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "title": "Крематорий",
+    "image": "images/rooms/room-12.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/b6ddcd32099cede85e752858bc67dce8f7512d631df6fddb66edfcaae5d3777a.webp",
+    "imageSha256": "b6ddcd32099cede85e752858bc67dce8f7512d631df6fddb66edfcaae5d3777a",
+    "sourceSha256": "0f0bbaccd6859f2344450dbca3310e6c5000e63a1881ed1b8d0a3cf9823a7e02",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 12,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 26,
+          "bossTitle": "Элайза Картер",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "title": "Морозилка",
+    "image": "images/rooms/room-13.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/fb6d4d600665b5062c078173c38e1627589c3da0adc8bacbae8064fbf39bd8c1.webp",
+    "imageSha256": "fb6d4d600665b5062c078173c38e1627589c3da0adc8bacbae8064fbf39bd8c1",
+    "sourceSha256": "92aec72a79927679568015a35132ce88474a238919bd3fd0f54dadd6cad64185",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 13,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 29,
+          "bossTitle": "Cнежище",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "title": "Прачечная",
+    "image": "images/rooms/room-14.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/8b4cd8cdd8bb6ceb9aa2f387f27e7bfb7836b75d2678ac35ada150b967b38356.webp",
+    "imageSha256": "8b4cd8cdd8bb6ceb9aa2f387f27e7bfb7836b75d2678ac35ada150b967b38356",
+    "sourceSha256": "a9709c3e1e9345bc28972195052d2fa4347dba0474b2f80278b8c772d01c77b7",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 14,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 21,
+          "bossTitle": "Стефан и Ганс Крейг",
+          "probability": 1
+        },
+        {
+          "bossId": 22,
+          "bossTitle": "Вальтер Шпинне",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "title": "Живые стены",
+    "image": "images/rooms/room-15.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/1e50efb949fda40e0cf68e07dd59091222b7b01af9e11e8bfbc18716b4465259.webp",
+    "imageSha256": "1e50efb949fda40e0cf68e07dd59091222b7b01af9e11e8bfbc18716b4465259",
+    "sourceSha256": "91b8ff0be5ba05f12e131b39372d4137b31bb5760648c6dc6f469dcd9f7eccda",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 15,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 14,
+          "bossTitle": "Геррод и Герда",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "title": "Бойлерная",
+    "image": "images/rooms/room-16.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/50f7b15f07449fb42189c929316eb991e7c222438365b68d2682730af961513d.webp",
+    "imageSha256": "50f7b15f07449fb42189c929316eb991e7c222438365b68d2682730af961513d",
+    "sourceSha256": "21a720c6efc2809db8082b8cf07c330af396e37c6558a75b3111b75b1599a03a",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 16,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 30,
+          "bossTitle": "Аделаида Шальца",
+          "probability": 1
+        },
+        {
+          "bossId": 31,
+          "bossTitle": "Хуго Ван Дер Вейден",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "title": "Лаборатория",
+    "image": "images/rooms/room-17.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/c5bf2db5ce0dbc646f6dc4e8123297b175647a187b54b45caedd26cfa7baea68.webp",
+    "imageSha256": "c5bf2db5ce0dbc646f6dc4e8123297b175647a187b54b45caedd26cfa7baea68",
+    "sourceSha256": "d1262174077403b5822981a8dd8163acae31b3b6f539fdc022808cfcfbd7f961",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 17,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 23,
+          "bossTitle": "Иероним Георг фон Риттер",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "title": "Пыточная",
+    "image": "images/rooms/room-18.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/043f19de7f01e7b3fb7b729afff0fad749a6d0f8bbd6a52e09b4870a9fbcee2c.webp",
+    "imageSha256": "043f19de7f01e7b3fb7b729afff0fad749a6d0f8bbd6a52e09b4870a9fbcee2c",
+    "sourceSha256": "c1e741f14f5068003b1393f233e1fc5a9a5da052c27639f7bdb9d99bbc8145c9",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 18,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 15,
+          "bossTitle": "Отто Магнус Иверман",
+          "probability": 1
+        },
+        {
+          "bossId": 16,
+          "bossTitle": "Карл Магнус Иверман",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "title": "Операционная",
+    "image": "images/rooms/room-19.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/98a8171c44af7c7b778f02f766046eea8df56f4d9f0a29796f77e55d0d6a28d0.webp",
+    "imageSha256": "98a8171c44af7c7b778f02f766046eea8df56f4d9f0a29796f77e55d0d6a28d0",
+    "sourceSha256": "4b85fcc934e7787f7f0b88f184fe6f8178d6ab7f5d730cdea8e118fed16223b8",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 19,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 17,
+          "bossTitle": "Кибер-адъюнкт v.3.5",
+          "probability": 1
+        },
+        {
+          "bossId": 18,
+          "bossTitle": "Профессор Г. Буркхардт",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "title": "Оранжерея",
+    "image": "images/rooms/room-20.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/ba891964e3179993888365ff165debef8827d63a72f05944c6ad3782a49dc77c.webp",
+    "imageSha256": "ba891964e3179993888365ff165debef8827d63a72f05944c6ad3782a49dc77c",
+    "sourceSha256": "853715a680c71cf70fec6ac8daec6f0fb15132f7950757e6bdf97eaa825bf8b9",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 20,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 32,
+          "bossTitle": "Делириум",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "title": "Газовые камеры",
+    "image": "images/rooms/room-21.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/6b1135b5ca26f4fc90d868c8016e9795d08bfd36e47907746aaccff925c20e66.webp",
+    "imageSha256": "6b1135b5ca26f4fc90d868c8016e9795d08bfd36e47907746aaccff925c20e66",
+    "sourceSha256": "a69b8fd2e342d213117fbe6a788a0b9855d9eb5c14aa4c09b4680b3f63425e3c",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 21,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 33,
+          "bossTitle": "Вий",
+          "probability": 1
+        },
+        {
+          "bossId": 34,
+          "bossTitle": "Директориус",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "title": "Капище",
+    "image": "images/rooms/room-22.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/83f6c772059c55085e0ac894012217b2ac88376f4af9ef6697669ccecfb7f0ea.webp",
+    "imageSha256": "83f6c772059c55085e0ac894012217b2ac88376f4af9ef6697669ccecfb7f0ea",
+    "sourceSha256": "b17603bc5e025373586d50d1a95097b3784807685ad931e39f7d8674da3fe0c4",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 22,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 35,
+          "bossTitle": "Экзекутор ",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "title": "Коллектор",
+    "image": "images/rooms/room-23.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/a76beb0b1614bd8137a06a9818c091ca15cd56167eed37666880192f1de7f327.webp",
+    "imageSha256": "a76beb0b1614bd8137a06a9818c091ca15cd56167eed37666880192f1de7f327",
+    "sourceSha256": "825d7400fea6d71dcda52c24c586d022c3a255793c089e270f4322f68a1a5efe",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 23,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 37,
+          "bossTitle": "Нерожденные",
+          "probability": 1
+        },
+        {
+          "bossId": 38,
+          "bossTitle": "Оно",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "title": "Катакомбы",
+    "image": "images/rooms/room-24.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/0c8159cc4b99017cff8ed64d8296c10d1005c8b226050d24740ad4ae76c960ca.webp",
+    "imageSha256": "0c8159cc4b99017cff8ed64d8296c10d1005c8b226050d24740ad4ae76c960ca",
+    "sourceSha256": "9aff053731fb4b0a4304c343811d7af14ba05d8cbc6140ec2c9cf79606d74cea",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 24,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 41,
+          "bossTitle": "Древний",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "title": "Подвал",
+    "image": "images/rooms/room-25.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/59345ec3b3896ccac3f76accc5ab08041a766eff144bc2c6e9e80f5b955b610a.webp",
+    "imageSha256": "59345ec3b3896ccac3f76accc5ab08041a766eff144bc2c6e9e80f5b955b610a",
+    "sourceSha256": "d772a1462413f487d0147a5d815ed3c6a044b91e15a0069e7c59c8b790b7a22b",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 25,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 43,
+          "bossTitle": "Курильщица",
+          "probability": 1
+        },
+        {
+          "bossId": 44,
+          "bossTitle": "Кентавр",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "title": "Темная аллея",
+    "image": "images/rooms/room-26.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/95668757c42f1b862f3a58e5b797340477f0bc8f13b160ca7af79dd59c76d542.webp",
+    "imageSha256": "95668757c42f1b862f3a58e5b797340477f0bc8f13b160ca7af79dd59c76d542",
+    "sourceSha256": "34697a8f639c71ff201a4119f1a7b1d6e8e1047871be3430b1be04ff50fca2db",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 26,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 45,
+          "bossTitle": "Утопленный",
+          "probability": 1
+        },
+        {
+          "bossId": 46,
+          "bossTitle": "Лоботом",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "title": "Парадная",
+    "image": "images/rooms/room-27.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/70ca6ff8bbbfc2f8cc1d466c7662b5d52888c30eede1d74d9ad447d935a02941.webp",
+    "imageSha256": "70ca6ff8bbbfc2f8cc1d466c7662b5d52888c30eede1d74d9ad447d935a02941",
+    "sourceSha256": "262a6fc3f5ac0093327ca5be483cac60a31083e4f3979d4dfed349ab14105417",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 27,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 47,
+          "bossTitle": "Упырь",
+          "probability": 1
+        },
+        {
+          "bossId": 48,
+          "bossTitle": "Привратник",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "title": "Паучьи угодья",
+    "image": "images/rooms/room-28.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/8feefa44292c10db469e1d57bd8af7b93a803fc4df652ad995602da2268a87e2.webp",
+    "imageSha256": "8feefa44292c10db469e1d57bd8af7b93a803fc4df652ad995602da2268a87e2",
+    "sourceSha256": "53299eef0c88a1cf46a1a16fa521387eef7d2fc4ffe1ee11d78224f613ccccfc",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 28,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 49,
+          "bossTitle": "Матка",
+          "probability": 1
+        },
+        {
+          "bossId": 50,
+          "bossTitle": "Шаман",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 29,
+    "title": "Место суицида",
+    "image": "images/rooms/room-29.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/7d05cd2f4770fc7e219d1b444c072e36c2db849d235bd660f5b6e8cca93b0ef7.webp",
+    "imageSha256": "7d05cd2f4770fc7e219d1b444c072e36c2db849d235bd660f5b6e8cca93b0ef7",
+    "sourceSha256": "3bbdb34307578751ac2db529528880e8a4ee4c89297f90f915e614658c447349",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 29,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 51,
+          "bossTitle": "Вектор",
+          "probability": 1
+        },
+        {
+          "bossId": 52,
+          "bossTitle": "Самсон",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 30,
+    "title": "Красный угол",
+    "image": "images/rooms/room-30.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/7a33bc1d8f526eddae1f229c631c00281c368e72809af3e4a41d3d7cbe0da9c4.webp",
+    "imageSha256": "7a33bc1d8f526eddae1f229c631c00281c368e72809af3e4a41d3d7cbe0da9c4",
+    "sourceSha256": "eccb4589d547e16b58e694b087e63a47bf9b13fdca2651bd8cc522977d62fa6c",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 30,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 53,
+          "bossTitle": "Безликая",
+          "probability": 1
+        },
+        {
+          "bossId": 54,
+          "bossTitle": "Кровожадный Али",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 31,
+    "title": "Кладбище",
+    "image": "images/rooms/room-31.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/82685382357077d6a53a2df912d315e335a5e9ed5b4ec0a34c57327f4a25f042.webp",
+    "imageSha256": "82685382357077d6a53a2df912d315e335a5e9ed5b4ec0a34c57327f4a25f042",
+    "sourceSha256": "5e386a0e7d59131e0f02674fa57abd38aa2c6a376d38f00cb6ae172463d64893",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 31,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 55,
+          "bossTitle": "Носферату",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 32,
+    "title": "Церковная зала",
+    "image": "images/rooms/room-32.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/bf7d1a32bccd7ab454020e633350e9df445fe92e246808bff764dcf2ee0e5bea.webp",
+    "imageSha256": "bf7d1a32bccd7ab454020e633350e9df445fe92e246808bff764dcf2ee0e5bea",
+    "sourceSha256": "aa8a41bf9ca81c3c2f04e35f3cf0a6b3158db46e6f7402fa033d82810809362c",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 32,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 66,
+          "bossTitle": "Падший",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 33,
+    "title": "Карцер",
+    "image": "images/rooms/room-33.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/b2a9a80b2067c60a1eb8e028fd2a65cb496a04ecd79e68b5064e714cb51c7275.webp",
+    "imageSha256": "b2a9a80b2067c60a1eb8e028fd2a65cb496a04ecd79e68b5064e714cb51c7275",
+    "sourceSha256": "52d94ce944e6b6a0501240db07c6d78c801d9420a8d827787f087e7b76848714",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 33,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 15,
+      "madness": 15
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 15
+      },
+      {
+        "name": "skill2",
+        "count": 15
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 58,
+          "bossTitle": "Серый программист",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 34,
+    "title": "Переход",
+    "image": "images/rooms/room-34.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/1e0cad2136ee33744d71c54c13a4b550e710624d7bece8c8792f3f0f8df043ac.webp",
+    "imageSha256": "1e0cad2136ee33744d71c54c13a4b550e710624d7bece8c8792f3f0f8df043ac",
+    "sourceSha256": "3790012a0d6284232e64e68ceb1c37fa1f5fdfba703884f1c83b1ca2ad04952d",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 34,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": true,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 65,
+          "bossTitle": "Уборщик",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 35,
+    "title": "Лифтовая",
+    "image": "images/rooms/room-35.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/d1a21b634f45f8daae2ec5483d3da897c0ce8bd2bc6b2951746303df6b113202.webp",
+    "imageSha256": "d1a21b634f45f8daae2ec5483d3da897c0ce8bd2bc6b2951746303df6b113202",
+    "sourceSha256": "f1c6be9d391bc34cc718292ddb375805a1a42b2c15ea9a92e63f321848ea660e",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 35,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": true,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 63,
+          "bossTitle": "Весельчаки",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 36,
+    "title": "Катакомбы",
+    "image": "images/rooms/room-36.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/8951acb9ec91f0bd68a20a45abfc8b92912b1d65416eacd2dd61caf7b8669528.webp",
+    "imageSha256": "8951acb9ec91f0bd68a20a45abfc8b92912b1d65416eacd2dd61caf7b8669528",
+    "sourceSha256": "0b4d09d9431024c7a6e79b820816932a8424dc3cb39288398c955166099ad7da",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 36,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": true,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 60,
+          "bossTitle": "Гамбит",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 37,
+    "title": "Проклятая роща",
+    "image": "images/rooms/room-37.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/4880cad7ef43de6cbe0d611344446b350ec340471f4881698f25cd1d97a68522.webp",
+    "imageSha256": "4880cad7ef43de6cbe0d611344446b350ec340471f4881698f25cd1d97a68522",
+    "sourceSha256": "5f5d065b301ee686fcbbe86b2ef77f4aa95743723bb7d2e50c37856b29a20c82",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 37,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 68,
+          "bossTitle": "Мейнхард Рёхингер",
+          "probability": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": 38,
+    "title": "Тайная обитель",
+    "image": "images/rooms/room-38.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/71d308e4366973156f0885efecf72458a78f98a1fcd95386cbe0eedd867b4f8b.webp",
+    "imageSha256": "71d308e4366973156f0885efecf72458a78f98a1fcd95386cbe0eedd867b4f8b",
+    "sourceSha256": "a5accb04e884925f644b77cd1745c55ba55e4cc230341f0febe02f3aacf411f7",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 38,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 70,
+          "bossTitle": "Эо Арахнон",
+          "probability": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": 39,
+    "title": "Мертвецкая долина",
+    "image": "images/rooms/room-39.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/c80e8e074995dd79b42b73b22f2c50372eeb155b575fab20ed1364dccb2e8274.webp",
+    "imageSha256": "c80e8e074995dd79b42b73b22f2c50372eeb155b575fab20ed1364dccb2e8274",
+    "sourceSha256": "36092cd702bd14a139050970c7ae4029f6c55c4c0970b622684522d761f98d49",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 39,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 71,
+          "bossTitle": "Морриган",
+          "probability": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": 40,
+    "title": "Запечатанное хранилище",
+    "image": "images/rooms/room-40.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/1d5f98604ea75fbcd4d249625356540d7d9ed64f070263b5bdfc4e2652b5ac38.webp",
+    "imageSha256": "1d5f98604ea75fbcd4d249625356540d7d9ed64f070263b5bdfc4e2652b5ac38",
+    "sourceSha256": "6e826e7fa13493ae8b667bb48eec046a246af82896ad0fb87e50c8ed8c6ecf91",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 40,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      },
+      {
+        "name": "skill3",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 74,
+          "bossTitle": "Ланзо Краузе",
+          "probability": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": 41,
+    "title": "Потайная траншея",
+    "image": "images/rooms/room-41.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/32237c1a10a6adbf64a34af9416f567574592b65f04c8b8f7e5d38b4b6d29903.webp",
+    "imageSha256": "32237c1a10a6adbf64a34af9416f567574592b65f04c8b8f7e5d38b4b6d29903",
+    "sourceSha256": "3aaeb538155b4d1c7155189b0ef25c09ca0e31c332490166d6ceb2c833841064",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 41,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      },
+      {
+        "name": "skill3",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 76,
+          "bossTitle": "Колосс",
+          "probability": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": 42,
+    "title": "Камера профессора",
+    "image": "images/rooms/room-42.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/2bd12f73293676043a6f37e7a9436c1259613a70c8102fac19785991ff2b367f.webp",
+    "imageSha256": "2bd12f73293676043a6f37e7a9436c1259613a70c8102fac19785991ff2b367f",
+    "sourceSha256": "8f23369c8e366751b20d0993bd2e96180256beea26a4d8b9b8f225a40c75b388",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 42,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      },
+      {
+        "name": "skill3",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 78,
+          "bossTitle": "Руперт Мюлленгейм Готтлос",
+          "probability": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": 43,
+    "title": "Дебри",
+    "image": "images/rooms/room-43.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/feb0d4504469e7ba9e20f4b25d1d40bbdb04671c0e6e273aa17233d64d722524.webp",
+    "imageSha256": "feb0d4504469e7ba9e20f4b25d1d40bbdb04671c0e6e273aa17233d64d722524",
+    "sourceSha256": "46e5d045ee3e04e0fbf52f830fdfa032ee734e539dd9593d1c4cfdb64c906d0a",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 43,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 10,
+      "madness": 10
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 10
+      },
+      {
+        "name": "skill2",
+        "count": 10
+      },
+      {
+        "name": "skill3",
+        "count": 10
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 42,
+          "bossTitle": "Беовульф",
+          "probability": 10
+        }
+      ]
+    }
+  },
+  {
+    "id": 44,
+    "title": "Сокровищница",
+    "image": "images/rooms/room-44.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/52fc47bf5703ff35f69d89a45ae62233af64d4b5c451313ebf2f20dec030aeaa.webp",
+    "imageSha256": "52fc47bf5703ff35f69d89a45ae62233af64d4b5c451313ebf2f20dec030aeaa",
+    "sourceSha256": "d48c02cd47bcfe82899a8fd4fc8aee7f0a5f6e637831d08b7dc2eea7de626067",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 44,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 79,
+          "bossTitle": "Страж",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 45,
+    "title": "Башня",
+    "image": "images/rooms/room-45.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/f975a97ca643efab37fd793c9ec7886a255e4ee1f96b10c71a6a76956ca2c335.webp",
+    "imageSha256": "f975a97ca643efab37fd793c9ec7886a255e4ee1f96b10c71a6a76956ca2c335",
+    "sourceSha256": "2ae47bc5ee4a3ff7dc0e6f4ad0167b03f271950875cbb7656e85a3ad89079161",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 45,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 80,
+          "bossTitle": "Старец",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 46,
+    "title": "Темница",
+    "image": "images/rooms/room-46.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/2666c9c45ca16f43c6e90bc443ff0027886348e8c1e37dba2b86ebd994b791a5.webp",
+    "imageSha256": "2666c9c45ca16f43c6e90bc443ff0027886348e8c1e37dba2b86ebd994b791a5",
+    "sourceSha256": "0014f544f5ee215671743a572eccd68df43f67edd006eb6c5d3988dca8696817",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 46,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 81,
+          "bossTitle": "Госпожа",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 47,
+    "title": "Кладовая",
+    "image": "images/rooms/room-47.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/4f477e3304f740d21bf095e9797a31cf47c6ae66171f9706b6534f4f4a21b845.webp",
+    "imageSha256": "4f477e3304f740d21bf095e9797a31cf47c6ae66171f9706b6534f4f4a21b845",
+    "sourceSha256": "6a0e9743d88b533e06119bff804de84a15b0e0084ad7f9e18838a63e4dd384ee",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 47,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 82,
+          "bossTitle": "Амбал",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 48,
+    "title": "Парапет",
+    "image": "images/rooms/room-48.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/cc223dbe738b7e9f4e51c742add2c4cffe536af08c89d7d128045dd2be8c0f43.webp",
+    "imageSha256": "cc223dbe738b7e9f4e51c742add2c4cffe536af08c89d7d128045dd2be8c0f43",
+    "sourceSha256": "e726f847bc0a1edfb49a6c796177410c40c7c092a66fa336876cfb3198e214fc",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 48,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 83,
+          "bossTitle": "Фурия",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 49,
+    "title": "Помост",
+    "image": "images/rooms/room-49.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/e06ad4195d7293bfdf31f4e948e89ecb787c0c98f15b446783941111969ec499.webp",
+    "imageSha256": "e06ad4195d7293bfdf31f4e948e89ecb787c0c98f15b446783941111969ec499",
+    "sourceSha256": "923194f926f4c585146268edfbf169720d10b0c620b2cf10f0b83f48fd0dce12",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 49,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 84,
+          "bossTitle": "Зверь",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 50,
+    "title": "Фабрика мутагенов",
+    "image": "images/rooms/room-50.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/4ce3863274d623a3d7f51563b2cb23f0d84c9bfe7b3b44d61775bc9be49b5df6.webp",
+    "imageSha256": "4ce3863274d623a3d7f51563b2cb23f0d84c9bfe7b3b44d61775bc9be49b5df6",
+    "sourceSha256": "ee27cb616a78f26f8ff9749555095f2148a20822e7ef3b7c3cfa97db873f7b9b",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 50,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 86,
+          "bossTitle": "Арнольд Мецгер",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 51,
+    "title": "Секретные застенки",
+    "image": "images/rooms/room-51.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/135bd1ae960cd2963dfc07a5084a32853baa893d9ad11bb26e51e9cb9b4fe023.webp",
+    "imageSha256": "135bd1ae960cd2963dfc07a5084a32853baa893d9ad11bb26e51e9cb9b4fe023",
+    "sourceSha256": "8b154da234ea36283eaf5c50f529e7ca3986795d33a592dbade7ee9e7663b10a",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 51,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 88,
+          "bossTitle": "Госпожа Де Вит",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 52,
+    "title": "Покои хирурга",
+    "image": "images/rooms/room-52.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/725016db4043f1f0c5cfb06cdf39974a9dd2f073ecc35c73342212d4f76e93ec.webp",
+    "imageSha256": "725016db4043f1f0c5cfb06cdf39974a9dd2f073ecc35c73342212d4f76e93ec",
+    "sourceSha256": "bb4dae4b01aeff983893b72a05fca6239e4a6dde8dadcf4e0931b0bf64e60fd7",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 52,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 90,
+          "bossTitle": "Вольфганг Мясник",
+          "probability": 1
+        }
+      ]
+    }
+  },
+  {
+    "id": 53,
+    "title": "Костел",
+    "image": "images/rooms/room-53.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/1851eea2c1e0ae509fa797c8cff87570360e4b84312559858e6d5b3397fa1e92.webp",
+    "imageSha256": "1851eea2c1e0ae509fa797c8cff87570360e4b84312559858e6d5b3397fa1e92",
+    "sourceSha256": "a74175405d43b8804f516064d05645e1bf6ffe8b8bfd3d60d5251609f043a5fa",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 53,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 91,
+          "bossTitle": "Шайтан",
+          "probability": 1.5
+        }
+      ]
+    }
+  },
+  {
+    "id": 54,
+    "title": "Двор",
+    "image": "images/rooms/room-54.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/a938cdd0db6a45daadc02c449764bab512137324053520207c89eaf602a08a66.webp",
+    "imageSha256": "a938cdd0db6a45daadc02c449764bab512137324053520207c89eaf602a08a66",
+    "sourceSha256": "5df93a4e59a3df818b278d63bdeb233d11441fb62ca0489b6510b79445799fe4",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 54,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 95,
+          "bossTitle": "Снорк",
+          "probability": 100
+        }
+      ]
+    }
+  },
+  {
+    "id": 55,
+    "title": "Келья",
+    "image": "images/rooms/room-55.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/7aa1baafaccf8e67da3280075d8801e3b106d85a2953b9af21170dd5a4eeed85.webp",
+    "imageSha256": "7aa1baafaccf8e67da3280075d8801e3b106d85a2953b9af21170dd5a4eeed85",
+    "sourceSha256": "40d4e79d229049301dce619fb3f859bf72df23ed6d257eb3f0d2a0fc30544274",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 55,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 100,
+          "bossTitle": "Шива",
+          "probability": 100
+        }
+      ]
+    }
+  },
+  {
+    "id": 56,
+    "title": "Забытая комната",
+    "image": "images/rooms/room-56.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/6098adb801383c21bab4a4125f9c491921642698d6a4f7fbf0b8a363ba209533.webp",
+    "imageSha256": "6098adb801383c21bab4a4125f9c491921642698d6a4f7fbf0b8a363ba209533",
+    "sourceSha256": "f1e040cae903367fe8d7cf28722992004ad15679dfd42d3f725e5c383678962d",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 56,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 99,
+          "bossTitle": "Эксперимент",
+          "probability": 100
+        }
+      ]
+    }
+  },
+  {
+    "id": 57,
+    "title": "Библиотека",
+    "image": "images/rooms/room-57.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/90de1bf2e8f4bb031e081eb30f40665a809227a7c12a9b435448668719b2feff.webp",
+    "imageSha256": "90de1bf2e8f4bb031e081eb30f40665a809227a7c12a9b435448668719b2feff",
+    "sourceSha256": "e4bc9afed969df8f91b01bac05c3010d3e03978c6ffaeae731a93033904e2b46",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 30,
+      "currency3": 0
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 57,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 50,
+      "madness": 50
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 50
+      },
+      {
+        "name": "skill2",
+        "count": 50
+      },
+      {
+        "name": "skill3",
+        "count": 50
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 94,
+          "bossTitle": "Кукловод",
+          "probability": 0.1
+        }
+      ]
+    }
+  },
+  {
+    "id": 58,
+    "title": "Технодром  Greenlight Edition",
+    "image": "images/rooms/room-58.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/690d7c18ccf3ae732198c4a23f6cd4bcbad5ac8f59214d9b774a2e1aba425e87.webp",
+    "imageSha256": "690d7c18ccf3ae732198c4a23f6cd4bcbad5ac8f59214d9b774a2e1aba425e87",
+    "sourceSha256": "eaace978a175e9a51df8f90da71746366dff128f237948b70adf99621ce3492e",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 50000
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 58,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 1500,
+      "madness": 1500
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 1500
+      },
+      {
+        "name": "skill2",
+        "count": 1500
+      },
+      {
+        "name": "skill3",
+        "count": 1500
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 102,
+          "bossTitle": "Кридокс - Разрушитель разума",
+          "probability": 0.01
+        }
+      ]
+    }
+  },
+  {
+    "id": 59,
+    "title": "Монастырь",
+    "image": "images/rooms/room-59.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/5b24cdb71ca421a2f874f0ab54e62507e4784cc6427df99cc6d6eb428eca70b4.webp",
+    "imageSha256": "5b24cdb71ca421a2f874f0ab54e62507e4784cc6427df99cc6d6eb428eca70b4",
+    "sourceSha256": "2d29969d360df075e875fe79409ccef7f85ffc56aa59500097f837b194e86c61",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 500000
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 59,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 0,
+      "madness": 15000
+    },
+    "baseStats": [
+      {
+        "name": "skill1",
+        "count": 15000
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 108,
+          "bossTitle": "Тряпичная Энни",
+          "probability": 0.01
+        }
+      ]
+    }
+  },
+  {
+    "id": 60,
+    "title": "Склад кукол",
+    "image": "images/rooms/room-60.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/1910a7558f517f6692c0ecbdfdb10ffc43c8e6463e54db390e2c7c398f25d187.webp",
+    "imageSha256": "1910a7558f517f6692c0ecbdfdb10ffc43c8e6463e54db390e2c7c398f25d187",
+    "sourceSha256": "5ed4e25879b28c610ee5d26611506ee7383835c745b09396ca7a3cb79a96e663",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 500000
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 60,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 15000,
+      "madness": 0
+    },
+    "baseStats": [
+      {
+        "name": "skill2",
+        "count": 15000
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 108,
+          "bossTitle": "Тряпичная Энни",
+          "probability": 0.01
+        }
+      ]
+    }
+  },
+  {
+    "id": 61,
+    "title": "Стоянка",
+    "image": "images/rooms/room-61.webp",
+    "remoteImage": "https://cdn.remad.me/assets/sha256/e099e43bb4d26097b698ac0dca152e4d0c528e43d2681102b00b650072eba3cd.webp",
+    "imageSha256": "e099e43bb4d26097b698ac0dca152e4d0c528e43d2681102b00b650072eba3cd",
+    "sourceSha256": "8f3c906bd171bf78e06b48dae5bd3158ee892b285c28739803029cf4253a292d",
+    "width": 1460,
+    "height": 730,
+    "price": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 500000
+    },
+    "requiresAccess": [
+      {
+        "type": "room",
+        "id": 61,
+        "place": 2
+      }
+    ],
+    "bonus": {
+      "aggression": 0,
+      "madness": 0
+    },
+    "baseStats": [
+      {
+        "name": "skill3",
+        "count": 50000
+      }
+    ],
+    "showInMarket": false,
+    "sources": {
+      "bosses": [
+        {
+          "bossId": 109,
+          "bossTitle": "Хозяин боли",
+          "probability": 0.01
+        }
+      ]
+    }
+  }
+]

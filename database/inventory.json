@@ -341,2113 +341,1263 @@
   },
   {
     "id": 35,
-    "title": "Заначка «Набор Окулиста» (элемент 1/5)",
+    "title": "Элемент 1-1",
     "sellPrice": {
       "currency1": 10,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_35.webp",
-    "originalTitle": "Элемент 1-1",
-    "collectionTitle": "Набор Окулиста",
-    "collectionId": 1,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_35.webp"
   },
   {
     "id": 36,
-    "title": "Заначка «Набор Окулиста» (элемент 2/5)",
+    "title": "Элемент 1-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_36.webp",
-    "originalTitle": "Элемент 1-2",
-    "collectionTitle": "Набор Окулиста",
-    "collectionId": 1,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_36.webp"
   },
   {
     "id": 37,
-    "title": "Заначка «Набор Окулиста» (элемент 3/5)",
+    "title": "Элемент 1-3 ",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_37.webp",
-    "originalTitle": "Элемент 1-3 ",
-    "collectionTitle": "Набор Окулиста",
-    "collectionId": 1,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_37.webp"
   },
   {
     "id": 38,
-    "title": "Заначка «Набор Окулиста» (элемент 4/5)",
+    "title": "Элемент 1-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_38.webp",
-    "originalTitle": "Элемент 1-4",
-    "collectionTitle": "Набор Окулиста",
-    "collectionId": 1,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_38.webp"
   },
   {
     "id": 39,
-    "title": "Заначка «Набор Окулиста» (элемент 5/5)",
+    "title": "Элемент 1-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_39.webp",
-    "originalTitle": "Элемент 1-5",
-    "collectionTitle": "Набор Окулиста",
-    "collectionId": 1,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_39.webp"
   },
   {
     "id": 40,
-    "title": "Заначка «Безумец» (элемент 1/5)",
+    "title": "Элемент 2-1",
     "sellPrice": [],
-    "image": "images/inventory/item_40.webp",
-    "originalTitle": "Элемент 2-1",
-    "collectionTitle": "Безумец",
-    "collectionId": 4,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_40.webp"
   },
   {
     "id": 41,
-    "title": "Заначка «Безумец» (элемент 2/5)",
+    "title": "Элемент 2-2",
     "sellPrice": [],
-    "image": "images/inventory/item_41.webp",
-    "originalTitle": "Элемент 2-2",
-    "collectionTitle": "Безумец",
-    "collectionId": 4,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_41.webp"
   },
   {
     "id": 42,
-    "title": "Заначка «Безумец» (элемент 3/5)",
+    "title": "Элемент 2-3",
     "sellPrice": [],
-    "image": "images/inventory/item_42.webp",
-    "originalTitle": "Элемент 2-3",
-    "collectionTitle": "Безумец",
-    "collectionId": 4,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_42.webp"
   },
   {
     "id": 43,
-    "title": "Заначка «Безумец» (элемент 4/5)",
+    "title": "Элемент 2-4",
     "sellPrice": [],
-    "image": "images/inventory/item_43.webp",
-    "originalTitle": "Элемент 2-4",
-    "collectionTitle": "Безумец",
-    "collectionId": 4,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_43.webp"
   },
   {
     "id": 44,
-    "title": "Заначка «Безумец» (элемент 5/5)",
+    "title": "Элемент 2-5",
     "sellPrice": [],
-    "image": "images/inventory/item_44.webp",
-    "originalTitle": "Элемент 2-5",
-    "collectionTitle": "Безумец",
-    "collectionId": 4,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_44.webp"
   },
   {
     "id": 45,
-    "title": "Заначка «Тряпичная кукла» (элемент 1/5)",
+    "title": "Элемент 3-1",
     "sellPrice": [],
-    "image": "images/inventory/item_45.webp",
-    "originalTitle": "Элемент 3-1",
-    "collectionTitle": "Тряпичная кукла",
-    "collectionId": 3,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_45.webp"
   },
   {
     "id": 46,
-    "title": "Заначка «Тряпичная кукла» (элемент 2/5)",
+    "title": "Элемент 3-2",
     "sellPrice": [],
-    "image": "images/inventory/item_46.webp",
-    "originalTitle": "Элемент 3-2",
-    "collectionTitle": "Тряпичная кукла",
-    "collectionId": 3,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_46.webp"
   },
   {
     "id": 47,
-    "title": "Заначка «Тряпичная кукла» (элемент 3/5)",
+    "title": "Элемент 3-3",
     "sellPrice": [],
-    "image": "images/inventory/item_47.webp",
-    "originalTitle": "Элемент 3-3",
-    "collectionTitle": "Тряпичная кукла",
-    "collectionId": 3,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_47.webp"
   },
   {
     "id": 48,
-    "title": "Заначка «Тряпичная кукла» (элемент 4/5)",
+    "title": "Элемент 3-4",
     "sellPrice": [],
-    "image": "images/inventory/item_48.webp",
-    "originalTitle": "Элемент 3-4",
-    "collectionTitle": "Тряпичная кукла",
-    "collectionId": 3,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_48.webp"
   },
   {
     "id": 49,
-    "title": "Заначка «Тряпичная кукла» (элемент 5/5)",
+    "title": "Элемент 3-5",
     "sellPrice": [],
-    "image": "images/inventory/item_49.webp",
-    "originalTitle": "Элемент 3-5",
-    "collectionTitle": "Тряпичная кукла",
-    "collectionId": 3,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_49.webp"
   },
   {
     "id": 50,
-    "title": "Заначка «Аптечка» (элемент 1/5)",
+    "title": "Элемент 4-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_50.webp",
-    "originalTitle": "Элемент 4-1",
-    "collectionTitle": "Аптечка",
-    "collectionId": 2,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_50.webp"
   },
   {
     "id": 51,
-    "title": "Заначка «Аптечка» (элемент 2/5)",
+    "title": "Элемент 4-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_51.webp",
-    "originalTitle": "Элемент 4-2",
-    "collectionTitle": "Аптечка",
-    "collectionId": 2,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_51.webp"
   },
   {
     "id": 52,
-    "title": "Заначка «Аптечка» (элемент 3/5)",
+    "title": "Элемент 4-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_52.webp",
-    "originalTitle": "Элемент 4-3",
-    "collectionTitle": "Аптечка",
-    "collectionId": 2,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_52.webp"
   },
   {
     "id": 53,
-    "title": "Заначка «Аптечка» (элемент 4/5)",
+    "title": "Элемент 4-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_53.webp",
-    "originalTitle": "Элемент 4-4",
-    "collectionTitle": "Аптечка",
-    "collectionId": 2,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_53.webp"
   },
   {
     "id": 54,
-    "title": "Заначка «Аптечка» (элемент 5/5)",
+    "title": "Элемент 4-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_54.webp",
-    "originalTitle": "Элемент 4-5",
-    "collectionTitle": "Аптечка",
-    "collectionId": 2,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_54.webp"
   },
   {
     "id": 55,
-    "title": "Заначка «Спиртованные органы» (элемент 1/5)",
+    "title": "Элемент 5-1",
     "sellPrice": [],
-    "image": "images/inventory/item_55.webp",
-    "originalTitle": "Элемент 5-1",
-    "collectionTitle": "Спиртованные органы",
-    "collectionId": 5,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_55.webp"
   },
   {
     "id": 56,
-    "title": "Заначка «Спиртованные органы» (элемент 2/5)",
+    "title": "Элемент 5-2",
     "sellPrice": [],
-    "image": "images/inventory/item_56.webp",
-    "originalTitle": "Элемент 5-2",
-    "collectionTitle": "Спиртованные органы",
-    "collectionId": 5,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_56.webp"
   },
   {
     "id": 57,
-    "title": "Заначка «Спиртованные органы» (элемент 3/5)",
+    "title": "Элемент 5-3",
     "sellPrice": [],
-    "image": "images/inventory/item_57.webp",
-    "originalTitle": "Элемент 5-3",
-    "collectionTitle": "Спиртованные органы",
-    "collectionId": 5,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_57.webp"
   },
   {
     "id": 58,
-    "title": "Заначка «Спиртованные органы» (элемент 4/5)",
+    "title": "Элемент 5-4",
     "sellPrice": [],
-    "image": "images/inventory/item_58.webp",
-    "originalTitle": "Элемент 5-4",
-    "collectionTitle": "Спиртованные органы",
-    "collectionId": 5,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_58.webp"
   },
   {
     "id": 59,
-    "title": "Заначка «Спиртованные органы» (элемент 5/5)",
+    "title": "Элемент 5-5",
     "sellPrice": [],
-    "image": "images/inventory/item_59.webp",
-    "originalTitle": "Элемент 5-5",
-    "collectionTitle": "Спиртованные органы",
-    "collectionId": 5,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_59.webp"
   },
   {
     "id": 60,
-    "title": "Заначка «Игрушки» (элемент 1/5)",
+    "title": "Элемент 6-1",
     "sellPrice": [],
-    "image": "images/inventory/item_60.webp",
-    "originalTitle": "Элемент 6-1",
-    "collectionTitle": "Игрушки",
-    "collectionId": 6,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_60.webp"
   },
   {
     "id": 61,
-    "title": "Заначка «Игрушки» (элемент 2/5)",
+    "title": "Элемент 6-2",
     "sellPrice": [],
-    "image": "images/inventory/item_61.webp",
-    "originalTitle": "Элемент 6-2",
-    "collectionTitle": "Игрушки",
-    "collectionId": 6,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_61.webp"
   },
   {
     "id": 62,
-    "title": "Заначка «Игрушки» (элемент 3/5)",
+    "title": "Элемент 6-3",
     "sellPrice": [],
-    "image": "images/inventory/item_62.webp",
-    "originalTitle": "Элемент 6-3",
-    "collectionTitle": "Игрушки",
-    "collectionId": 6,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_62.webp"
   },
   {
     "id": 63,
-    "title": "Заначка «Игрушки» (элемент 4/5)",
+    "title": "Элемент 6-4",
     "sellPrice": [],
-    "image": "images/inventory/item_63.webp",
-    "originalTitle": "Элемент 6-4",
-    "collectionTitle": "Игрушки",
-    "collectionId": 6,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_63.webp"
   },
   {
     "id": 64,
-    "title": "Заначка «Игрушки» (элемент 5/5)",
+    "title": "Элемент 6-5",
     "sellPrice": [],
-    "image": "images/inventory/item_64.webp",
-    "originalTitle": "Элемент 6-5",
-    "collectionTitle": "Игрушки",
-    "collectionId": 6,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_64.webp"
   },
   {
     "id": 65,
-    "title": "Заначка «Ножи Мясника» (элемент 1/5)",
+    "title": "Элемент 7-1",
     "sellPrice": [],
-    "image": "images/inventory/item_65.webp",
-    "originalTitle": "Элемент 7-1",
-    "collectionTitle": "Ножи Мясника",
-    "collectionId": 7,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_65.webp"
   },
   {
     "id": 66,
-    "title": "Заначка «Ножи Мясника» (элемент 2/5)",
+    "title": "Элемент 7-2",
     "sellPrice": [],
-    "image": "images/inventory/item_66.webp",
-    "originalTitle": "Элемент 7-2",
-    "collectionTitle": "Ножи Мясника",
-    "collectionId": 7,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_66.webp"
   },
   {
     "id": 67,
-    "title": "Заначка «Ножи Мясника» (элемент 3/5)",
+    "title": "Элемент 7-3",
     "sellPrice": [],
-    "image": "images/inventory/item_67.webp",
-    "originalTitle": "Элемент 7-3",
-    "collectionTitle": "Ножи Мясника",
-    "collectionId": 7,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_67.webp"
   },
   {
     "id": 68,
-    "title": "Заначка «Ножи Мясника» (элемент 4/5)",
+    "title": "Элемент 7-4",
     "sellPrice": [],
-    "image": "images/inventory/item_68.webp",
-    "originalTitle": "Элемент 7-4",
-    "collectionTitle": "Ножи Мясника",
-    "collectionId": 7,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_68.webp"
   },
   {
     "id": 69,
-    "title": "Заначка «Ножи Мясника» (элемент 5/5)",
+    "title": "Элемент 7-5",
     "sellPrice": [],
-    "image": "images/inventory/item_69.webp",
-    "originalTitle": "Элемент 7-5",
-    "collectionTitle": "Ножи Мясника",
-    "collectionId": 7,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_69.webp"
   },
   {
     "id": 70,
-    "title": "Заначка «Набор Химика» (элемент 1/5)",
+    "title": "Элемент 8-1",
     "sellPrice": [],
-    "image": "images/inventory/item_70.webp",
-    "originalTitle": "Элемент 8-1",
-    "collectionTitle": "Набор Химика",
-    "collectionId": 8,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_70.webp"
   },
   {
     "id": 71,
-    "title": "Заначка «Набор Химика» (элемент 2/5)",
+    "title": "Элемент 8-2",
     "sellPrice": [],
-    "image": "images/inventory/item_71.webp",
-    "originalTitle": "Элемент 8-2",
-    "collectionTitle": "Набор Химика",
-    "collectionId": 8,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_71.webp"
   },
   {
     "id": 72,
-    "title": "Заначка «Набор Химика» (элемент 3/5)",
+    "title": "Элемент 8-3",
     "sellPrice": [],
-    "image": "images/inventory/item_72.webp",
-    "originalTitle": "Элемент 8-3",
-    "collectionTitle": "Набор Химика",
-    "collectionId": 8,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_72.webp"
   },
   {
     "id": 73,
-    "title": "Заначка «Набор Химика» (элемент 4/5)",
+    "title": "Элемент 8-4",
     "sellPrice": [],
-    "image": "images/inventory/item_73.webp",
-    "originalTitle": "Элемент 8-4",
-    "collectionTitle": "Набор Химика",
-    "collectionId": 8,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_73.webp"
   },
   {
     "id": 74,
-    "title": "Заначка «Набор Химика» (элемент 5/5)",
+    "title": "Элемент 8-5",
     "sellPrice": [],
-    "image": "images/inventory/item_74.webp",
-    "originalTitle": "Элемент 8-5",
-    "collectionTitle": "Набор Химика",
-    "collectionId": 8,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_74.webp"
   },
   {
     "id": 75,
-    "title": "Заначка «Рисунок» (элемент 1/5)",
+    "title": "Элемент 9-1",
     "sellPrice": [],
-    "image": "images/inventory/item_75.webp",
-    "originalTitle": "Элемент 9-1",
-    "collectionTitle": "Рисунок",
-    "collectionId": 9,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_75.webp"
   },
   {
     "id": 76,
-    "title": "Заначка «Рисунок» (элемент 2/5)",
+    "title": "Элемент 9-2",
     "sellPrice": [],
-    "image": "images/inventory/item_76.webp",
-    "originalTitle": "Элемент 9-2",
-    "collectionTitle": "Рисунок",
-    "collectionId": 9,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_76.webp"
   },
   {
     "id": 77,
-    "title": "Заначка «Рисунок» (элемент 3/5)",
+    "title": "Элемент 9-3",
     "sellPrice": [],
-    "image": "images/inventory/item_77.webp",
-    "originalTitle": "Элемент 9-3",
-    "collectionTitle": "Рисунок",
-    "collectionId": 9,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_77.webp"
   },
   {
     "id": 78,
-    "title": "Заначка «Рисунок» (элемент 4/5)",
+    "title": "Элемент 9-4",
     "sellPrice": [],
-    "image": "images/inventory/item_78.webp",
-    "originalTitle": "Элемент 9-4",
-    "collectionTitle": "Рисунок",
-    "collectionId": 9,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_78.webp"
   },
   {
     "id": 79,
-    "title": "Заначка «Рисунок» (элемент 5/5)",
+    "title": "Элемент 9-5",
     "sellPrice": [],
-    "image": "images/inventory/item_79.webp",
-    "originalTitle": "Элемент 9-5",
-    "collectionTitle": "Рисунок",
-    "collectionId": 9,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_79.webp"
   },
   {
     "id": 80,
-    "title": "Заначка «Коллаж» (элемент 1/5)",
+    "title": "Элемент 10-1",
     "sellPrice": [],
-    "image": "images/inventory/item_80.webp",
-    "originalTitle": "Элемент 10-1",
-    "collectionTitle": "Коллаж",
-    "collectionId": 10,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_80.webp"
   },
   {
     "id": 81,
-    "title": "Заначка «Коллаж» (элемент 2/5)",
+    "title": "Элемент 10-2",
     "sellPrice": [],
-    "image": "images/inventory/item_81.webp",
-    "originalTitle": "Элемент 10-2",
-    "collectionTitle": "Коллаж",
-    "collectionId": 10,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_81.webp"
   },
   {
     "id": 82,
-    "title": "Заначка «Коллаж» (элемент 3/5)",
+    "title": "Элемент 10-3",
     "sellPrice": [],
-    "image": "images/inventory/item_82.webp",
-    "originalTitle": "Элемент 10-3",
-    "collectionTitle": "Коллаж",
-    "collectionId": 10,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_82.webp"
   },
   {
     "id": 83,
-    "title": "Заначка «Коллаж» (элемент 4/5)",
+    "title": "Элемент 10-4",
     "sellPrice": [],
-    "image": "images/inventory/item_83.webp",
-    "originalTitle": "Элемент 10-4",
-    "collectionTitle": "Коллаж",
-    "collectionId": 10,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_83.webp"
   },
   {
     "id": 84,
-    "title": "Заначка «Коллаж» (элемент 5/5)",
+    "title": "Элемент 10-5",
     "sellPrice": [],
-    "image": "images/inventory/item_84.webp",
-    "originalTitle": "Элемент 10-5",
-    "collectionTitle": "Коллаж",
-    "collectionId": 10,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_84.webp"
   },
   {
     "id": 85,
-    "title": "Заначка «Карточный дом» (элемент 1/5)",
+    "title": "Элемент 11-1",
     "sellPrice": [],
-    "image": "images/inventory/item_85.webp",
-    "originalTitle": "Элемент 11-1",
-    "collectionTitle": "Карточный дом",
-    "collectionId": 11,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_85.webp"
   },
   {
     "id": 86,
-    "title": "Заначка «Карточный дом» (элемент 2/5)",
+    "title": "Элемент 11-2",
     "sellPrice": [],
-    "image": "images/inventory/item_86.webp",
-    "originalTitle": "Элемент 11-2",
-    "collectionTitle": "Карточный дом",
-    "collectionId": 11,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_86.webp"
   },
   {
     "id": 87,
-    "title": "Заначка «Карточный дом» (элемент 3/5)",
+    "title": "Элемент 11-3",
     "sellPrice": [],
-    "image": "images/inventory/item_87.webp",
-    "originalTitle": "Элемент 11-3",
-    "collectionTitle": "Карточный дом",
-    "collectionId": 11,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_87.webp"
   },
   {
     "id": 88,
-    "title": "Заначка «Карточный дом» (элемент 4/5)",
+    "title": "Элемент 11-4",
     "sellPrice": [],
-    "image": "images/inventory/item_88.webp",
-    "originalTitle": "Элемент 11-4",
-    "collectionTitle": "Карточный дом",
-    "collectionId": 11,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_88.webp"
   },
   {
     "id": 89,
-    "title": "Заначка «Карточный дом» (элемент 5/5)",
+    "title": "Элемент 11-5",
     "sellPrice": [],
-    "image": "images/inventory/item_89.webp",
-    "originalTitle": "Элемент 11-5",
-    "collectionTitle": "Карточный дом",
-    "collectionId": 11,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_89.webp"
   },
   {
     "id": 90,
-    "title": "Заначка «Динозавр» (элемент 1/5)",
+    "title": "Элемент 12-1",
     "sellPrice": [],
-    "image": "images/inventory/item_90.webp",
-    "originalTitle": "Элемент 12-1",
-    "collectionTitle": "Динозавр",
-    "collectionId": 12,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_90.webp"
   },
   {
     "id": 91,
-    "title": "Заначка «Динозавр» (элемент 2/5)",
+    "title": "Элемент 12-2",
     "sellPrice": [],
-    "image": "images/inventory/item_91.webp",
-    "originalTitle": "Элемент 12-2",
-    "collectionTitle": "Динозавр",
-    "collectionId": 12,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_91.webp"
   },
   {
     "id": 92,
-    "title": "Заначка «Динозавр» (элемент 3/5)",
+    "title": "Элемент 12-3",
     "sellPrice": [],
-    "image": "images/inventory/item_92.webp",
-    "originalTitle": "Элемент 12-3",
-    "collectionTitle": "Динозавр",
-    "collectionId": 12,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_92.webp"
   },
   {
     "id": 93,
-    "title": "Заначка «Динозавр» (элемент 4/5)",
+    "title": "Элемент 12-4",
     "sellPrice": [],
-    "image": "images/inventory/item_93.webp",
-    "originalTitle": "Элемент 12-4",
-    "collectionTitle": "Динозавр",
-    "collectionId": 12,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_93.webp"
   },
   {
     "id": 94,
-    "title": "Заначка «Динозавр» (элемент 5/5)",
+    "title": "Элемент 12-5",
     "sellPrice": [],
-    "image": "images/inventory/item_94.webp",
-    "originalTitle": "Элемент 12-5",
-    "collectionTitle": "Динозавр",
-    "collectionId": 12,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_94.webp"
   },
   {
     "id": 95,
-    "title": "Заначка «Железная Дева» (элемент 1/5)",
+    "title": "Элемент 13-1",
     "sellPrice": [],
-    "image": "images/inventory/item_95.webp",
-    "originalTitle": "Элемент 13-1",
-    "collectionTitle": "Железная Дева",
-    "collectionId": 13,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_95.webp"
   },
   {
     "id": 96,
-    "title": "Заначка «Железная Дева» (элемент 2/5)",
+    "title": "Элемент 13-2",
     "sellPrice": [],
-    "image": "images/inventory/item_96.webp",
-    "originalTitle": "Элемент 13-2",
-    "collectionTitle": "Железная Дева",
-    "collectionId": 13,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_96.webp"
   },
   {
     "id": 97,
-    "title": "Заначка «Железная Дева» (элемент 3/5)",
+    "title": "Элемент 13-3",
     "sellPrice": [],
-    "image": "images/inventory/item_97.webp",
-    "originalTitle": "Элемент 13-3",
-    "collectionTitle": "Железная Дева",
-    "collectionId": 13,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_97.webp"
   },
   {
     "id": 98,
-    "title": "Заначка «Железная Дева» (элемент 4/5)",
+    "title": "Элемент 13-4",
     "sellPrice": [],
-    "image": "images/inventory/item_98.webp",
-    "originalTitle": "Элемент 13-4",
-    "collectionTitle": "Железная Дева",
-    "collectionId": 13,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_98.webp"
   },
   {
     "id": 99,
-    "title": "Заначка «Железная Дева» (элемент 5/5)",
+    "title": "Элемент 13-5",
     "sellPrice": [],
-    "image": "images/inventory/item_99.webp",
-    "originalTitle": "Элемент 13-5",
-    "collectionTitle": "Железная Дева",
-    "collectionId": 13,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_99.webp"
   },
   {
     "id": 100,
-    "title": "Заначка «Железная Маска» (элемент 1/5)",
+    "title": "Элемент 14-1",
     "sellPrice": [],
-    "image": "images/inventory/item_100.webp",
-    "originalTitle": "Элемент 14-1",
-    "collectionTitle": "Железная Маска",
-    "collectionId": 14,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_100.webp"
   },
   {
     "id": 101,
-    "title": "Заначка «Железная Маска» (элемент 2/5)",
+    "title": "Элемент 14-2",
     "sellPrice": [],
-    "image": "images/inventory/item_101.webp",
-    "originalTitle": "Элемент 14-2",
-    "collectionTitle": "Железная Маска",
-    "collectionId": 14,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_101.webp"
   },
   {
     "id": 102,
-    "title": "Заначка «Железная Маска» (элемент 3/5)",
+    "title": "Элемент 14-3",
     "sellPrice": [],
-    "image": "images/inventory/item_102.webp",
-    "originalTitle": "Элемент 14-3",
-    "collectionTitle": "Железная Маска",
-    "collectionId": 14,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_102.webp"
   },
   {
     "id": 103,
-    "title": "Заначка «Железная Маска» (элемент 4/5)",
+    "title": "Элемент 14-4",
     "sellPrice": [],
-    "image": "images/inventory/item_103.webp",
-    "originalTitle": "Элемент 14-4",
-    "collectionTitle": "Железная Маска",
-    "collectionId": 14,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_103.webp"
   },
   {
     "id": 104,
-    "title": "Заначка «Железная Маска» (элемент 5/5)",
+    "title": "Элемент 14-5",
     "sellPrice": [],
-    "image": "images/inventory/item_104.webp",
-    "originalTitle": "Элемент 14-5",
-    "collectionTitle": "Железная Маска",
-    "collectionId": 14,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_104.webp"
   },
   {
     "id": 105,
-    "title": "Заначка «Кибер Череп» (элемент 1/5)",
+    "title": "Элемент 15-1",
     "sellPrice": [],
-    "image": "images/inventory/item_105.webp",
-    "originalTitle": "Элемент 15-1",
-    "collectionTitle": "Кибер Череп",
-    "collectionId": 15,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_105.webp"
   },
   {
     "id": 106,
-    "title": "Заначка «Кибер Череп» (элемент 2/5)",
+    "title": "Элемент 15-2",
     "sellPrice": [],
-    "image": "images/inventory/item_106.webp",
-    "originalTitle": "Элемент 15-2",
-    "collectionTitle": "Кибер Череп",
-    "collectionId": 15,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_106.webp"
   },
   {
     "id": 107,
-    "title": "Заначка «Кибер Череп» (элемент 3/5)",
+    "title": "Элемент 15-3",
     "sellPrice": [],
-    "image": "images/inventory/item_107.webp",
-    "originalTitle": "Элемент 15-3",
-    "collectionTitle": "Кибер Череп",
-    "collectionId": 15,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_107.webp"
   },
   {
     "id": 108,
-    "title": "Заначка «Кибер Череп» (элемент 4/5)",
+    "title": "Элемент 15-4",
     "sellPrice": [],
-    "image": "images/inventory/item_108.webp",
-    "originalTitle": "Элемент 15-4",
-    "collectionTitle": "Кибер Череп",
-    "collectionId": 15,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_108.webp"
   },
   {
     "id": 109,
-    "title": "Заначка «Кибер Череп» (элемент 5/5)",
+    "title": "Элемент 15-5",
     "sellPrice": [],
-    "image": "images/inventory/item_109.webp",
-    "originalTitle": "Элемент 15-5",
-    "collectionTitle": "Кибер Череп",
-    "collectionId": 15,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_109.webp"
   },
   {
     "id": 110,
-    "title": "Заначка «Некрономикон» (элемент 1/5)",
+    "title": "Элемент 16-1",
     "sellPrice": [],
-    "image": "images/inventory/item_110.webp",
-    "originalTitle": "Элемент 16-1",
-    "collectionTitle": "Некрономикон",
-    "collectionId": 16,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_110.webp"
   },
   {
     "id": 111,
-    "title": "Заначка «Некрономикон» (элемент 2/5)",
+    "title": "Элемент 16-2",
     "sellPrice": [],
-    "image": "images/inventory/item_111.webp",
-    "originalTitle": "Элемент 16-2",
-    "collectionTitle": "Некрономикон",
-    "collectionId": 16,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_111.webp"
   },
   {
     "id": 112,
-    "title": "Заначка «Некрономикон» (элемент 3/5)",
+    "title": "Элемент 16-3",
     "sellPrice": [],
-    "image": "images/inventory/item_112.webp",
-    "originalTitle": "Элемент 16-3",
-    "collectionTitle": "Некрономикон",
-    "collectionId": 16,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_112.webp"
   },
   {
     "id": 113,
-    "title": "Заначка «Некрономикон» (элемент 4/5)",
+    "title": "Элемент 16-4",
     "sellPrice": [],
-    "image": "images/inventory/item_113.webp",
-    "originalTitle": "Элемент 16-4",
-    "collectionTitle": "Некрономикон",
-    "collectionId": 16,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_113.webp"
   },
   {
     "id": 114,
-    "title": "Заначка «Некрономикон» (элемент 5/5)",
+    "title": "Элемент 16-5",
     "sellPrice": [],
-    "image": "images/inventory/item_114.webp",
-    "originalTitle": "Элемент 16-5",
-    "collectionTitle": "Некрономикон",
-    "collectionId": 16,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_114.webp"
   },
   {
     "id": 115,
-    "title": "Заначка «Набор сатаниста» (элемент 1/5)",
+    "title": "Элемент 17-1",
     "sellPrice": [],
-    "image": "images/inventory/item_115.webp",
-    "originalTitle": "Элемент 17-1",
-    "collectionTitle": "Набор сатаниста",
-    "collectionId": 17,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_115.webp"
   },
   {
     "id": 116,
-    "title": "Заначка «Набор сатаниста» (элемент 2/5)",
+    "title": "Элемент 17-2",
     "sellPrice": [],
-    "image": "images/inventory/item_116.webp",
-    "originalTitle": "Элемент 17-2",
-    "collectionTitle": "Набор сатаниста",
-    "collectionId": 17,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_116.webp"
   },
   {
     "id": 117,
-    "title": "Заначка «Набор сатаниста» (элемент 3/5)",
+    "title": "Элемент 17-3",
     "sellPrice": [],
-    "image": "images/inventory/item_117.webp",
-    "originalTitle": "Элемент 17-3",
-    "collectionTitle": "Набор сатаниста",
-    "collectionId": 17,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_117.webp"
   },
   {
     "id": 118,
-    "title": "Заначка «Набор сатаниста» (элемент 4/5)",
+    "title": "Элемент 17-4",
     "sellPrice": [],
-    "image": "images/inventory/item_118.webp",
-    "originalTitle": "Элемент 17-4",
-    "collectionTitle": "Набор сатаниста",
-    "collectionId": 17,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_118.webp"
   },
   {
     "id": 119,
-    "title": "Заначка «Набор сатаниста» (элемент 5/5)",
+    "title": "Элемент 17-5",
     "sellPrice": [],
-    "image": "images/inventory/item_119.webp",
-    "originalTitle": "Элемент 17-5",
-    "collectionTitle": "Набор сатаниста",
-    "collectionId": 17,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_119.webp"
   },
   {
     "id": 120,
-    "title": "Заначка «Подсвечник» (элемент 1/5)",
+    "title": "Элемент 18-1",
     "sellPrice": [],
-    "image": "images/inventory/item_120.webp",
-    "originalTitle": "Элемент 18-1",
-    "collectionTitle": "Подсвечник",
-    "collectionId": 18,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_120.webp"
   },
   {
     "id": 121,
-    "title": "Заначка «Подсвечник» (элемент 2/5)",
+    "title": "Элемент 18-2",
     "sellPrice": [],
-    "image": "images/inventory/item_121.webp",
-    "originalTitle": "Элемент 18-2",
-    "collectionTitle": "Подсвечник",
-    "collectionId": 18,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_121.webp"
   },
   {
     "id": 122,
-    "title": "Заначка «Подсвечник» (элемент 3/5)",
+    "title": "Элемент 18-3",
     "sellPrice": [],
-    "image": "images/inventory/item_122.webp",
-    "originalTitle": "Элемент 18-3",
-    "collectionTitle": "Подсвечник",
-    "collectionId": 18,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_122.webp"
   },
   {
     "id": 123,
-    "title": "Заначка «Подсвечник» (элемент 4/5)",
+    "title": "Элемент 18-4",
     "sellPrice": [],
-    "image": "images/inventory/item_123.webp",
-    "originalTitle": "Элемент 18-4",
-    "collectionTitle": "Подсвечник",
-    "collectionId": 18,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_123.webp"
   },
   {
     "id": 124,
-    "title": "Заначка «Подсвечник» (элемент 5/5)",
+    "title": "Элемент 18-5",
     "sellPrice": [],
-    "image": "images/inventory/item_124.webp",
-    "originalTitle": "Элемент 18-5",
-    "collectionTitle": "Подсвечник",
-    "collectionId": 18,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_124.webp"
   },
   {
     "id": 125,
-    "title": "Заначка «Дозиметр» (элемент 1/5)",
+    "title": "Элемент 19-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_125.webp",
-    "originalTitle": "Элемент 19-1",
-    "collectionTitle": "Дозиметр",
-    "collectionId": 19,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_125.webp"
   },
   {
     "id": 126,
-    "title": "Заначка «Дозиметр» (элемент 2/5)",
+    "title": "Элемент 19-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_126.webp",
-    "originalTitle": "Элемент 19-2",
-    "collectionTitle": "Дозиметр",
-    "collectionId": 19,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_126.webp"
   },
   {
     "id": 127,
-    "title": "Заначка «Дозиметр» (элемент 3/5)",
+    "title": "Элемент 19-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_127.webp",
-    "originalTitle": "Элемент 19-3",
-    "collectionTitle": "Дозиметр",
-    "collectionId": 19,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_127.webp"
   },
   {
     "id": 128,
-    "title": "Заначка «Дозиметр» (элемент 4/5)",
+    "title": "Элемент 19-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_128.webp",
-    "originalTitle": "Элемент 19-4",
-    "collectionTitle": "Дозиметр",
-    "collectionId": 19,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_128.webp"
   },
   {
     "id": 129,
-    "title": "Заначка «Дозиметр» (элемент 5/5)",
+    "title": "Элемент 19-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_129.webp",
-    "originalTitle": "Элемент 19-5",
-    "collectionTitle": "Дозиметр",
-    "collectionId": 19,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_129.webp"
   },
   {
     "id": 130,
-    "title": "Заначка «Бомба» (элемент 1/5)",
+    "title": "Элемент 20-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_130.webp",
-    "originalTitle": "Элемент 20-1",
-    "collectionTitle": "Бомба",
-    "collectionId": 20,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_130.webp"
   },
   {
     "id": 131,
-    "title": "Заначка «Бомба» (элемент 2/5)",
+    "title": "Элемент 20-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_131.webp",
-    "originalTitle": "Элемент 20-2",
-    "collectionTitle": "Бомба",
-    "collectionId": 20,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_131.webp"
   },
   {
     "id": 132,
-    "title": "Заначка «Бомба» (элемент 3/5)",
+    "title": "Элемент 20-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_132.webp",
-    "originalTitle": "Элемент 20-3",
-    "collectionTitle": "Бомба",
-    "collectionId": 20,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_132.webp"
   },
   {
     "id": 133,
-    "title": "Заначка «Бомба» (элемент 4/5)",
+    "title": "Элемент 20-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_133.webp",
-    "originalTitle": "Элемент 20-4",
-    "collectionTitle": "Бомба",
-    "collectionId": 20,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_133.webp"
   },
   {
     "id": 134,
-    "title": "Заначка «Бомба» (элемент 5/5)",
+    "title": "Элемент 20-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_134.webp",
-    "originalTitle": "Элемент 20-5",
-    "collectionTitle": "Бомба",
-    "collectionId": 20,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_134.webp"
   },
   {
     "id": 135,
-    "title": "Заначка «Золотой замок» (элемент 1/5)",
+    "title": "Элемент 21-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_135.webp",
-    "originalTitle": "Элемент 21-1",
-    "collectionTitle": "Золотой замок",
-    "collectionId": 21,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_135.webp"
   },
   {
     "id": 136,
-    "title": "Заначка «Золотой замок» (элемент 2/5)",
+    "title": "Элемент 21-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_136.webp",
-    "originalTitle": "Элемент 21-2",
-    "collectionTitle": "Золотой замок",
-    "collectionId": 21,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_136.webp"
   },
   {
     "id": 137,
-    "title": "Заначка «Золотой замок» (элемент 3/5)",
+    "title": "Элемент 21-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_137.webp",
-    "originalTitle": "Элемент 21-3",
-    "collectionTitle": "Золотой замок",
-    "collectionId": 21,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_137.webp"
   },
   {
     "id": 138,
-    "title": "Заначка «Золотой замок» (элемент 4/5)",
+    "title": "Элемент 21-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_138.webp",
-    "originalTitle": "Элемент 21-4",
-    "collectionTitle": "Золотой замок",
-    "collectionId": 21,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_138.webp"
   },
   {
     "id": 139,
-    "title": "Заначка «Золотой замок» (элемент 5/5)",
+    "title": "Элемент 21-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_139.webp",
-    "originalTitle": "Элемент 21-5",
-    "collectionTitle": "Золотой замок",
-    "collectionId": 21,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_139.webp"
   },
   {
     "id": 140,
-    "title": "Заначка «Ящик Пандоры» (элемент 1/5)",
+    "title": "Элемент 22-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_140.webp",
-    "originalTitle": "Элемент 22-1",
-    "collectionTitle": "Ящик Пандоры",
-    "collectionId": 22,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_140.webp"
   },
   {
     "id": 141,
-    "title": "Заначка «Ящик Пандоры» (элемент 2/5)",
+    "title": "Элемент 22-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_141.webp",
-    "originalTitle": "Элемент 22-2",
-    "collectionTitle": "Ящик Пандоры",
-    "collectionId": 22,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_141.webp"
   },
   {
     "id": 142,
-    "title": "Заначка «Ящик Пандоры» (элемент 3/5)",
+    "title": "Элемент 22-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_142.webp",
-    "originalTitle": "Элемент 22-3",
-    "collectionTitle": "Ящик Пандоры",
-    "collectionId": 22,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_142.webp"
   },
   {
     "id": 143,
-    "title": "Заначка «Ящик Пандоры» (элемент 4/5)",
+    "title": "Элемент 22-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_143.webp",
-    "originalTitle": "Элемент 22-4",
-    "collectionTitle": "Ящик Пандоры",
-    "collectionId": 22,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_143.webp"
   },
   {
     "id": 144,
-    "title": "Заначка «Ящик Пандоры» (элемент 5/5)",
+    "title": "Элемент 22-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_144.webp",
-    "originalTitle": "Элемент 22-5",
-    "collectionTitle": "Ящик Пандоры",
-    "collectionId": 22,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_144.webp"
   },
   {
     "id": 145,
-    "title": "Заначка «Коктейль Молотова» (элемент 1/5)",
+    "title": "Элемент 25-1",
     "sellPrice": [],
-    "image": "images/inventory/item_145.webp",
-    "originalTitle": "Элемент 25-1",
-    "collectionTitle": "Коктейль Молотова",
-    "collectionId": 23,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_145.webp"
   },
   {
     "id": 146,
-    "title": "Заначка «Коктейль Молотова» (элемент 2/5)",
+    "title": "Элемент 25-2",
     "sellPrice": [],
-    "image": "images/inventory/item_146.webp",
-    "originalTitle": "Элемент 25-2",
-    "collectionTitle": "Коктейль Молотова",
-    "collectionId": 23,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_146.webp"
   },
   {
     "id": 147,
-    "title": "Заначка «Коктейль Молотова» (элемент 3/5)",
+    "title": "Элемент 25-3",
     "sellPrice": [],
-    "image": "images/inventory/item_147.webp",
-    "originalTitle": "Элемент 25-3",
-    "collectionTitle": "Коктейль Молотова",
-    "collectionId": 23,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_147.webp"
   },
   {
     "id": 148,
-    "title": "Заначка «Коктейль Молотова» (элемент 4/5)",
+    "title": "Элемент 25-4",
     "sellPrice": [],
-    "image": "images/inventory/item_148.webp",
-    "originalTitle": "Элемент 25-4",
-    "collectionTitle": "Коктейль Молотова",
-    "collectionId": 23,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_148.webp"
   },
   {
     "id": 149,
-    "title": "Заначка «Коктейль Молотова» (элемент 5/5)",
+    "title": "Элемент 25-5",
     "sellPrice": [],
-    "image": "images/inventory/item_149.webp",
-    "originalTitle": "Элемент 25-5",
-    "collectionTitle": "Коктейль Молотова",
-    "collectionId": 23,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_149.webp"
   },
   {
     "id": 150,
-    "title": "Заначка «Походный набор садиста» (элемент 1/5)",
+    "title": "Элемент 26-1",
     "sellPrice": [],
-    "image": "images/inventory/item_150.webp",
-    "originalTitle": "Элемент 26-1",
-    "collectionTitle": "Походный набор садиста",
-    "collectionId": 24,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_150.webp"
   },
   {
     "id": 151,
-    "title": "Заначка «Набор для фотосъёмки» (элемент 1/5)",
+    "title": "Элемент 24-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_151.webp",
-    "originalTitle": "Элемент 24-1",
-    "collectionTitle": "Набор для фотосъёмки",
-    "collectionId": 25,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_151.webp"
   },
   {
     "id": 152,
-    "title": "Заначка «Набор для фотосъёмки» (элемент 2/5)",
+    "title": "Элемент 24-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_152.webp",
-    "originalTitle": "Элемент 24-2",
-    "collectionTitle": "Набор для фотосъёмки",
-    "collectionId": 25,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_152.webp"
   },
   {
     "id": 153,
-    "title": "Заначка «Набор для фотосъёмки» (элемент 3/5)",
+    "title": "Элемент 24-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_153.webp",
-    "originalTitle": "Элемент 24-3",
-    "collectionTitle": "Набор для фотосъёмки",
-    "collectionId": 25,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_153.webp"
   },
   {
     "id": 154,
-    "title": "Заначка «Набор для фотосъёмки» (элемент 4/5)",
+    "title": "Элемент 24-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_154.webp",
-    "originalTitle": "Элемент 24-4",
-    "collectionTitle": "Набор для фотосъёмки",
-    "collectionId": 25,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_154.webp"
   },
   {
     "id": 155,
-    "title": "Заначка «Набор для фотосъёмки» (элемент 5/5)",
+    "title": "Элемент 24-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_155.webp",
-    "originalTitle": "Элемент 24-5",
-    "collectionTitle": "Набор для фотосъёмки",
-    "collectionId": 25,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_155.webp"
   },
   {
     "id": 156,
-    "title": "Заначка «Видеокамера» (элемент 1/5)",
+    "title": "Элемент 23-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_156.webp",
-    "originalTitle": "Элемент 23-1",
-    "collectionTitle": "Видеокамера",
-    "collectionId": 26,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_156.webp"
   },
   {
     "id": 157,
-    "title": "Заначка «Видеокамера» (элемент 2/5)",
+    "title": "Элемент 23-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_157.webp",
-    "originalTitle": "Элемент 23-2",
-    "collectionTitle": "Видеокамера",
-    "collectionId": 26,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_157.webp"
   },
   {
     "id": 158,
-    "title": "Заначка «Видеокамера» (элемент 3/5)",
+    "title": "Элемент 23-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_158.webp",
-    "originalTitle": "Элемент 23-3",
-    "collectionTitle": "Видеокамера",
-    "collectionId": 26,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_158.webp"
   },
   {
     "id": 159,
-    "title": "Заначка «Видеокамера» (элемент 4/5)",
+    "title": "Элемент 23-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_159.webp",
-    "originalTitle": "Элемент 23-4",
-    "collectionTitle": "Видеокамера",
-    "collectionId": 26,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_159.webp"
   },
   {
     "id": 160,
-    "title": "Заначка «Видеокамера» (элемент 5/5)",
+    "title": "Элемент 23-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_160.webp",
-    "originalTitle": "Элемент 23-5",
-    "collectionTitle": "Видеокамера",
-    "collectionId": 26,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_160.webp"
   },
   {
     "id": 161,
-    "title": "Заначка «Походный набор садиста» (элемент 2/5)",
+    "title": "Элемент 26-2",
     "sellPrice": [],
-    "image": "images/inventory/item_161.webp",
-    "originalTitle": "Элемент 26-2",
-    "collectionTitle": "Походный набор садиста",
-    "collectionId": 24,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_161.webp"
   },
   {
     "id": 162,
-    "title": "Заначка «Походный набор садиста» (элемент 3/5)",
+    "title": "Элемент 26-3",
     "sellPrice": [],
-    "image": "images/inventory/item_162.webp",
-    "originalTitle": "Элемент 26-3",
-    "collectionTitle": "Походный набор садиста",
-    "collectionId": 24,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_162.webp"
   },
   {
     "id": 163,
-    "title": "Заначка «Походный набор садиста» (элемент 4/5)",
+    "title": "Элемент 26-4",
     "sellPrice": [],
-    "image": "images/inventory/item_163.webp",
-    "originalTitle": "Элемент 26-4",
-    "collectionTitle": "Походный набор садиста",
-    "collectionId": 24,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_163.webp"
   },
   {
     "id": 164,
-    "title": "Заначка «Походный набор садиста» (элемент 5/5)",
+    "title": "Элемент 26-5",
     "sellPrice": [],
-    "image": "images/inventory/item_164.webp",
-    "originalTitle": "Элемент 26-5",
-    "collectionTitle": "Походный набор садиста",
-    "collectionId": 24,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_164.webp"
   },
   {
     "id": 165,
-    "title": "Заначка «Модель корабля» (элемент 1/5)",
+    "title": "Элемент 27-1",
     "sellPrice": [],
-    "image": "images/inventory/item_165.webp",
-    "originalTitle": "Элемент 27-1",
-    "collectionTitle": "Модель корабля",
-    "collectionId": 27,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_165.webp"
   },
   {
     "id": 166,
-    "title": "Заначка «Модель корабля» (элемент 2/5)",
+    "title": "Элемент 27-2",
     "sellPrice": [],
-    "image": "images/inventory/item_166.webp",
-    "originalTitle": "Элемент 27-2",
-    "collectionTitle": "Модель корабля",
-    "collectionId": 27,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_166.webp"
   },
   {
     "id": 167,
-    "title": "Заначка «Модель корабля» (элемент 3/5)",
+    "title": "Элемент 27-3",
     "sellPrice": [],
-    "image": "images/inventory/item_167.webp",
-    "originalTitle": "Элемент 27-3",
-    "collectionTitle": "Модель корабля",
-    "collectionId": 27,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_167.webp"
   },
   {
     "id": 168,
-    "title": "Заначка «Модель корабля» (элемент 4/5)",
+    "title": "Элемент 27-4",
     "sellPrice": [],
-    "image": "images/inventory/item_168.webp",
-    "originalTitle": "Элемент 27-4",
-    "collectionTitle": "Модель корабля",
-    "collectionId": 27,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_168.webp"
   },
   {
     "id": 169,
-    "title": "Заначка «Модель корабля» (элемент 5/5)",
+    "title": "Элемент 27-5",
     "sellPrice": [],
-    "image": "images/inventory/item_169.webp",
-    "originalTitle": "Элемент 27-5",
-    "collectionTitle": "Модель корабля",
-    "collectionId": 27,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_169.webp"
   },
   {
     "id": 170,
-    "title": "Заначка «Бас-гитара» (элемент 1/5)",
+    "title": "Элемент 28-1",
     "sellPrice": [],
-    "image": "images/inventory/item_170.webp",
-    "originalTitle": "Элемент 28-1",
-    "collectionTitle": "Бас-гитара",
-    "collectionId": 28,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_170.webp"
   },
   {
     "id": 171,
-    "title": "Заначка «Бас-гитара» (элемент 2/5)",
+    "title": "Элемент 28-2",
     "sellPrice": [],
-    "image": "images/inventory/item_171.webp",
-    "originalTitle": "Элемент 28-2",
-    "collectionTitle": "Бас-гитара",
-    "collectionId": 28,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_171.webp"
   },
   {
     "id": 172,
-    "title": "Заначка «Бас-гитара» (элемент 3/5)",
+    "title": "Элемент 28-3",
     "sellPrice": [],
-    "image": "images/inventory/item_172.webp",
-    "originalTitle": "Элемент 28-3",
-    "collectionTitle": "Бас-гитара",
-    "collectionId": 28,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_172.webp"
   },
   {
     "id": 173,
-    "title": "Заначка «Бас-гитара» (элемент 4/5)",
+    "title": "Элемент 28-4",
     "sellPrice": [],
-    "image": "images/inventory/item_173.webp",
-    "originalTitle": "Элемент 28-4",
-    "collectionTitle": "Бас-гитара",
-    "collectionId": 28,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_173.webp"
   },
   {
     "id": 174,
-    "title": "Заначка «Бас-гитара» (элемент 5/5)",
+    "title": "Элемент 28-5",
     "sellPrice": [],
-    "image": "images/inventory/item_174.webp",
-    "originalTitle": "Элемент 28-5",
-    "collectionTitle": "Бас-гитара",
-    "collectionId": 28,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_174.webp"
   },
   {
     "id": 175,
-    "title": "Заначка «Набор провидца» (элемент 1/5)",
+    "title": "Элемент 29-1",
     "sellPrice": [],
-    "image": "images/inventory/item_175.webp",
-    "originalTitle": "Элемент 29-1",
-    "collectionTitle": "Набор провидца",
-    "collectionId": 29,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_175.webp"
   },
   {
     "id": 176,
-    "title": "Заначка «Набор провидца» (элемент 2/5)",
+    "title": "Элемент 29-2",
     "sellPrice": [],
-    "image": "images/inventory/item_176.webp",
-    "originalTitle": "Элемент 29-2",
-    "collectionTitle": "Набор провидца",
-    "collectionId": 29,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_176.webp"
   },
   {
     "id": 177,
-    "title": "Заначка «Набор провидца» (элемент 3/5)",
+    "title": "Элемент 29-3",
     "sellPrice": [],
-    "image": "images/inventory/item_177.webp",
-    "originalTitle": "Элемент 29-3",
-    "collectionTitle": "Набор провидца",
-    "collectionId": 29,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_177.webp"
   },
   {
     "id": 178,
-    "title": "Заначка «Набор провидца» (элемент 4/5)",
+    "title": "Элемент 29-4",
     "sellPrice": [],
-    "image": "images/inventory/item_178.webp",
-    "originalTitle": "Элемент 29-4",
-    "collectionTitle": "Набор провидца",
-    "collectionId": 29,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_178.webp"
   },
   {
     "id": 179,
-    "title": "Заначка «Набор провидца» (элемент 5/5)",
+    "title": "Элемент 29-5",
     "sellPrice": [],
-    "image": "images/inventory/item_179.webp",
-    "originalTitle": "Элемент 29-5",
-    "collectionTitle": "Набор провидца",
-    "collectionId": 29,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_179.webp"
   },
   {
     "id": 180,
-    "title": "Заначка «Гильотина» (элемент 1/5)",
+    "title": "Элемент 30-1",
     "sellPrice": [],
-    "image": "images/inventory/item_180.webp",
-    "originalTitle": "Элемент 30-1",
-    "collectionTitle": "Гильотина",
-    "collectionId": 30,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_180.webp"
   },
   {
     "id": 181,
-    "title": "Заначка «Гильотина» (элемент 2/5)",
+    "title": "Элемент 30-2",
     "sellPrice": [],
-    "image": "images/inventory/item_181.webp",
-    "originalTitle": "Элемент 30-2",
-    "collectionTitle": "Гильотина",
-    "collectionId": 30,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_181.webp"
   },
   {
     "id": 182,
-    "title": "Заначка «Гильотина» (элемент 3/5)",
+    "title": "Элемент 30-3",
     "sellPrice": [],
-    "image": "images/inventory/item_182.webp",
-    "originalTitle": "Элемент 30-3",
-    "collectionTitle": "Гильотина",
-    "collectionId": 30,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_182.webp"
   },
   {
     "id": 183,
-    "title": "Заначка «Гильотина» (элемент 4/5)",
+    "title": "Элемент 30-4",
     "sellPrice": [],
-    "image": "images/inventory/item_183.webp",
-    "originalTitle": "Элемент 30-4",
-    "collectionTitle": "Гильотина",
-    "collectionId": 30,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_183.webp"
   },
   {
     "id": 184,
-    "title": "Заначка «Гильотина» (элемент 5/5)",
+    "title": "Элемент 30-5",
     "sellPrice": [],
-    "image": "images/inventory/item_184.webp",
-    "originalTitle": "Элемент 30-5",
-    "collectionTitle": "Гильотина",
-    "collectionId": 30,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_184.webp"
   },
   {
     "id": 185,
-    "title": "Заначка «Гиперболойд» (элемент 1/5)",
+    "title": "Элемент 31-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_185.webp",
-    "originalTitle": "Элемент 31-1",
-    "collectionTitle": "Гиперболойд",
-    "collectionId": 31,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_185.webp"
   },
   {
     "id": 186,
-    "title": "Заначка «Гиперболойд» (элемент 2/5)",
+    "title": "Элемент 31-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_186.webp",
-    "originalTitle": "Элемент 31-2",
-    "collectionTitle": "Гиперболойд",
-    "collectionId": 31,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_186.webp"
   },
   {
     "id": 187,
-    "title": "Заначка «Гиперболойд» (элемент 3/5)",
+    "title": "Элемент 31-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_187.webp",
-    "originalTitle": "Элемент 31-3",
-    "collectionTitle": "Гиперболойд",
-    "collectionId": 31,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_187.webp"
   },
   {
     "id": 188,
-    "title": "Заначка «Гиперболойд» (элемент 4/5)",
+    "title": "Элемент 31-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_188.webp",
-    "originalTitle": "Элемент 31-4",
-    "collectionTitle": "Гиперболойд",
-    "collectionId": 31,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_188.webp"
   },
   {
     "id": 189,
-    "title": "Заначка «Гиперболойд» (элемент 5/5)",
+    "title": "Элемент 31-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_189.webp",
-    "originalTitle": "Элемент 31-5",
-    "collectionTitle": "Гиперболойд",
-    "collectionId": 31,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_189.webp"
   },
   {
     "id": 190,
-    "title": "Заначка «ПНВ» (элемент 1/5)",
+    "title": "Элемент 32-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_190.webp",
-    "originalTitle": "Элемент 32-1",
-    "collectionTitle": "ПНВ",
-    "collectionId": 32,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_190.webp"
   },
   {
     "id": 191,
-    "title": "Заначка «ПНВ» (элемент 2/5)",
+    "title": "Элемент 32-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_191.webp",
-    "originalTitle": "Элемент 32-2",
-    "collectionTitle": "ПНВ",
-    "collectionId": 32,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_191.webp"
   },
   {
     "id": 192,
-    "title": "Заначка «ПНВ» (элемент 3/5)",
+    "title": "Элемент 32-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_192.webp",
-    "originalTitle": "Элемент 32-3",
-    "collectionTitle": "ПНВ",
-    "collectionId": 32,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_192.webp"
   },
   {
     "id": 193,
-    "title": "Заначка «ПНВ» (элемент 4/5)",
+    "title": "Элемент 32-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_193.webp",
-    "originalTitle": "Элемент 32-4",
-    "collectionTitle": "ПНВ",
-    "collectionId": 32,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_193.webp"
   },
   {
     "id": 194,
-    "title": "Заначка «ПНВ» (элемент 5/5)",
+    "title": "Элемент 32-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_194.webp",
-    "originalTitle": "Элемент 32-5",
-    "collectionTitle": "ПНВ",
-    "collectionId": 32,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_194.webp"
   },
   {
     "id": 195,
-    "title": "Заначка «ЭВМ» (элемент 1/5)",
+    "title": "Элемент 33-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_195.webp",
-    "originalTitle": "Элемент 33-1",
-    "collectionTitle": "ЭВМ",
-    "collectionId": 33,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_195.webp"
   },
   {
     "id": 196,
-    "title": "Заначка «ЭВМ» (элемент 2/5)",
+    "title": "Элемент 33-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_196.webp",
-    "originalTitle": "Элемент 33-2",
-    "collectionTitle": "ЭВМ",
-    "collectionId": 33,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_196.webp"
   },
   {
     "id": 197,
-    "title": "Заначка «ЭВМ» (элемент 3/5)",
+    "title": "Элемент 33-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_197.webp",
-    "originalTitle": "Элемент 33-3",
-    "collectionTitle": "ЭВМ",
-    "collectionId": 33,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_197.webp"
   },
   {
     "id": 198,
-    "title": "Заначка «ЭВМ» (элемент 4/5)",
+    "title": "Элемент 33-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_198.webp",
-    "originalTitle": "Элемент 33-4",
-    "collectionTitle": "ЭВМ",
-    "collectionId": 33,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_198.webp"
   },
   {
     "id": 199,
-    "title": "Заначка «ЭВМ» (элемент 5/5)",
+    "title": "Элемент 33-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_199.webp",
-    "originalTitle": "Элемент 33-5",
-    "collectionTitle": "ЭВМ",
-    "collectionId": 33,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_199.webp"
   },
   {
     "id": 200,
-    "title": "Заначка «Медведь» (элемент 1/5)",
+    "title": "Элемент 34-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_200.webp",
-    "originalTitle": "Элемент 34-1",
-    "collectionTitle": "Медведь",
-    "collectionId": 34,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_200.webp"
   },
   {
     "id": 201,
-    "title": "Заначка «Медведь» (элемент 2/5)",
+    "title": "Элемент 34-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_201.webp",
-    "originalTitle": "Элемент 34-2",
-    "collectionTitle": "Медведь",
-    "collectionId": 34,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_201.webp"
   },
   {
     "id": 202,
-    "title": "Заначка «Медведь» (элемент 3/5)",
+    "title": "Элемент 34-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_202.webp",
-    "originalTitle": "Элемент 34-3",
-    "collectionTitle": "Медведь",
-    "collectionId": 34,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_202.webp"
   },
   {
     "id": 203,
-    "title": "Заначка «Медведь» (элемент 4/5)",
+    "title": "Элемент 34-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_203.webp",
-    "originalTitle": "Элемент 34-4",
-    "collectionTitle": "Медведь",
-    "collectionId": 34,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_203.webp"
   },
   {
     "id": 204,
-    "title": "Заначка «Медведь» (элемент 5/5)",
+    "title": "Элемент 34-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_204.webp",
-    "originalTitle": "Элемент 34-5",
-    "collectionTitle": "Медведь",
-    "collectionId": 34,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_204.webp"
   },
   {
     "id": 205,
@@ -2990,6 +2140,306 @@
     "image": "images/inventory/item_258.webp"
   },
   {
+    "id": 259,
+    "title": "Мутаген I-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_259.webp"
+  },
+  {
+    "id": 260,
+    "title": "Мутаген I-2",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_260.webp"
+  },
+  {
+    "id": 261,
+    "title": "Мутаген I-3",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_261.webp"
+  },
+  {
+    "id": 262,
+    "title": "Мутаген I-4",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_262.webp"
+  },
+  {
+    "id": 263,
+    "title": "Мутаген I-5",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_263.webp"
+  },
+  {
+    "id": 264,
+    "title": "Мутаген I-6",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_264.webp"
+  },
+  {
+    "id": 265,
+    "title": "Мутаген I-7",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_265.webp"
+  },
+  {
+    "id": 266,
+    "title": "Мутаген I-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_266.webp"
+  },
+  {
+    "id": 267,
+    "title": "Мутаген I-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_267.webp"
+  },
+  {
+    "id": 268,
+    "title": "Мутаген I-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_268.webp"
+  },
+  {
+    "id": 269,
+    "title": "Мутаген A-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_269.webp"
+  },
+  {
+    "id": 270,
+    "title": "Мутаген A-2",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_270.webp"
+  },
+  {
+    "id": 271,
+    "title": "Мутаген A-3",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_271.webp"
+  },
+  {
+    "id": 272,
+    "title": "Мутаген A-4",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_272.webp"
+  },
+  {
+    "id": 273,
+    "title": "Мутаген A-5",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_273.webp"
+  },
+  {
+    "id": 274,
+    "title": "Мутаген A-6",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_274.webp"
+  },
+  {
+    "id": 275,
+    "title": "Мутаген A-7",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_275.webp"
+  },
+  {
+    "id": 276,
+    "title": "Мутаген A-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_276.webp"
+  },
+  {
+    "id": 277,
+    "title": "Мутаген A-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_277.webp"
+  },
+  {
+    "id": 278,
+    "title": "Мутаген A-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_278.webp"
+  },
+  {
+    "id": 279,
+    "title": "Мутаген X-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_279.webp"
+  },
+  {
+    "id": 280,
+    "title": "Мутаген X-2",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_280.webp"
+  },
+  {
+    "id": 281,
+    "title": "Мутаген X-3",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_281.webp"
+  },
+  {
+    "id": 282,
+    "title": "Мутаген X-4",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_282.webp"
+  },
+  {
+    "id": 283,
+    "title": "Мутаген X-5",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_283.webp"
+  },
+  {
+    "id": 284,
+    "title": "Мутаген X-6",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_284.webp"
+  },
+  {
+    "id": 285,
+    "title": "Мутаген X-7",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_285.webp"
+  },
+  {
+    "id": 286,
+    "title": "Мутаген X-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_286.webp"
+  },
+  {
+    "id": 287,
+    "title": "Мутаген X-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_287.webp"
+  },
+  {
+    "id": 288,
+    "title": "Мутаген X-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_288.webp"
+  },
+  {
     "id": 289,
     "title": "Драный цилиндр",
     "sellPrice": {
@@ -3021,153 +2471,103 @@
   },
   {
     "id": 292,
-    "title": "Заначка «Квазимодо» (элемент 1/5)",
+    "title": "Элемент 35-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_292.webp",
-    "originalTitle": "Элемент 35-1",
-    "collectionTitle": "Квазимодо",
-    "collectionId": 35,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_292.webp"
   },
   {
     "id": 293,
-    "title": "Заначка «Квазимодо» (элемент 2/5)",
+    "title": "Элемент 35-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_293.webp",
-    "originalTitle": "Элемент 35-2",
-    "collectionTitle": "Квазимодо",
-    "collectionId": 35,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_293.webp"
   },
   {
     "id": 294,
-    "title": "Заначка «Квазимодо» (элемент 3/5)",
+    "title": "Элемент 35-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_294.webp",
-    "originalTitle": "Элемент 35-3",
-    "collectionTitle": "Квазимодо",
-    "collectionId": 35,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_294.webp"
   },
   {
     "id": 295,
-    "title": "Заначка «Квазимодо» (элемент 4/5)",
+    "title": "Элемент 35-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_295.webp",
-    "originalTitle": "Элемент 35-4",
-    "collectionTitle": "Квазимодо",
-    "collectionId": 35,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_295.webp"
   },
   {
     "id": 296,
-    "title": "Заначка «Квазимодо» (элемент 5/5)",
+    "title": "Элемент 35-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_296.webp",
-    "originalTitle": "Элемент 35-5",
-    "collectionTitle": "Квазимодо",
-    "collectionId": 35,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_296.webp"
   },
   {
     "id": 297,
-    "title": "Заначка «Волк» (элемент 1/5)",
+    "title": "Элемент 36-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_297.webp",
-    "originalTitle": "Элемент 36-1",
-    "collectionTitle": "Волк",
-    "collectionId": 36,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_297.webp"
   },
   {
     "id": 298,
-    "title": "Заначка «Волк» (элемент 2/5)",
+    "title": "Элемент 36-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_298.webp",
-    "originalTitle": "Элемент 36-2",
-    "collectionTitle": "Волк",
-    "collectionId": 36,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_298.webp"
   },
   {
     "id": 299,
-    "title": "Заначка «Волк» (элемент 3/5)",
+    "title": "Элемент 36-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_299.webp",
-    "originalTitle": "Элемент 36-3",
-    "collectionTitle": "Волк",
-    "collectionId": 36,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_299.webp"
   },
   {
     "id": 300,
-    "title": "Заначка «Волк» (элемент 4/5)",
+    "title": "Элемент 36-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_300.webp",
-    "originalTitle": "Элемент 36-4",
-    "collectionTitle": "Волк",
-    "collectionId": 36,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_300.webp"
   },
   {
     "id": 301,
-    "title": "Заначка «Волк» (элемент 5/5)",
+    "title": "Элемент 36-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_301.webp",
-    "originalTitle": "Элемент 36-5",
-    "collectionTitle": "Волк",
-    "collectionId": 36,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_301.webp"
   },
   {
     "id": 302,
@@ -3181,228 +2581,153 @@
   },
   {
     "id": 303,
-    "title": "Заначка «Гербарий» (элемент 4/5)",
+    "title": "Элемент 37-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_303.webp",
-    "originalTitle": "Элемент 37-4",
-    "collectionTitle": "Гербарий",
-    "collectionId": 37,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_303.webp"
   },
   {
     "id": 304,
-    "title": "Заначка «Гербарий» (элемент 3/5)",
+    "title": "Элемент 37-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_304.webp",
-    "originalTitle": "Элемент 37-3",
-    "collectionTitle": "Гербарий",
-    "collectionId": 37,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_304.webp"
   },
   {
     "id": 305,
-    "title": "Заначка «Гербарий» (элемент 2/5)",
+    "title": "Элемент 37-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_305.webp",
-    "originalTitle": "Элемент 37-2",
-    "collectionTitle": "Гербарий",
-    "collectionId": 37,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_305.webp"
   },
   {
     "id": 306,
-    "title": "Заначка «Гербарий» (элемент 1/5)",
+    "title": "Элемент 37-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_306.webp",
-    "originalTitle": "Элемент 37-1",
-    "collectionTitle": "Гербарий",
-    "collectionId": 37,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_306.webp"
   },
   {
     "id": 307,
-    "title": "Заначка «Коктейль ведьмы» (элемент 1/5)",
+    "title": "Элемент 38-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_307.webp",
-    "originalTitle": "Элемент 38-1",
-    "collectionTitle": "Коктейль ведьмы",
-    "collectionId": 38,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_307.webp"
   },
   {
     "id": 308,
-    "title": "Заначка «Коктейль ведьмы» (элемент 2/5)",
+    "title": "Элемент 38-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_308.webp",
-    "originalTitle": "Элемент 38-2",
-    "collectionTitle": "Коктейль ведьмы",
-    "collectionId": 38,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_308.webp"
   },
   {
     "id": 309,
-    "title": "Заначка «Коктейль ведьмы» (элемент 3/5)",
+    "title": "Элемент 38-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_309.webp",
-    "originalTitle": "Элемент 38-3",
-    "collectionTitle": "Коктейль ведьмы",
-    "collectionId": 38,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_309.webp"
   },
   {
     "id": 310,
-    "title": "Заначка «Коктейль ведьмы» (элемент 4/5)",
+    "title": "Элемент 38-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_310.webp",
-    "originalTitle": "Элемент 38-4",
-    "collectionTitle": "Коктейль ведьмы",
-    "collectionId": 38,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_310.webp"
   },
   {
     "id": 311,
-    "title": "Заначка «Коктейль ведьмы» (элемент 5/5)",
+    "title": "Элемент 38-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_311.webp",
-    "originalTitle": "Элемент 38-5",
-    "collectionTitle": "Коктейль ведьмы",
-    "collectionId": 38,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_311.webp"
   },
   {
     "id": 312,
-    "title": "Заначка «Существа в клетке» (элемент 1/5)",
+    "title": "Элемент 39-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_312.webp",
-    "originalTitle": "Элемент 39-1",
-    "collectionTitle": "Существа в клетке",
-    "collectionId": 39,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_312.webp"
   },
   {
     "id": 313,
-    "title": "Заначка «Существа в клетке» (элемент 2/5)",
+    "title": "Элемент 39-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_313.webp",
-    "originalTitle": "Элемент 39-2",
-    "collectionTitle": "Существа в клетке",
-    "collectionId": 39,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_313.webp"
   },
   {
     "id": 314,
-    "title": "Заначка «Существа в клетке» (элемент 3/5)",
+    "title": "Элемент 39-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_314.webp",
-    "originalTitle": "Элемент 39-3",
-    "collectionTitle": "Существа в клетке",
-    "collectionId": 39,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_314.webp"
   },
   {
     "id": 315,
-    "title": "Заначка «Существа в клетке» (элемент 4/5)",
+    "title": "Элемент 39-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_315.webp",
-    "originalTitle": "Элемент 39-4",
-    "collectionTitle": "Существа в клетке",
-    "collectionId": 39,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_315.webp"
   },
   {
     "id": 316,
-    "title": "Заначка «Существа в клетке» (элемент 5/5)",
+    "title": "Элемент 39-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_316.webp",
-    "originalTitle": "Элемент 39-5",
-    "collectionTitle": "Существа в клетке",
-    "collectionId": 39,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_316.webp"
   },
   {
     "id": 317,
-    "title": "Заначка «Гербарий» (элемент 5/5)",
+    "title": "Элемент 37-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_317.webp",
-    "originalTitle": "Элемент 37-5",
-    "collectionTitle": "Гербарий",
-    "collectionId": 37,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_317.webp"
   },
   {
     "id": 318,
@@ -3496,78 +2821,53 @@
   },
   {
     "id": 327,
-    "title": "Заначка «Лемур» (элемент 1/5)",
+    "title": "Элемент 40-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_327.webp",
-    "originalTitle": "Элемент 40-1",
-    "collectionTitle": "Лемур",
-    "collectionId": 40,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_327.webp"
   },
   {
     "id": 328,
-    "title": "Заначка «Лемур» (элемент 2/5)",
+    "title": "Элемент 40-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_328.webp",
-    "originalTitle": "Элемент 40-2",
-    "collectionTitle": "Лемур",
-    "collectionId": 40,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_328.webp"
   },
   {
     "id": 329,
-    "title": "Заначка «Лемур» (элемент 3/5)",
+    "title": "Элемент 40-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_329.webp",
-    "originalTitle": "Элемент 40-3",
-    "collectionTitle": "Лемур",
-    "collectionId": 40,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_329.webp"
   },
   {
     "id": 330,
-    "title": "Заначка «Лемур» (элемент 4/5)",
+    "title": "Элемент 40-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_330.webp",
-    "originalTitle": "Элемент 40-4",
-    "collectionTitle": "Лемур",
-    "collectionId": 40,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_330.webp"
   },
   {
     "id": 331,
-    "title": "Заначка «Лемур» (элемент 5/5)",
+    "title": "Элемент 40-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_331.webp",
-    "originalTitle": "Элемент 40-5",
-    "collectionTitle": "Лемур",
-    "collectionId": 40,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_331.webp"
   },
   {
     "id": 332,
@@ -3590,19 +2890,684 @@
     "image": "images/inventory/item_333.webp"
   },
   {
+    "id": 334,
+    "title": "Мутаген F-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_334.webp"
+  },
+  {
+    "id": 335,
+    "title": "Мутаген F-2",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_335.webp"
+  },
+  {
+    "id": 336,
+    "title": "Мутаген F-3",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_336.webp"
+  },
+  {
+    "id": 337,
+    "title": "Мутаген F-4",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_337.webp"
+  },
+  {
+    "id": 338,
+    "title": "Мутаген F-5",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_338.webp"
+  },
+  {
+    "id": 339,
+    "title": "Мутаген F-6",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_339.webp"
+  },
+  {
+    "id": 340,
+    "title": "Мутаген F-7",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_340.webp"
+  },
+  {
+    "id": 341,
+    "title": "Мутаген F-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_341.webp"
+  },
+  {
+    "id": 342,
+    "title": "Мутаген F-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_342.webp"
+  },
+  {
+    "id": 343,
+    "title": "Мутаген F-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_343.webp"
+  },
+  {
+    "id": 344,
+    "title": "Мутаген S-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_344.webp"
+  },
+  {
+    "id": 345,
+    "title": "Мутаген S-2",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_345.webp"
+  },
+  {
+    "id": 346,
+    "title": "Мутаген S-3",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_346.webp"
+  },
+  {
+    "id": 347,
+    "title": "Мутаген S-4",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_347.webp"
+  },
+  {
+    "id": 348,
+    "title": "Мутаген S-5",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_348.webp"
+  },
+  {
+    "id": 349,
+    "title": "Мутаген S-6",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_349.webp"
+  },
+  {
+    "id": 350,
+    "title": "Мутаген S-7",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_350.webp"
+  },
+  {
+    "id": 351,
+    "title": "Мутаген S-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_351.webp"
+  },
+  {
+    "id": 352,
+    "title": "Мутаген S-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_352.webp"
+  },
+  {
+    "id": 353,
+    "title": "Мутаген S-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_353.webp"
+  },
+  {
+    "id": 354,
+    "title": "Мутаген Z-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_354.webp"
+  },
+  {
+    "id": 355,
+    "title": "Мутаген Z-2",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_355.webp"
+  },
+  {
+    "id": 356,
+    "title": "Мутаген Z-3",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_356.webp"
+  },
+  {
+    "id": 357,
+    "title": "Мутаген Z-4",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_357.webp"
+  },
+  {
+    "id": 358,
+    "title": "Мутаген Z-5",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_358.webp"
+  },
+  {
+    "id": 359,
+    "title": "Мутаген Z-6",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_359.webp"
+  },
+  {
+    "id": 360,
+    "title": "Мутаген Z-7",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_360.webp"
+  },
+  {
+    "id": 361,
+    "title": "Мутаген Z-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_361.webp"
+  },
+  {
+    "id": 362,
+    "title": "Мутаген Z-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_362.webp"
+  },
+  {
+    "id": 363,
+    "title": "Мутаген Z-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_363.webp"
+  },
+  {
+    "id": 364,
+    "title": "Мутаген W-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_364.webp"
+  },
+  {
+    "id": 365,
+    "title": "Мутаген W-2",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_365.webp"
+  },
+  {
+    "id": 366,
+    "title": "Мутаген W-3",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_366.webp"
+  },
+  {
+    "id": 367,
+    "title": "Мутаген W-4",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_367.webp"
+  },
+  {
+    "id": 368,
+    "title": "Мутаген W-5",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_368.webp"
+  },
+  {
+    "id": 369,
+    "title": "Мутаген W-6",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_369.webp"
+  },
+  {
+    "id": 370,
+    "title": "Мутаген W-7",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_370.webp"
+  },
+  {
+    "id": 371,
+    "title": "Мутаген W-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_371.webp"
+  },
+  {
+    "id": 372,
+    "title": "Мутаген W-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_372.webp"
+  },
+  {
+    "id": 373,
+    "title": "Мутаген W-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_373.webp"
+  },
+  {
     "id": 374,
-    "title": "Заначка «Примус» (элемент 1/5)",
+    "title": "Элемент 41-1",
     "sellPrice": {
       "currency1": 10,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_374.webp",
-    "originalTitle": "Элемент 41-1",
-    "collectionTitle": "Примус",
-    "collectionId": 41,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_374.webp"
+  },
+  {
+    "id": 375,
+    "title": "W-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_375.webp"
+  },
+  {
+    "id": 376,
+    "title": "W-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_376.webp"
+  },
+  {
+    "id": 377,
+    "title": "W-8",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_377.webp"
+  },
+  {
+    "id": 378,
+    "title": "W-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_378.webp"
+  },
+  {
+    "id": 379,
+    "title": "W-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_379.webp"
+  },
+  {
+    "id": 380,
+    "title": "W-9",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_380.webp"
+  },
+  {
+    "id": 381,
+    "title": "W-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_381.webp"
+  },
+  {
+    "id": 382,
+    "title": "W-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_382.webp"
+  },
+  {
+    "id": 383,
+    "title": "W-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_383.webp"
+  },
+  {
+    "id": 384,
+    "title": "W-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_384.webp"
+  },
+  {
+    "id": 385,
+    "title": "W-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_385.webp"
+  },
+  {
+    "id": 386,
+    "title": "W-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_386.webp"
+  },
+  {
+    "id": 387,
+    "title": "W-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_387.webp"
+  },
+  {
+    "id": 388,
+    "title": "W-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_388.webp"
+  },
+  {
+    "id": 389,
+    "title": "W-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_389.webp"
+  },
+  {
+    "id": 390,
+    "title": "W-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_390.webp"
+  },
+  {
+    "id": 391,
+    "title": "W-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_391.webp"
+  },
+  {
+    "id": 392,
+    "title": "W-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_392.webp"
+  },
+  {
+    "id": 393,
+    "title": "W-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_393.webp"
+  },
+  {
+    "id": 394,
+    "title": "W-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_394.webp"
+  },
+  {
+    "id": 395,
+    "title": "W-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_395.webp"
+  },
+  {
+    "id": 396,
+    "title": "W-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_396.webp"
+  },
+  {
+    "id": 397,
+    "title": "W-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_397.webp"
+  },
+  {
+    "id": 398,
+    "title": "W-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_398.webp"
+  },
+  {
+    "id": 399,
+    "title": "W-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_399.webp"
+  },
+  {
+    "id": 400,
+    "title": "W-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_400.webp"
+  },
+  {
+    "id": 401,
+    "title": "W-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_401.webp"
   },
   {
     "id": 402,
@@ -3666,138 +3631,93 @@
   },
   {
     "id": 408,
-    "title": "Заначка «Примус» (элемент 2/5)",
+    "title": "Элемент 41-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_408.webp",
-    "originalTitle": "Элемент 41-2",
-    "collectionTitle": "Примус",
-    "collectionId": 41,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_408.webp"
   },
   {
     "id": 409,
-    "title": "Заначка «Примус» (элемент 3/5)",
+    "title": "Элемент 41-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_409.webp",
-    "originalTitle": "Элемент 41-3",
-    "collectionTitle": "Примус",
-    "collectionId": 41,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_409.webp"
   },
   {
     "id": 410,
-    "title": "Заначка «Примус» (элемент 4/5)",
+    "title": "Элемент 41-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_410.webp",
-    "originalTitle": "Элемент 41-4",
-    "collectionTitle": "Примус",
-    "collectionId": 41,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_410.webp"
   },
   {
     "id": 411,
-    "title": "Заначка «Примус» (элемент 5/5)",
+    "title": "Элемент 41-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_411.webp",
-    "originalTitle": "Элемент 41-5",
-    "collectionTitle": "Примус",
-    "collectionId": 41,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_411.webp"
   },
   {
     "id": 412,
-    "title": "Заначка «Кристальный эликсир» (элемент 1/5)",
+    "title": "Элемент 42-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_412.webp",
-    "originalTitle": "Элемент 42-1",
-    "collectionTitle": "Кристальный эликсир",
-    "collectionId": 42,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_412.webp"
   },
   {
     "id": 413,
-    "title": "Заначка «Кристальный эликсир» (элемент 2/5)",
+    "title": "Элемент 42-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_413.webp",
-    "originalTitle": "Элемент 42-2",
-    "collectionTitle": "Кристальный эликсир",
-    "collectionId": 42,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_413.webp"
   },
   {
     "id": 414,
-    "title": "Заначка «Кристальный эликсир» (элемент 3/5)",
+    "title": "Элемент 42-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_414.webp",
-    "originalTitle": "Элемент 42-3",
-    "collectionTitle": "Кристальный эликсир",
-    "collectionId": 42,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_414.webp"
   },
   {
     "id": 415,
-    "title": "Заначка «Кристальный эликсир» (элемент 4/5)",
+    "title": "Элемент 42-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_415.webp",
-    "originalTitle": "Элемент 42-4",
-    "collectionTitle": "Кристальный эликсир",
-    "collectionId": 42,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_415.webp"
   },
   {
     "id": 416,
-    "title": "Заначка «Кристальный эликсир» (элемент 5/5)",
+    "title": "Элемент 42-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_416.webp",
-    "originalTitle": "Элемент 42-5",
-    "collectionTitle": "Кристальный эликсир",
-    "collectionId": 42,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_416.webp"
   },
   {
     "id": 417,
@@ -3811,78 +3731,53 @@
   },
   {
     "id": 418,
-    "title": "Заначка «Набор черепов» (элемент 1/5)",
+    "title": "Элемент 43-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_418.webp",
-    "originalTitle": "Элемент 43-1",
-    "collectionTitle": "Набор черепов",
-    "collectionId": 43,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_418.webp"
   },
   {
     "id": 419,
-    "title": "Заначка «Набор черепов» (элемент 2/5)",
+    "title": "Элемент 43-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_419.webp",
-    "originalTitle": "Элемент 43-2",
-    "collectionTitle": "Набор черепов",
-    "collectionId": 43,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_419.webp"
   },
   {
     "id": 420,
-    "title": "Заначка «Набор черепов» (элемент 3/5)",
+    "title": "Элемент 43-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_420.webp",
-    "originalTitle": "Элемент 43-3",
-    "collectionTitle": "Набор черепов",
-    "collectionId": 43,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_420.webp"
   },
   {
     "id": 421,
-    "title": "Заначка «Набор черепов» (элемент 4/5)",
+    "title": "Элемент 43-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_421.webp",
-    "originalTitle": "Элемент 43-4",
-    "collectionTitle": "Набор черепов",
-    "collectionId": 43,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_421.webp"
   },
   {
     "id": 422,
-    "title": "Заначка «Набор черепов» (элемент 5/5)",
+    "title": "Элемент 43-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_422.webp",
-    "originalTitle": "Элемент 43-5",
-    "collectionTitle": "Набор черепов",
-    "collectionId": 43,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_422.webp"
   },
   {
     "id": 423,
@@ -3966,18 +3861,13 @@
   },
   {
     "id": 431,
-    "title": "Заначка «Деньги и опыт x2» (элемент 1/1)",
+    "title": "Элемент 44-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_431.webp",
-    "originalTitle": "Элемент 44-1",
-    "collectionTitle": "Деньги и опыт x2",
-    "collectionId": 44,
-    "elementIndex": 1,
-    "totalElements": 1
+    "image": "images/inventory/item_431.webp"
   },
   {
     "id": 432,
@@ -3991,33 +3881,23 @@
   },
   {
     "id": 433,
-    "title": "Заначка «Деньги и опыт x3» (элемент 1/1)",
+    "title": "Элемент 45-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_433.webp",
-    "originalTitle": "Элемент 45-1",
-    "collectionTitle": "Деньги и опыт x3",
-    "collectionId": 45,
-    "elementIndex": 1,
-    "totalElements": 1
+    "image": "images/inventory/item_433.webp"
   },
   {
     "id": 434,
-    "title": "Заначка «1500 опыта» (элемент 1/1)",
+    "title": "Элемент 46-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_434.webp",
-    "originalTitle": "Элемент 46-1",
-    "collectionTitle": "1500 опыта",
-    "collectionId": 46,
-    "elementIndex": 1,
-    "totalElements": 1
+    "image": "images/inventory/item_434.webp"
   },
   {
     "id": 435,
@@ -4028,6 +3908,96 @@
       "currency3": 0
     },
     "image": "images/inventory/item_435.webp"
+  },
+  {
+    "id": 439,
+    "title": "W-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_439.webp"
+  },
+  {
+    "id": 440,
+    "title": "W-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_440.webp"
+  },
+  {
+    "id": 441,
+    "title": "W-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_441.webp"
+  },
+  {
+    "id": 442,
+    "title": "W-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_442.webp"
+  },
+  {
+    "id": 443,
+    "title": "W-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_443.webp"
+  },
+  {
+    "id": 444,
+    "title": "W-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_444.webp"
+  },
+  {
+    "id": 445,
+    "title": "W-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_445.webp"
+  },
+  {
+    "id": 446,
+    "title": "W-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_446.webp"
+  },
+  {
+    "id": 447,
+    "title": "W-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_447.webp"
   },
   {
     "id": 448,
@@ -4091,453 +4061,303 @@
   },
   {
     "id": 454,
-    "title": "Заначка «Клинок» (элемент 1/5)",
+    "title": "Элемент 50-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_454.webp",
-    "originalTitle": "Элемент 50-1",
-    "collectionTitle": "Клинок",
-    "collectionId": 47,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_454.webp"
   },
   {
     "id": 455,
-    "title": "Заначка «Клинок» (элемент 2/5)",
+    "title": "Элемент 50-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_455.webp",
-    "originalTitle": "Элемент 50-2",
-    "collectionTitle": "Клинок",
-    "collectionId": 47,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_455.webp"
   },
   {
     "id": 456,
-    "title": "Заначка «Клинок» (элемент 3/5)",
+    "title": "Элемент 50-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_456.webp",
-    "originalTitle": "Элемент 50-3",
-    "collectionTitle": "Клинок",
-    "collectionId": 47,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_456.webp"
   },
   {
     "id": 457,
-    "title": "Заначка «Клинок» (элемент 4/5)",
+    "title": "Элемент 50-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_457.webp",
-    "originalTitle": "Элемент 50-4",
-    "collectionTitle": "Клинок",
-    "collectionId": 47,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_457.webp"
   },
   {
     "id": 458,
-    "title": "Заначка «Клинок» (элемент 5/5)",
+    "title": "Элемент 50-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_458.webp",
-    "originalTitle": "Элемент 50-5",
-    "collectionTitle": "Клинок",
-    "collectionId": 47,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_458.webp"
   },
   {
     "id": 459,
-    "title": "Заначка «Палица» (элемент 1/5)",
+    "title": "Элемент 51-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_459.webp",
-    "originalTitle": "Элемент 51-1",
-    "collectionTitle": "Палица",
-    "collectionId": 48,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_459.webp"
   },
   {
     "id": 460,
-    "title": "Заначка «Палица» (элемент 2/5)",
+    "title": "Элемент 51-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_460.webp",
-    "originalTitle": "Элемент 51-2",
-    "collectionTitle": "Палица",
-    "collectionId": 48,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_460.webp"
   },
   {
     "id": 461,
-    "title": "Заначка «Палица» (элемент 3/5)",
+    "title": "Элемент 51-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_461.webp",
-    "originalTitle": "Элемент 51-3",
-    "collectionTitle": "Палица",
-    "collectionId": 48,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_461.webp"
   },
   {
     "id": 462,
-    "title": "Заначка «Палица» (элемент 4/5)",
+    "title": "Элемент 51-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_462.webp",
-    "originalTitle": "Элемент 51-4",
-    "collectionTitle": "Палица",
-    "collectionId": 48,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_462.webp"
   },
   {
     "id": 463,
-    "title": "Заначка «Палица» (элемент 5/5)",
+    "title": "Элемент 51-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_463.webp",
-    "originalTitle": "Элемент 51-5",
-    "collectionTitle": "Палица",
-    "collectionId": 48,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_463.webp"
   },
   {
     "id": 464,
-    "title": "Заначка «Череподробитель» (элемент 1/5)",
+    "title": "Элемент 52-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_464.webp",
-    "originalTitle": "Элемент 52-1",
-    "collectionTitle": "Череподробитель",
-    "collectionId": 49,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_464.webp"
   },
   {
     "id": 465,
-    "title": "Заначка «Череподробитель» (элемент 2/5)",
+    "title": "Элемент 52-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_465.webp",
-    "originalTitle": "Элемент 52-2",
-    "collectionTitle": "Череподробитель",
-    "collectionId": 49,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_465.webp"
   },
   {
     "id": 466,
-    "title": "Заначка «Череподробитель» (элемент 3/5)",
+    "title": "Элемент 52-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_466.webp",
-    "originalTitle": "Элемент 52-3",
-    "collectionTitle": "Череподробитель",
-    "collectionId": 49,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_466.webp"
   },
   {
     "id": 467,
-    "title": "Заначка «Череподробитель» (элемент 4/5)",
+    "title": "Элемент 52-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_467.webp",
-    "originalTitle": "Элемент 52-4",
-    "collectionTitle": "Череподробитель",
-    "collectionId": 49,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_467.webp"
   },
   {
     "id": 468,
-    "title": "Заначка «Череподробитель» (элемент 5/5)",
+    "title": "Элемент 52-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_468.webp",
-    "originalTitle": "Элемент 52-5",
-    "collectionTitle": "Череподробитель",
-    "collectionId": 49,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_468.webp"
   },
   {
     "id": 469,
-    "title": "Заначка «Моргенштерн» (элемент 1/5)",
+    "title": "Элемент 53-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_469.webp",
-    "originalTitle": "Элемент 53-1",
-    "collectionTitle": "Моргенштерн",
-    "collectionId": 50,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_469.webp"
   },
   {
     "id": 470,
-    "title": "Заначка «Моргенштерн» (элемент 2/5)",
+    "title": "Элемент 53-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_470.webp",
-    "originalTitle": "Элемент 53-2",
-    "collectionTitle": "Моргенштерн",
-    "collectionId": 50,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_470.webp"
   },
   {
     "id": 471,
-    "title": "Заначка «Моргенштерн» (элемент 3/5)",
+    "title": "Элемент 53-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_471.webp",
-    "originalTitle": "Элемент 53-3",
-    "collectionTitle": "Моргенштерн",
-    "collectionId": 50,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_471.webp"
   },
   {
     "id": 472,
-    "title": "Заначка «Моргенштерн» (элемент 4/5)",
+    "title": "Элемент 53-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_472.webp",
-    "originalTitle": "Элемент 53-4",
-    "collectionTitle": "Моргенштерн",
-    "collectionId": 50,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_472.webp"
   },
   {
     "id": 473,
-    "title": "Заначка «Моргенштерн» (элемент 5/5)",
+    "title": "Элемент 53-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_473.webp",
-    "originalTitle": "Элемент 53-5",
-    "collectionTitle": "Моргенштерн",
-    "collectionId": 50,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_473.webp"
   },
   {
     "id": 474,
-    "title": "Заначка «Алебарда» (элемент 1/5)",
+    "title": "Элемент 54-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_474.webp",
-    "originalTitle": "Элемент 54-1",
-    "collectionTitle": "Алебарда",
-    "collectionId": 51,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_474.webp"
   },
   {
     "id": 475,
-    "title": "Заначка «Алебарда» (элемент 2/5)",
+    "title": "Элемент 54-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_475.webp",
-    "originalTitle": "Элемент 54-2",
-    "collectionTitle": "Алебарда",
-    "collectionId": 51,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_475.webp"
   },
   {
     "id": 476,
-    "title": "Заначка «Алебарда» (элемент 3/5)",
+    "title": "Элемент 54-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_476.webp",
-    "originalTitle": "Элемент 54-3",
-    "collectionTitle": "Алебарда",
-    "collectionId": 51,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_476.webp"
   },
   {
     "id": 477,
-    "title": "Заначка «Алебарда» (элемент 4/5)",
+    "title": "Элемент 54-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_477.webp",
-    "originalTitle": "Элемент 54-4",
-    "collectionTitle": "Алебарда",
-    "collectionId": 51,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_477.webp"
   },
   {
     "id": 478,
-    "title": "Заначка «Алебарда» (элемент 5/5)",
+    "title": "Элемент 54-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_478.webp",
-    "originalTitle": "Элемент 54-5",
-    "collectionTitle": "Алебарда",
-    "collectionId": 51,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_478.webp"
   },
   {
     "id": 479,
-    "title": "Заначка «Пиломеч» (элемент 1/5)",
+    "title": "Элемент 55-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_479.webp",
-    "originalTitle": "Элемент 55-1",
-    "collectionTitle": "Пиломеч",
-    "collectionId": 52,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_479.webp"
   },
   {
     "id": 480,
-    "title": "Заначка «Пиломеч» (элемент 2/5)",
+    "title": "Элемент 55-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_480.webp",
-    "originalTitle": "Элемент 55-2",
-    "collectionTitle": "Пиломеч",
-    "collectionId": 52,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_480.webp"
   },
   {
     "id": 481,
-    "title": "Заначка «Пиломеч» (элемент 3/5)",
+    "title": "Элемент 55-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_481.webp",
-    "originalTitle": "Элемент 55-3",
-    "collectionTitle": "Пиломеч",
-    "collectionId": 52,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_481.webp"
   },
   {
     "id": 482,
-    "title": "Заначка «Пиломеч» (элемент 4/5)",
+    "title": "Элемент 55-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_482.webp",
-    "originalTitle": "Элемент 55-4",
-    "collectionTitle": "Пиломеч",
-    "collectionId": 52,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_482.webp"
   },
   {
     "id": 483,
-    "title": "Заначка «Пиломеч» (элемент 5/5)",
+    "title": "Элемент 55-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_483.webp",
-    "originalTitle": "Элемент 55-5",
-    "collectionTitle": "Пиломеч",
-    "collectionId": 52,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_483.webp"
   },
   {
     "id": 484,
@@ -4601,228 +4421,153 @@
   },
   {
     "id": 490,
-    "title": "Заначка «Полурослик» (элемент 1/5)",
+    "title": "Элемент 47-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_490.webp",
-    "originalTitle": "Элемент 47-1",
-    "collectionTitle": "Полурослик",
-    "collectionId": 53,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_490.webp"
   },
   {
     "id": 491,
-    "title": "Заначка «Полурослик» (элемент 2/5)",
+    "title": "Элемент 47-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_491.webp",
-    "originalTitle": "Элемент 47-2",
-    "collectionTitle": "Полурослик",
-    "collectionId": 53,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_491.webp"
   },
   {
     "id": 492,
-    "title": "Заначка «Полурослик» (элемент 3/5)",
+    "title": "Элемент 47-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_492.webp",
-    "originalTitle": "Элемент 47-3",
-    "collectionTitle": "Полурослик",
-    "collectionId": 53,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_492.webp"
   },
   {
     "id": 493,
-    "title": "Заначка «Полурослик» (элемент 4/5)",
+    "title": "Элемент 47-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_493.webp",
-    "originalTitle": "Элемент 47-4",
-    "collectionTitle": "Полурослик",
-    "collectionId": 53,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_493.webp"
   },
   {
     "id": 494,
-    "title": "Заначка «Полурослик» (элемент 5/5)",
+    "title": "Элемент 47-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_494.webp",
-    "originalTitle": "Элемент 47-5",
-    "collectionTitle": "Полурослик",
-    "collectionId": 53,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_494.webp"
   },
   {
     "id": 495,
-    "title": "Заначка «Кобра» (элемент 1/5)",
+    "title": "Элемент 48-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_495.webp",
-    "originalTitle": "Элемент 48-1",
-    "collectionTitle": "Кобра",
-    "collectionId": 54,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_495.webp"
   },
   {
     "id": 496,
-    "title": "Заначка «Кобра» (элемент 2/5)",
+    "title": "Элемент 48-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_496.webp",
-    "originalTitle": "Элемент 48-2",
-    "collectionTitle": "Кобра",
-    "collectionId": 54,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_496.webp"
   },
   {
     "id": 497,
-    "title": "Заначка «Кобра» (элемент 3/5)",
+    "title": "Элемент 48-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_497.webp",
-    "originalTitle": "Элемент 48-3",
-    "collectionTitle": "Кобра",
-    "collectionId": 54,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_497.webp"
   },
   {
     "id": 498,
-    "title": "Заначка «Кобра» (элемент 4/5)",
+    "title": "Элемент 48-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_498.webp",
-    "originalTitle": "Элемент 48-4",
-    "collectionTitle": "Кобра",
-    "collectionId": 54,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_498.webp"
   },
   {
     "id": 499,
-    "title": "Заначка «Кобра» (элемент 5/5)",
+    "title": "Элемент 48-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_499.webp",
-    "originalTitle": "Элемент 48-5",
-    "collectionTitle": "Кобра",
-    "collectionId": 54,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_499.webp"
   },
   {
     "id": 500,
-    "title": "Заначка «Новогодний набор» (элемент 1/5)",
+    "title": "Элемент 49-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_500.webp",
-    "originalTitle": "Элемент 49-1",
-    "collectionTitle": "Новогодний набор",
-    "collectionId": 55,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_500.webp"
   },
   {
     "id": 501,
-    "title": "Заначка «Новогодний набор» (элемент 2/5)",
+    "title": "Элемент 49-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_501.webp",
-    "originalTitle": "Элемент 49-2",
-    "collectionTitle": "Новогодний набор",
-    "collectionId": 55,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_501.webp"
   },
   {
     "id": 502,
-    "title": "Заначка «Новогодний набор» (элемент 3/5)",
+    "title": "Элемент 49-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_502.webp",
-    "originalTitle": "Элемент 49-3",
-    "collectionTitle": "Новогодний набор",
-    "collectionId": 55,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_502.webp"
   },
   {
     "id": 503,
-    "title": "Заначка «Новогодний набор» (элемент 4/5)",
+    "title": "Элемент 49-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_503.webp",
-    "originalTitle": "Элемент 49-4",
-    "collectionTitle": "Новогодний набор",
-    "collectionId": 55,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_503.webp"
   },
   {
     "id": 504,
-    "title": "Заначка «Новогодний набор» (элемент 5/5)",
+    "title": "Элемент 49-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_504.webp",
-    "originalTitle": "Элемент 49-5",
-    "collectionTitle": "Новогодний набор",
-    "collectionId": 55,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_504.webp"
   },
   {
     "id": 505,
@@ -4975,79 +4720,754 @@
     "image": "images/inventory/item_519.webp"
   },
   {
-    "id": 594,
-    "title": "Заначка «Набор умельца» (элемент 1/5)",
+    "id": 523,
+    "title": "Мутаген F-11",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_594.webp",
-    "originalTitle": "Элемент 56-1",
-    "collectionTitle": "Набор умельца",
-    "collectionId": 56,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_523.webp"
+  },
+  {
+    "id": 525,
+    "title": "Мутаген F-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_525.webp"
+  },
+  {
+    "id": 526,
+    "title": "Мутаген F-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_526.webp"
+  },
+  {
+    "id": 527,
+    "title": "Мутаген F-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_527.webp"
+  },
+  {
+    "id": 528,
+    "title": "Мутаген F-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_528.webp"
+  },
+  {
+    "id": 529,
+    "title": "Мутаген F-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_529.webp"
+  },
+  {
+    "id": 530,
+    "title": "Мутаген F-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_530.webp"
+  },
+  {
+    "id": 531,
+    "title": "Мутаген F-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_531.webp"
+  },
+  {
+    "id": 532,
+    "title": "Мутаген F-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_532.webp"
+  },
+  {
+    "id": 533,
+    "title": "Мутаген F-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_533.webp"
+  },
+  {
+    "id": 534,
+    "title": "Мутаген I-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_534.webp"
+  },
+  {
+    "id": 535,
+    "title": "Мутаген I-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_535.webp"
+  },
+  {
+    "id": 536,
+    "title": "Мутаген I-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_536.webp"
+  },
+  {
+    "id": 537,
+    "title": "Мутаген I-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_537.webp"
+  },
+  {
+    "id": 538,
+    "title": "Мутаген I-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_538.webp"
+  },
+  {
+    "id": 539,
+    "title": "Мутаген I-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_539.webp"
+  },
+  {
+    "id": 540,
+    "title": "Мутаген I-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_540.webp"
+  },
+  {
+    "id": 541,
+    "title": "Мутаген I-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_541.webp"
+  },
+  {
+    "id": 542,
+    "title": "Мутаген I-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_542.webp"
+  },
+  {
+    "id": 543,
+    "title": "Мутаген I-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_543.webp"
+  },
+  {
+    "id": 544,
+    "title": "Мутаген A-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_544.webp"
+  },
+  {
+    "id": 545,
+    "title": "Мутаген A-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_545.webp"
+  },
+  {
+    "id": 546,
+    "title": "Мутаген A-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_546.webp"
+  },
+  {
+    "id": 547,
+    "title": "Мутаген A-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_547.webp"
+  },
+  {
+    "id": 548,
+    "title": "Мутаген A-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_548.webp"
+  },
+  {
+    "id": 549,
+    "title": "Мутаген A-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_549.webp"
+  },
+  {
+    "id": 550,
+    "title": "Мутаген A-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_550.webp"
+  },
+  {
+    "id": 551,
+    "title": "Мутаген A-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_551.webp"
+  },
+  {
+    "id": 552,
+    "title": "Мутаген A-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_552.webp"
+  },
+  {
+    "id": 553,
+    "title": "Мутаген A-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_553.webp"
+  },
+  {
+    "id": 554,
+    "title": "Мутаген S-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_554.webp"
+  },
+  {
+    "id": 555,
+    "title": "Мутаген S-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_555.webp"
+  },
+  {
+    "id": 556,
+    "title": "Мутаген S-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_556.webp"
+  },
+  {
+    "id": 557,
+    "title": "Мутаген S-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_557.webp"
+  },
+  {
+    "id": 558,
+    "title": "Мутаген S-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_558.webp"
+  },
+  {
+    "id": 559,
+    "title": "Мутаген S-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_559.webp"
+  },
+  {
+    "id": 560,
+    "title": "Мутаген S-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_560.webp"
+  },
+  {
+    "id": 561,
+    "title": "Мутаген S-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_561.webp"
+  },
+  {
+    "id": 562,
+    "title": "Мутаген S-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_562.webp"
+  },
+  {
+    "id": 563,
+    "title": "Мутаген S-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_563.webp"
+  },
+  {
+    "id": 564,
+    "title": "Мутаген Z-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_564.webp"
+  },
+  {
+    "id": 565,
+    "title": "Мутаген Z-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_565.webp"
+  },
+  {
+    "id": 566,
+    "title": "Мутаген Z-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_566.webp"
+  },
+  {
+    "id": 567,
+    "title": "Мутаген Z-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_567.webp"
+  },
+  {
+    "id": 568,
+    "title": "Мутаген Z-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_568.webp"
+  },
+  {
+    "id": 569,
+    "title": "Мутаген Z-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_569.webp"
+  },
+  {
+    "id": 570,
+    "title": "Мутаген Z-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_570.webp"
+  },
+  {
+    "id": 571,
+    "title": "Мутаген Z-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_571.webp"
+  },
+  {
+    "id": 572,
+    "title": "Мутаген Z-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_572.webp"
+  },
+  {
+    "id": 573,
+    "title": "Мутаген Z-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_573.webp"
+  },
+  {
+    "id": 574,
+    "title": "Мутаген X-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_574.webp"
+  },
+  {
+    "id": 575,
+    "title": "Мутаген X-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_575.webp"
+  },
+  {
+    "id": 576,
+    "title": "Мутаген X-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_576.webp"
+  },
+  {
+    "id": 577,
+    "title": "Мутаген X-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_577.webp"
+  },
+  {
+    "id": 578,
+    "title": "Мутаген X-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_578.webp"
+  },
+  {
+    "id": 579,
+    "title": "Мутаген X-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_579.webp"
+  },
+  {
+    "id": 580,
+    "title": "Мутаген X-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_580.webp"
+  },
+  {
+    "id": 581,
+    "title": "Мутаген X-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_581.webp"
+  },
+  {
+    "id": 582,
+    "title": "Мутаген X-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_582.webp"
+  },
+  {
+    "id": 583,
+    "title": "Мутаген X-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_583.webp"
+  },
+  {
+    "id": 584,
+    "title": "Мутаген W-11",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_584.webp"
+  },
+  {
+    "id": 585,
+    "title": "Мутаген W-12",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_585.webp"
+  },
+  {
+    "id": 586,
+    "title": "Мутаген W-13",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_586.webp"
+  },
+  {
+    "id": 587,
+    "title": "Мутаген W-14",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_587.webp"
+  },
+  {
+    "id": 588,
+    "title": "Мутаген W-15",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_588.webp"
+  },
+  {
+    "id": 589,
+    "title": "Мутаген W-16",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_589.webp"
+  },
+  {
+    "id": 590,
+    "title": "Мутаген W-17",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_590.webp"
+  },
+  {
+    "id": 591,
+    "title": "Мутаген W-18",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_591.webp"
+  },
+  {
+    "id": 592,
+    "title": "Мутаген W-19",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_592.webp"
+  },
+  {
+    "id": 593,
+    "title": "Мутаген W-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_593.webp"
+  },
+  {
+    "id": 594,
+    "title": "Элемент 56-1",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_594.webp"
   },
   {
     "id": 595,
-    "title": "Заначка «Набор умельца» (элемент 2/5)",
+    "title": "Элемент 56-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_595.webp",
-    "originalTitle": "Элемент 56-2",
-    "collectionTitle": "Набор умельца",
-    "collectionId": 56,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_595.webp"
   },
   {
     "id": 596,
-    "title": "Заначка «Набор умельца» (элемент 3/5)",
+    "title": "Элемент 56-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_596.webp",
-    "originalTitle": "Элемент 56-3",
-    "collectionTitle": "Набор умельца",
-    "collectionId": 56,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_596.webp"
   },
   {
     "id": 597,
-    "title": "Заначка «Набор умельца» (элемент 4/5)",
+    "title": "Элемент 56-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_597.webp",
-    "originalTitle": "Элемент 56-4",
-    "collectionTitle": "Набор умельца",
-    "collectionId": 56,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_597.webp"
   },
   {
     "id": 598,
-    "title": "Заначка «Набор умельца» (элемент 5/5)",
+    "title": "Элемент 56-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_598.webp",
-    "originalTitle": "Элемент 56-5",
-    "collectionTitle": "Набор умельца",
-    "collectionId": 56,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_598.webp"
   },
   {
     "id": 599,
@@ -5061,78 +5481,53 @@
   },
   {
     "id": 600,
-    "title": "Заначка «Каркас медальона» (элемент 1/5)",
+    "title": "Элемент 57-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_600.webp",
-    "originalTitle": "Элемент 57-1",
-    "collectionTitle": "Каркас медальона",
-    "collectionId": 57,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_600.webp"
   },
   {
     "id": 601,
-    "title": "Заначка «Каркас медальона» (элемент 2/5)",
+    "title": "Элемент 57-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_601.webp",
-    "originalTitle": "Элемент 57-2",
-    "collectionTitle": "Каркас медальона",
-    "collectionId": 57,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_601.webp"
   },
   {
     "id": 602,
-    "title": "Заначка «Каркас медальона» (элемент 3/5)",
+    "title": "Элемент 57-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_602.webp",
-    "originalTitle": "Элемент 57-3",
-    "collectionTitle": "Каркас медальона",
-    "collectionId": 57,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_602.webp"
   },
   {
     "id": 603,
-    "title": "Заначка «Каркас медальона» (элемент 4/5)",
+    "title": "Элемент 57-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_603.webp",
-    "originalTitle": "Элемент 57-4",
-    "collectionTitle": "Каркас медальона",
-    "collectionId": 57,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_603.webp"
   },
   {
     "id": 604,
-    "title": "Заначка «Каркас медальона» (элемент 5/5)",
+    "title": "Элемент 57-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_604.webp",
-    "originalTitle": "Элемент 57-5",
-    "collectionTitle": "Каркас медальона",
-    "collectionId": 57,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_604.webp"
   },
   {
     "id": 605,
@@ -5146,78 +5541,53 @@
   },
   {
     "id": 606,
-    "title": "Заначка «Фрагменты осады» (элемент 1/5)",
+    "title": "Элемент 58-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_606.webp",
-    "originalTitle": "Элемент 58-1",
-    "collectionTitle": "Фрагменты осады",
-    "collectionId": 58,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_606.webp"
   },
   {
     "id": 607,
-    "title": "Заначка «Фрагменты осады» (элемент 2/5)",
+    "title": "Элемент 58-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_607.webp",
-    "originalTitle": "Элемент 58-2",
-    "collectionTitle": "Фрагменты осады",
-    "collectionId": 58,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_607.webp"
   },
   {
     "id": 608,
-    "title": "Заначка «Фрагменты осады» (элемент 3/5)",
+    "title": "Элемент 58-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_608.webp",
-    "originalTitle": "Элемент 58-3",
-    "collectionTitle": "Фрагменты осады",
-    "collectionId": 58,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_608.webp"
   },
   {
     "id": 609,
-    "title": "Заначка «Фрагменты осады» (элемент 4/5)",
+    "title": "Элемент 58-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_609.webp",
-    "originalTitle": "Элемент 58-4",
-    "collectionTitle": "Фрагменты осады",
-    "collectionId": 58,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_609.webp"
   },
   {
     "id": 610,
-    "title": "Заначка «Фрагменты осады» (элемент 5/5)",
+    "title": "Элемент 58-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_610.webp",
-    "originalTitle": "Элемент 58-5",
-    "collectionTitle": "Фрагменты осады",
-    "collectionId": 58,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_610.webp"
   },
   {
     "id": 611,
@@ -5231,78 +5601,53 @@
   },
   {
     "id": 612,
-    "title": "Заначка «Мифические фрагменты» (элемент 1/5)",
+    "title": "Элемент 59-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_612.webp",
-    "originalTitle": "Элемент 59-1",
-    "collectionTitle": "Мифические фрагменты",
-    "collectionId": 59,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_612.webp"
   },
   {
     "id": 613,
-    "title": "Заначка «Мифические фрагменты» (элемент 2/5)",
+    "title": "Элемент 59-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_613.webp",
-    "originalTitle": "Элемент 59-2",
-    "collectionTitle": "Мифические фрагменты",
-    "collectionId": 59,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_613.webp"
   },
   {
     "id": 614,
-    "title": "Заначка «Мифические фрагменты» (элемент 3/5)",
+    "title": "Элемент 59-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_614.webp",
-    "originalTitle": "Элемент 59-3",
-    "collectionTitle": "Мифические фрагменты",
-    "collectionId": 59,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_614.webp"
   },
   {
     "id": 615,
-    "title": "Заначка «Мифические фрагменты» (элемент 4/5)",
+    "title": "Элемент 59-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_615.webp",
-    "originalTitle": "Элемент 59-4",
-    "collectionTitle": "Мифические фрагменты",
-    "collectionId": 59,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_615.webp"
   },
   {
     "id": 616,
-    "title": "Заначка «Мифические фрагменты» (элемент 5/5)",
+    "title": "Элемент 59-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_616.webp",
-    "originalTitle": "Элемент 59-5",
-    "collectionTitle": "Мифические фрагменты",
-    "collectionId": 59,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_616.webp"
   },
   {
     "id": 617,
@@ -5316,78 +5661,53 @@
   },
   {
     "id": 618,
-    "title": "Заначка «Бесценный набор» (элемент 1/5)",
+    "title": "Элемент 60-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_618.webp",
-    "originalTitle": "Элемент 60-1",
-    "collectionTitle": "Бесценный набор",
-    "collectionId": 60,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_618.webp"
   },
   {
     "id": 619,
-    "title": "Заначка «Бесценный набор» (элемент 2/5)",
+    "title": "Элемент 60-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_619.webp",
-    "originalTitle": "Элемент 60-2",
-    "collectionTitle": "Бесценный набор",
-    "collectionId": 60,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_619.webp"
   },
   {
     "id": 620,
-    "title": "Заначка «Бесценный набор» (элемент 3/5)",
+    "title": "Элемент 60-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_620.webp",
-    "originalTitle": "Элемент 60-3",
-    "collectionTitle": "Бесценный набор",
-    "collectionId": 60,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_620.webp"
   },
   {
     "id": 621,
-    "title": "Заначка «Бесценный набор» (элемент 4/5)",
+    "title": "Элемент 60-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_621.webp",
-    "originalTitle": "Элемент 60-4",
-    "collectionTitle": "Бесценный набор",
-    "collectionId": 60,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_621.webp"
   },
   {
     "id": 622,
-    "title": "Заначка «Бесценный набор» (элемент 5/5)",
+    "title": "Элемент 60-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_622.webp",
-    "originalTitle": "Элемент 60-5",
-    "collectionTitle": "Бесценный набор",
-    "collectionId": 60,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_622.webp"
   },
   {
     "id": 623,
@@ -5401,78 +5721,53 @@
   },
   {
     "id": 624,
-    "title": "Заначка «Медальон падших» (элемент 1/5)",
+    "title": "Элемент 61-1",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_624.webp",
-    "originalTitle": "Элемент 61-1",
-    "collectionTitle": "Медальон падших",
-    "collectionId": 61,
-    "elementIndex": 1,
-    "totalElements": 5
+    "image": "images/inventory/item_624.webp"
   },
   {
     "id": 625,
-    "title": "Заначка «Медальон падших» (элемент 2/5)",
+    "title": "Элемент 61-2",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_625.webp",
-    "originalTitle": "Элемент 61-2",
-    "collectionTitle": "Медальон падших",
-    "collectionId": 61,
-    "elementIndex": 2,
-    "totalElements": 5
+    "image": "images/inventory/item_625.webp"
   },
   {
     "id": 626,
-    "title": "Заначка «Медальон падших» (элемент 3/5)",
+    "title": "Элемент 61-3",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_626.webp",
-    "originalTitle": "Элемент 61-3",
-    "collectionTitle": "Медальон падших",
-    "collectionId": 61,
-    "elementIndex": 3,
-    "totalElements": 5
+    "image": "images/inventory/item_626.webp"
   },
   {
     "id": 627,
-    "title": "Заначка «Медальон падших» (элемент 4/5)",
+    "title": "Элемент 61-4",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_627.webp",
-    "originalTitle": "Элемент 61-4",
-    "collectionTitle": "Медальон падших",
-    "collectionId": 61,
-    "elementIndex": 4,
-    "totalElements": 5
+    "image": "images/inventory/item_627.webp"
   },
   {
     "id": 628,
-    "title": "Заначка «Медальон падших» (элемент 5/5)",
+    "title": "Элемент 61-5",
     "sellPrice": {
       "currency1": 0,
       "currency2": 0,
       "currency3": 0
     },
-    "image": "images/inventory/item_628.webp",
-    "originalTitle": "Элемент 61-5",
-    "collectionTitle": "Медальон падших",
-    "collectionId": 61,
-    "elementIndex": 5,
-    "totalElements": 5
+    "image": "images/inventory/item_628.webp"
   },
   {
     "id": 629,
@@ -5483,5 +5778,135 @@
       "currency3": 0
     },
     "image": "images/inventory/item_629.webp"
+  },
+  {
+    "id": 630,
+    "title": "W-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_630.webp"
+  },
+  {
+    "id": 631,
+    "title": "W-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_631.webp"
+  },
+  {
+    "id": 632,
+    "title": "W-20",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_632.webp"
+  },
+  {
+    "id": 639,
+    "title": "S-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_639.webp"
+  },
+  {
+    "id": 640,
+    "title": "Z-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_640.webp"
+  },
+  {
+    "id": 641,
+    "title": "X-10",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_641.webp"
+  },
+  {
+    "id": 643,
+    "title": "Мутаген W-S",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_643.webp"
+  },
+  {
+    "id": 644,
+    "title": "Мутаген F-S",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_644.webp"
+  },
+  {
+    "id": 645,
+    "title": "Мутаген I-S",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_645.webp"
+  },
+  {
+    "id": 646,
+    "title": "Мутаген A-S",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_646.webp"
+  },
+  {
+    "id": 647,
+    "title": "Мутаген S-S",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_647.webp"
+  },
+  {
+    "id": 648,
+    "title": "Мутаген Z-S",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_648.webp"
+  },
+  {
+    "id": 649,
+    "title": "Мутаген X-S",
+    "sellPrice": {
+      "currency1": 0,
+      "currency2": 0,
+      "currency3": 0
+    },
+    "image": "images/inventory/item_649.webp"
   }
 ]

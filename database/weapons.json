@@ -22,6 +22,7 @@
     "needsText": "Нет условий (доступно сразу)",
     "image": "images/weapons/weapon_3.webp",
     "title": "Бинты",
+    "sex": "male",
     "needsFormatted": "Доступно сразу",
     "upgrade": {
       "canUpgrade": true,
@@ -61,8 +62,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 53,
@@ -89,6 +89,7 @@
     "needsText": "Уровень игрока: 8+",
     "image": "images/weapons/weapon_53.webp",
     "title": "Дубинка с гвоздями",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 8+",
     "upgrade": {
       "canUpgrade": true,
@@ -128,8 +129,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 54,
@@ -156,6 +156,7 @@
     "needsText": "Уровень игрока: 13+",
     "image": "images/weapons/weapon_54.webp",
     "title": "Труба",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 13+",
     "upgrade": {
       "canUpgrade": true,
@@ -195,8 +196,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 55,
@@ -223,6 +223,7 @@
     "needsText": "Уровень игрока: 19+",
     "image": "images/weapons/weapon_55.webp",
     "title": "Скальпель",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 19+",
     "upgrade": {
       "canUpgrade": true,
@@ -262,8 +263,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 56,
@@ -290,6 +290,7 @@
     "needsText": "Уровень игрока: 41+",
     "image": "images/weapons/weapon_56.webp",
     "title": "Молот",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 41+",
     "upgrade": {
       "canUpgrade": true,
@@ -329,8 +330,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 57,
@@ -357,6 +357,7 @@
     "needsText": "Уровень игрока: 8+",
     "image": "images/weapons/weapon_57.webp",
     "title": "Нож",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 8+",
     "upgrade": {
       "canUpgrade": true,
@@ -396,8 +397,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 104,
@@ -430,6 +430,7 @@
     "needsText": "{'accesses': [{'id': 104, 'place': 1, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_104.webp",
     "title": "Когти",
+    "sex": "male",
     "needsFormatted": "Падает в костях (Fortune)",
     "upgrade": {
       "canUpgrade": true,
@@ -486,8 +487,7 @@
           ]
         }
       ]
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 105,
@@ -514,6 +514,7 @@
     "needsText": "Уровень игрока: 33+",
     "image": "images/weapons/weapon_105.webp",
     "title": "Табурет",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 33+",
     "upgrade": {
       "canUpgrade": true,
@@ -553,8 +554,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 106,
@@ -581,6 +581,7 @@
     "needsText": "Уровень игрока: 45+",
     "image": "images/weapons/weapon_106.webp",
     "title": "Лом",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 45+",
     "upgrade": {
       "canUpgrade": true,
@@ -620,8 +621,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 107,
@@ -649,6 +649,7 @@
     "needsText": "Уровень игрока: 50+; Боевой ранг: 10000",
     "image": "images/weapons/weapon_107.webp",
     "title": "Опасная бритва",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 50+",
     "upgrade": {
       "canUpgrade": true,
@@ -688,8 +689,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 108,
@@ -722,6 +722,7 @@
     "needsText": "{'accesses': [{'id': 108, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_108.webp",
     "title": "Кухонный нож",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Ален Грант",
     "upgrade": {
       "canUpgrade": true,
@@ -765,15 +766,14 @@
           "locationId": 9,
           "zoneCode": "-C-",
           "locationTitle": "C-3",
-          "locationName": "Крематорий",
+          "locationName": "",
           "probability": 100,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 109,
@@ -806,6 +806,7 @@
     "needsText": "{'accesses': [{'id': 109, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_109.webp",
     "title": "Тесак мясника",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Стефан и Ганс Крейг, Вальтер Шпинне",
     "upgrade": {
       "canUpgrade": true,
@@ -849,7 +850,7 @@
           "locationId": 10,
           "zoneCode": "-D-",
           "locationTitle": "D-1",
-          "locationName": "Блок обеспечения",
+          "locationName": "",
           "probability": 1,
           "once": true
         },
@@ -859,15 +860,14 @@
           "locationId": 10,
           "zoneCode": "-D-",
           "locationTitle": "D-1",
-          "locationName": "Блок обеспечения",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 110,
@@ -900,6 +900,7 @@
     "needsText": "{'accesses': [{'id': 110, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_110.webp",
     "title": "Пожарный топор",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Аделаида Шальца, Хуго Ван Дер Вейден",
     "upgrade": {
       "canUpgrade": true,
@@ -943,7 +944,7 @@
           "locationId": 12,
           "zoneCode": "-D-",
           "locationTitle": "D-3",
-          "locationName": "Отопительный блок",
+          "locationName": "",
           "probability": 1,
           "once": true
         },
@@ -953,15 +954,14 @@
           "locationId": 12,
           "zoneCode": "-D-",
           "locationTitle": "D-3",
-          "locationName": "Отопительный блок",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 111,
@@ -988,6 +988,7 @@
     "needsText": "Уровень игрока: 38+",
     "image": "images/weapons/weapon_111.webp",
     "title": "Арматура",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 38+",
     "upgrade": {
       "canUpgrade": true,
@@ -1027,8 +1028,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 451,
@@ -1055,6 +1055,7 @@
     "needsText": "Уровень игрока: 60+",
     "image": "images/weapons/weapon_451.webp",
     "title": "Кувалда",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 60+",
     "upgrade": {
       "canUpgrade": true,
@@ -1094,8 +1095,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 452,
@@ -1122,6 +1122,7 @@
     "needsText": "Уровень игрока: 68+",
     "image": "images/weapons/weapon_452.webp",
     "title": "Фредди Крюгер",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 68+",
     "upgrade": {
       "canUpgrade": true,
@@ -1166,8 +1167,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 453,
@@ -1194,6 +1194,7 @@
     "needsText": "Уровень игрока: 50+",
     "image": "images/weapons/weapon_453.webp",
     "title": "Цепь",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 50+",
     "upgrade": {
       "canUpgrade": true,
@@ -1233,8 +1234,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 454,
@@ -1261,6 +1261,7 @@
     "needsText": "Боевой ранг: 13700",
     "image": "images/weapons/weapon_454.webp",
     "title": "Хоккейная клюшка",
+    "sex": "male",
     "needsFormatted": "Доступно сразу",
     "upgrade": {
       "canUpgrade": true,
@@ -1300,8 +1301,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 455,
@@ -1334,6 +1334,7 @@
     "needsText": "{'accesses': [{'id': 455, 'place': 1, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_455.webp",
     "title": "Палаш",
+    "sex": "male",
     "needsFormatted": "Падает в костях (Fortune)",
     "upgrade": {
       "canUpgrade": true,
@@ -1395,8 +1396,7 @@
           ]
         }
       ]
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 532,
@@ -1423,6 +1423,7 @@
     "needsText": "Уровень игрока: 78+",
     "image": "images/weapons/weapon_532.webp",
     "title": "Лопата",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 78+",
     "upgrade": {
       "canUpgrade": true,
@@ -1467,8 +1468,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 535,
@@ -1501,6 +1501,7 @@
     "needsText": "{'accesses': [{'id': 535, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_535.webp",
     "title": "Коса",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Отто Магнус Иверман",
     "upgrade": {
       "canUpgrade": true,
@@ -1549,15 +1550,14 @@
           "locationId": 14,
           "zoneCode": "-E-",
           "locationTitle": "E-2",
-          "locationName": "Цокольный этаж",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 537,
@@ -1590,6 +1590,7 @@
     "needsText": "{'accesses': [{'id': 537, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_537.webp",
     "title": "Копьё",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Карл Магнус Иверман",
     "upgrade": {
       "canUpgrade": true,
@@ -1638,15 +1639,14 @@
           "locationId": 14,
           "zoneCode": "-E-",
           "locationTitle": "E-2",
-          "locationName": "Цокольный этаж",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 539,
@@ -1673,6 +1673,7 @@
     "needsText": "Уровень игрока: 65+",
     "image": "images/weapons/weapon_539.webp",
     "title": "Цепная пила",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 65+",
     "upgrade": {
       "canUpgrade": true,
@@ -1717,8 +1718,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 541,
@@ -1745,6 +1745,7 @@
     "needsText": "Уровень игрока: 55+",
     "image": "images/weapons/weapon_541.webp",
     "title": "Болгарка",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 55+",
     "upgrade": {
       "canUpgrade": true,
@@ -1789,8 +1790,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 543,
@@ -1817,6 +1817,7 @@
     "needsText": "Уровень игрока: 63+",
     "image": "images/weapons/weapon_543.webp",
     "title": "Шокер",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 63+",
     "upgrade": {
       "canUpgrade": true,
@@ -1861,8 +1862,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 777,
@@ -1889,6 +1889,7 @@
     "needsText": "Уровень игрока: 75+",
     "image": "images/weapons/weapon_777.webp",
     "title": "Колотушка",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 75+",
     "upgrade": {
       "canUpgrade": true,
@@ -1933,8 +1934,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 779,
@@ -1961,6 +1961,7 @@
     "needsText": "Уровень игрока: 85+",
     "image": "images/weapons/weapon_779.webp",
     "title": "Капельница",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 85+",
     "upgrade": {
       "canUpgrade": true,
@@ -2000,8 +2001,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 781,
@@ -2028,6 +2028,7 @@
     "needsText": "Уровень игрока: 80+",
     "image": "images/weapons/weapon_781.webp",
     "title": "Кукла Вуду",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 80+",
     "upgrade": {
       "canUpgrade": true,
@@ -2072,8 +2073,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 783,
@@ -2100,6 +2100,7 @@
     "needsText": "Уровень игрока: 75+",
     "image": "images/weapons/weapon_783.webp",
     "title": "Пило-кулак",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 75+",
     "upgrade": {
       "canUpgrade": true,
@@ -2144,8 +2145,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 785,
@@ -2178,6 +2178,7 @@
     "needsText": "{'accesses': [{'id': 785, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_785.webp",
     "title": "Катана",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Директориус",
     "upgrade": {
       "canUpgrade": true,
@@ -2221,15 +2222,14 @@
           "locationId": 16,
           "zoneCode": "-F-",
           "locationTitle": "F-1",
-          "locationName": "Помещения для пыток",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 787,
@@ -2262,6 +2262,7 @@
     "needsText": "{'accesses': [{'id': 787, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_787.webp",
     "title": "Костыль",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Бабушка",
     "upgrade": {
       "canUpgrade": true,
@@ -2305,15 +2306,14 @@
           "locationId": 17,
           "zoneCode": "-F-",
           "locationTitle": "F-2",
-          "locationName": "Капище фанатика",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 789,
@@ -2346,6 +2346,7 @@
     "needsText": "{'accesses': [{'id': 789, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_789.webp",
     "title": "Гарпун",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Оно",
     "upgrade": {
       "canUpgrade": true,
@@ -2394,15 +2395,14 @@
           "locationId": 18,
           "zoneCode": "-F-",
           "locationTitle": "F-3",
-          "locationName": "Канализация",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 813,
@@ -2429,6 +2429,7 @@
     "needsText": "Уровень игрока: 81+",
     "image": "images/weapons/weapon_813.webp",
     "title": "Деревянный молоток",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 81+",
     "upgrade": {
       "canUpgrade": true,
@@ -2473,8 +2474,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 815,
@@ -2501,6 +2501,7 @@
     "needsText": "Уровень игрока: 88+",
     "image": "images/weapons/weapon_815.webp",
     "title": "Новогодняя ёлка",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 88+",
     "upgrade": {
       "canUpgrade": true,
@@ -2545,8 +2546,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 957,
@@ -2573,6 +2573,7 @@
     "needsText": "Уровень игрока: 28+",
     "image": "images/weapons/weapon_957.webp",
     "title": "Мотыга",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 28+",
     "upgrade": {
       "canUpgrade": true,
@@ -2612,8 +2613,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 959,
@@ -2640,6 +2640,7 @@
     "needsText": "Уровень игрока: 29+",
     "image": "images/weapons/weapon_959.webp",
     "title": "Вилы",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 29+",
     "upgrade": {
       "canUpgrade": true,
@@ -2679,8 +2680,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 961,
@@ -2713,6 +2713,7 @@
     "needsText": "{'accesses': [{'id': 961, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_961.webp",
     "title": "Секатор",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Привратник",
     "upgrade": {
       "canUpgrade": true,
@@ -2756,15 +2757,14 @@
           "locationId": 24,
           "zoneCode": "-G-",
           "locationTitle": "G-3",
-          "locationName": "Парадная",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 963,
@@ -2797,6 +2797,7 @@
     "needsText": "{'accesses': [{'id': 963, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_963.webp",
     "title": "Отбойный молоток",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Кровожадный Али",
     "upgrade": {
       "canUpgrade": true,
@@ -2840,15 +2841,14 @@
           "locationId": 27,
           "zoneCode": "-H-",
           "locationTitle": "H-3",
-          "locationName": "Крыша больницы",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 965,
@@ -2875,6 +2875,7 @@
     "needsText": "Уровень игрока: 30+",
     "image": "images/weapons/weapon_965.webp",
     "title": "Пистолет",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 30+",
     "upgrade": {
       "canUpgrade": true,
@@ -2914,8 +2915,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 967,
@@ -2942,6 +2942,7 @@
     "needsText": "Уровень игрока: 28+",
     "image": "images/weapons/weapon_967.webp",
     "title": "Пила \"Дружба\"",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 28+",
     "upgrade": {
       "canUpgrade": true,
@@ -2981,8 +2982,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 977,
@@ -3015,6 +3015,7 @@
     "needsText": "{'accesses': [{'id': 977, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_977.webp",
     "title": "Деревянный крест",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Носферату",
     "upgrade": {
       "canUpgrade": true,
@@ -3063,15 +3064,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 999,
@@ -3104,6 +3104,7 @@
     "needsText": "{'accesses': [{'id': 999, 'place': 3, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_999.webp",
     "title": "Нога манекена",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -3148,8 +3149,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1001,
@@ -3182,6 +3182,7 @@
     "needsText": "{'accesses': [{'id': 1001, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1001.webp",
     "title": "Посох",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Озверевший Генри, Дикая Агнет",
     "upgrade": {
       "canUpgrade": true,
@@ -3225,7 +3226,7 @@
           "locationId": 21,
           "zoneCode": "-$-",
           "locationTitle": "$-3",
-          "locationName": "Кошмар",
+          "locationName": "",
           "probability": 5,
           "once": true
         },
@@ -3235,15 +3236,14 @@
           "locationId": 21,
           "zoneCode": "-$-",
           "locationTitle": "$-3",
-          "locationName": "Кошмар",
+          "locationName": "",
           "probability": 5,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1003,
@@ -3276,6 +3276,7 @@
     "needsText": "{'accesses': [{'id': 1003, 'place': 3, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1003.webp",
     "title": "Гроза вампиров",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -3320,8 +3321,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1103,
@@ -3348,6 +3348,7 @@
     "needsText": "Боевой ранг: 22565",
     "image": "images/weapons/weapon_1103.webp",
     "title": "Складной стул",
+    "sex": "male",
     "needsFormatted": "Доступно сразу",
     "upgrade": {
       "canUpgrade": true,
@@ -3392,8 +3393,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1104,
@@ -3426,6 +3426,7 @@
     "needsText": "{'accesses': [{'id': 1104, 'place': 3, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1104.webp",
     "title": "Рука мертвеца",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -3470,8 +3471,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1124,
@@ -3504,6 +3504,7 @@
     "needsText": "{'accesses': [{'id': 1124, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1124.webp",
     "title": "Рукоять",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Серый программист",
     "upgrade": {
       "canUpgrade": true,
@@ -3547,15 +3548,14 @@
           "locationId": 19,
           "zoneCode": "-$-",
           "locationTitle": "$-1",
-          "locationName": "Бред",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1126,
@@ -3588,6 +3588,7 @@
     "needsText": "{'accesses': [{'id': 1126, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1126.webp",
     "title": "Трость",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Охранник-мутант",
     "upgrade": {
       "canUpgrade": true,
@@ -3636,15 +3637,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 25,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1128,
@@ -3669,6 +3669,7 @@
     "needsText": "Нет условий (доступно сразу)",
     "image": "images/weapons/weapon_1128.webp",
     "title": "Посох Майя",
+    "sex": "male",
     "needsFormatted": "Доступно сразу",
     "upgrade": {
       "canUpgrade": true,
@@ -3713,8 +3714,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1130,
@@ -3747,6 +3747,7 @@
     "needsText": "{'accesses': [{'id': 1130, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1130.webp",
     "title": "Телефон",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Леди Бенедикт",
     "upgrade": {
       "canUpgrade": true,
@@ -3795,15 +3796,14 @@
           "locationId": 19,
           "zoneCode": "-$-",
           "locationTitle": "$-1",
-          "locationName": "Бред",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1134,
@@ -3836,6 +3836,7 @@
     "needsText": "{'accesses': [{'id': 1134, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1134.webp",
     "title": "Спинной хребет",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Маньяк Бруно",
     "upgrade": {
       "canUpgrade": true,
@@ -3884,15 +3885,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 25,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1141,
@@ -3919,6 +3919,7 @@
     "needsText": "Уровень игрока: 88+",
     "image": "images/weapons/weapon_1141.webp",
     "title": "Позвоночник",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 88+",
     "upgrade": {
       "canUpgrade": true,
@@ -3963,8 +3964,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1142,
@@ -3997,6 +3997,7 @@
     "needsText": "{'accesses': [{'id': 1142, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1142.webp",
     "title": "Акустика",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Уборщик",
     "upgrade": {
       "canUpgrade": true,
@@ -4045,15 +4046,14 @@
           "locationId": 28,
           "zoneCode": "-I-",
           "locationTitle": "I-1",
-          "locationName": "Переходы",
+          "locationName": "",
           "probability": 10,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1143,
@@ -4086,6 +4086,7 @@
     "needsText": "{'accesses': [{'id': 1143, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1143.webp",
     "title": "Батарея",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Ультиматум",
     "upgrade": {
       "canUpgrade": true,
@@ -4134,15 +4135,14 @@
           "locationId": 29,
           "zoneCode": "-I-",
           "locationTitle": "I-3",
-          "locationName": "Катакомбы",
+          "locationName": "",
           "probability": 10,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1144,
@@ -4175,6 +4175,7 @@
     "needsText": "{'accesses': [{'id': 1144, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1144.webp",
     "title": "Люминесцентная лампа",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Санта Буркхардт",
     "upgrade": {
       "canUpgrade": true,
@@ -4223,15 +4224,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1149,
@@ -4264,6 +4264,7 @@
     "needsText": "{'accesses': [{'id': 1149, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1149.webp",
     "title": "Басуха",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Гамбит",
     "upgrade": {
       "canUpgrade": true,
@@ -4312,15 +4313,14 @@
           "locationId": 29,
           "zoneCode": "-I-",
           "locationTitle": "I-3",
-          "locationName": "Катакомбы",
+          "locationName": "",
           "probability": 10,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1151,
@@ -4353,6 +4353,7 @@
     "needsText": "{'accesses': [{'id': 1151, 'place': 3, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1151.webp",
     "title": "Метла дворника",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -4397,8 +4398,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1153,
@@ -4431,6 +4431,7 @@
     "needsText": "{'accesses': [{'id': 1153, 'place': 3, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1153.webp",
     "title": "Штопор",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -4480,8 +4481,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1155,
@@ -4508,6 +4508,7 @@
     "needsText": "Уровень игрока: 100+",
     "image": "images/weapons/weapon_1155.webp",
     "title": "Зонтик",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 100+",
     "upgrade": {
       "canUpgrade": true,
@@ -4552,8 +4553,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1157,
@@ -4580,6 +4580,7 @@
     "needsText": "Уровень игрока: 97+",
     "image": "images/weapons/weapon_1157.webp",
     "title": "Английская трость",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 97+",
     "upgrade": {
       "canUpgrade": true,
@@ -4624,8 +4625,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1159,
@@ -4652,6 +4652,7 @@
     "needsText": "Уровень игрока: 105+",
     "image": "images/weapons/weapon_1159.webp",
     "title": "Лещ",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 105+",
     "upgrade": {
       "canUpgrade": true,
@@ -4696,8 +4697,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1161,
@@ -4724,6 +4724,7 @@
     "needsText": "Уровень игрока: 100+",
     "image": "images/weapons/weapon_1161.webp",
     "title": "Жало",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 100+",
     "upgrade": {
       "canUpgrade": true,
@@ -4768,8 +4769,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1163,
@@ -4802,6 +4802,7 @@
     "needsText": "{'accesses': [{'id': 1163, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1163.webp",
     "title": "Матумба",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Тлатоани",
     "upgrade": {
       "canUpgrade": true,
@@ -4850,15 +4851,14 @@
           "locationId": 33,
           "zoneCode": "-J-",
           "locationTitle": "J-3",
-          "locationName": "Мертвецкая долина",
+          "locationName": "",
           "probability": 3,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1165,
@@ -4885,6 +4885,7 @@
     "needsText": "Уровень игрока: 130+",
     "image": "images/weapons/weapon_1165.webp",
     "title": "Кирка",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 130+",
     "upgrade": {
       "canUpgrade": true,
@@ -4929,8 +4930,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1167,
@@ -4963,6 +4963,7 @@
     "needsText": "{'accesses': [{'id': 1167, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1167.webp",
     "title": "Шприц",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Ланзо Краузе",
     "upgrade": {
       "canUpgrade": true,
@@ -5011,15 +5012,14 @@
           "locationId": 34,
           "zoneCode": "-K-",
           "locationTitle": "K-1",
-          "locationName": "Запечатанное хранилище",
+          "locationName": "",
           "probability": 3,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1169,
@@ -5046,6 +5046,7 @@
     "needsText": "Уровень игрока: 130+",
     "image": "images/weapons/weapon_1169.webp",
     "title": "Ржавое Мачете",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 130+",
     "upgrade": {
       "canUpgrade": true,
@@ -5085,8 +5086,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1171,
@@ -5119,6 +5119,7 @@
     "needsText": "{'accesses': [{'id': 1171, 'place': 3, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1171.webp",
     "title": "Гронд",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -5158,8 +5159,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1173,
@@ -5186,6 +5186,7 @@
     "needsText": "Уровень игрока: 130+",
     "image": "images/weapons/weapon_1173.webp",
     "title": "Горелка",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 130+",
     "upgrade": {
       "canUpgrade": true,
@@ -5230,8 +5231,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1175,
@@ -5264,6 +5264,7 @@
     "needsText": "{'accesses': [{'id': 1175, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1175.webp",
     "title": "Газовый баллон",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Руперт Мюлленгейм Готтлос",
     "upgrade": {
       "canUpgrade": true,
@@ -5312,15 +5313,14 @@
           "locationId": 36,
           "zoneCode": "-K-",
           "locationTitle": "K-3",
-          "locationName": "Камера доктора",
+          "locationName": "",
           "probability": 3,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1177,
@@ -5347,6 +5347,7 @@
     "needsText": "Уровень игрока: 100+",
     "image": "images/weapons/weapon_1177.webp",
     "title": "Багор",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 100+",
     "upgrade": {
       "canUpgrade": true,
@@ -5396,8 +5397,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1179,
@@ -5424,6 +5424,7 @@
     "needsText": "Уровень игрока: 100+",
     "image": "images/weapons/weapon_1179.webp",
     "title": "Серп",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 100+",
     "upgrade": {
       "canUpgrade": true,
@@ -5473,8 +5474,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1181,
@@ -5501,6 +5501,7 @@
     "needsText": "Уровень игрока: 100+",
     "image": "images/weapons/weapon_1181.webp",
     "title": "Гаечный ключ",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 100+",
     "upgrade": {
       "canUpgrade": true,
@@ -5550,8 +5551,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1183,
@@ -5578,6 +5578,7 @@
     "needsText": "Уровень игрока: 100+",
     "image": "images/weapons/weapon_1183.webp",
     "title": "Клюшка для гольфа",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 100+",
     "upgrade": {
       "canUpgrade": true,
@@ -5627,8 +5628,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1185,
@@ -5661,6 +5661,7 @@
     "needsText": "{'accesses': [{'id': 1185, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1185.webp",
     "title": "Плеть",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Вильгельм Гольц, Госпожа Де Вит",
     "upgrade": {
       "canUpgrade": true,
@@ -5714,7 +5715,7 @@
           "locationId": 38,
           "zoneCode": "-L-",
           "locationTitle": "L-2",
-          "locationName": "Секретные застенки",
+          "locationName": "",
           "probability": 1,
           "once": true
         },
@@ -5724,15 +5725,14 @@
           "locationId": 38,
           "zoneCode": "-L-",
           "locationTitle": "L-2",
-          "locationName": "Секретные застенки",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1187,
@@ -5765,6 +5765,7 @@
     "needsText": "{'accesses': [{'id': 1187, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1187.webp",
     "title": "Коловорот",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Маркус Рауш, Вольфганг Мясник",
     "upgrade": {
       "canUpgrade": true,
@@ -5818,7 +5819,7 @@
           "locationId": 39,
           "zoneCode": "-L-",
           "locationTitle": "L-3",
-          "locationName": "Покои хирурга",
+          "locationName": "",
           "probability": 1,
           "once": true
         },
@@ -5828,15 +5829,14 @@
           "locationId": 39,
           "zoneCode": "-L-",
           "locationTitle": "L-3",
-          "locationName": "Покои хирурга",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1189,
@@ -5869,6 +5869,7 @@
     "needsText": "{'accesses': [{'id': 1189, 'place': 6, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1189.webp",
     "title": "Клинок",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -5918,8 +5919,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1191,
@@ -5952,6 +5952,7 @@
     "needsText": "{'accesses': [{'id': 1191, 'place': 6, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1191.webp",
     "title": "Палица",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -6001,8 +6002,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1193,
@@ -6035,6 +6035,7 @@
     "needsText": "{'accesses': [{'id': 1193, 'place': 6, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1193.webp",
     "title": "Череподробитель",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -6084,8 +6085,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1195,
@@ -6118,6 +6118,7 @@
     "needsText": "{'accesses': [{'id': 1195, 'place': 6, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1195.webp",
     "title": "Моргенштерн Greenlight Edition",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -6167,8 +6168,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1197,
@@ -6201,6 +6201,7 @@
     "needsText": "{'accesses': [{'id': 1197, 'place': 6, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1197.webp",
     "title": "Алебарда",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -6250,8 +6251,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1199,
@@ -6284,6 +6284,7 @@
     "needsText": "{'accesses': [{'id': 1199, 'place': 6, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1199.webp",
     "title": "Лансер",
+    "sex": "male",
     "needsFormatted": "Требуется разблокировка",
     "upgrade": {
       "canUpgrade": true,
@@ -6333,8 +6334,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1201,
@@ -6367,6 +6367,7 @@
     "needsText": "{'accesses': [{'id': 1201, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1201.webp",
     "title": "Конфета",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Санта Буркхардт",
     "upgrade": {
       "canUpgrade": true,
@@ -6420,15 +6421,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1203,
@@ -6461,6 +6461,7 @@
     "needsText": "{'accesses': [{'id': 1203, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1203.webp",
     "title": "Череп",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Шива",
     "upgrade": {
       "canUpgrade": true,
@@ -6514,15 +6515,14 @@
           "locationId": 44,
           "zoneCode": "-N-",
           "locationTitle": "N-2",
-          "locationName": "Вентиляция",
+          "locationName": "",
           "probability": 0.1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1205,
@@ -6555,6 +6555,7 @@
     "needsText": "{'accesses': [{'id': 1205, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1205.webp",
     "title": "Трезубец",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Кукловод, Эксперимент",
     "upgrade": {
       "canUpgrade": true,
@@ -6608,7 +6609,7 @@
           "locationId": 45,
           "zoneCode": "-N-",
           "locationTitle": "N-3",
-          "locationName": "Тайный архив",
+          "locationName": "",
           "probability": 0.1,
           "once": true
         },
@@ -6618,15 +6619,14 @@
           "locationId": 45,
           "zoneCode": "-N-",
           "locationTitle": "N-3",
-          "locationName": "Тайный архив",
+          "locationName": "",
           "probability": 0.1,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1207,
@@ -6659,6 +6659,7 @@
     "needsText": "{'accesses': [{'id': 1207, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1207.webp",
     "title": "Световой меч",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Ронин",
     "upgrade": {
       "canUpgrade": true,
@@ -6712,15 +6713,14 @@
           "locationId": 45,
           "zoneCode": "-N-",
           "locationTitle": "N-3",
-          "locationName": "Тайный архив",
+          "locationName": "",
           "probability": 0.001,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1209,
@@ -6747,6 +6747,7 @@
     "needsText": "Уровень игрока: 150+",
     "image": "images/weapons/weapon_1209.webp",
     "title": "Крикетная бита",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 150+",
     "upgrade": {
       "canUpgrade": true,
@@ -6796,8 +6797,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1211,
@@ -6824,6 +6824,7 @@
     "needsText": "Уровень игрока: 150+",
     "image": "images/weapons/weapon_1211.webp",
     "title": "Нунчаки",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 150+",
     "upgrade": {
       "canUpgrade": true,
@@ -6873,8 +6874,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1213,
@@ -6901,6 +6901,7 @@
     "needsText": "Уровень игрока: 150+",
     "image": "images/weapons/weapon_1213.webp",
     "title": "Бита",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 150+",
     "upgrade": {
       "canUpgrade": true,
@@ -6950,8 +6951,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1215,
@@ -6978,6 +6978,7 @@
     "needsText": "Уровень игрока: 150+",
     "image": "images/weapons/weapon_1215.webp",
     "title": "Скребок",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 150+",
     "upgrade": {
       "canUpgrade": true,
@@ -7027,8 +7028,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1219,
@@ -7055,6 +7055,7 @@
     "needsText": "Уровень игрока: 150+",
     "image": "images/weapons/weapon_1219.webp",
     "title": "Сай",
+    "sex": "male",
     "needsFormatted": "Уровень игрока 150+",
     "upgrade": {
       "canUpgrade": true,
@@ -7104,8 +7105,7 @@
       "bosses": [],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1221,
@@ -7138,6 +7138,7 @@
     "needsText": "{'accesses': [{'id': 1221, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1221.webp",
     "title": "Хирургическая пила",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хипстер Артёмка",
     "upgrade": {
       "canUpgrade": true,
@@ -7191,15 +7192,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 1.5,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1223,
@@ -7232,6 +7232,7 @@
     "needsText": "{'accesses': [{'id': 1223, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1223.webp",
     "title": "Вилка",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хипстер Артёмка",
     "upgrade": {
       "canUpgrade": true,
@@ -7285,15 +7286,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 1.5,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1225,
@@ -7326,6 +7326,7 @@
     "needsText": "{'accesses': [{'id': 1225, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1225.webp",
     "title": "Ручная пила",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хипстер Артёмка",
     "upgrade": {
       "canUpgrade": true,
@@ -7379,15 +7380,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 1.5,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1227,
@@ -7420,6 +7420,7 @@
     "needsText": "{'accesses': [{'id': 1227, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1227.webp",
     "title": "Серп",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хипстер Артёмка",
     "upgrade": {
       "canUpgrade": true,
@@ -7473,15 +7474,14 @@
           "locationId": 20,
           "zoneCode": "-$-",
           "locationTitle": "$-2",
-          "locationName": "Ужас",
+          "locationName": "",
           "probability": 1.5,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1229,
@@ -7514,6 +7514,7 @@
     "needsText": "{'accesses': [{'id': 1229, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1229.webp",
     "title": "Убийственная курица",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Великий инквизитор",
     "upgrade": {
       "canUpgrade": true,
@@ -7567,15 +7568,14 @@
           "locationId": 47,
           "zoneCode": "-O-",
           "locationTitle": "O-2",
-          "locationName": "Зал инквизиции",
+          "locationName": "",
           "probability": 0.01,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1231,
@@ -7608,6 +7608,7 @@
     "needsText": "{'accesses': [{'id': 1231, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1231.webp",
     "title": "Утка всевластия",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Набожный праведник",
     "upgrade": {
       "canUpgrade": true,
@@ -7661,15 +7662,14 @@
           "locationId": 47,
           "zoneCode": "-O-",
           "locationTitle": "O-2",
-          "locationName": "Зал инквизиции",
+          "locationName": "",
           "probability": 0.01,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1233,
@@ -7702,6 +7702,7 @@
     "needsText": "{'accesses': [{'id': 1233, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1233.webp",
     "title": "Колючий друг",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хозяин боли",
     "upgrade": {
       "canUpgrade": true,
@@ -7755,15 +7756,14 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "Обитель боли",
+          "locationName": "",
           "probability": 0.01,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1235,
@@ -7796,6 +7796,7 @@
     "needsText": "{'accesses': [{'id': 1235, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1235.webp",
     "title": "Колесо любви",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хозяин боли",
     "upgrade": {
       "canUpgrade": true,
@@ -7849,15 +7850,14 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "Обитель боли",
+          "locationName": "",
           "probability": 0.01,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1237,
@@ -7890,6 +7890,7 @@
     "needsText": "{'accesses': [{'id': 1237, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1237.webp",
     "title": "Успокоительное",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хозяин боли",
     "upgrade": {
       "canUpgrade": true,
@@ -7943,15 +7944,14 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "Обитель боли",
+          "locationName": "",
           "probability": 0.01,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   },
   {
     "id": 1239,
@@ -7984,6 +7984,7 @@
     "needsText": "{'accesses': [{'id': 1239, 'place': 2, 'type': 'weapon'}]}",
     "image": "images/weapons/weapon_1239.webp",
     "title": "Лошадка",
+    "sex": "male",
     "needsFormatted": "Выбивается с босса: Хозяин боли",
     "upgrade": {
       "canUpgrade": true,
@@ -8037,14 +8038,13 @@
           "locationId": 48,
           "zoneCode": "-O-",
           "locationTitle": "O-3",
-          "locationName": "Обитель боли",
+          "locationName": "",
           "probability": 0.01,
           "once": true
         }
       ],
       "inFortune": false,
       "fortuneCombos": []
-    },
-    "sex": "male"
+    }
   }
 ]

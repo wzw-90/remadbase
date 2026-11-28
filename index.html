@@ -2,6 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-t1lhcgF834KUXcm6E6O0DbM9QPG9azul+sb4qGF7AHQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -423,6 +424,11 @@
       .market-mobile-filter-bar {
         display: block;
         margin-bottom: 0.75rem;
+        position: sticky;
+        top: 3.25rem;
+        z-index: 40;
+        background-color: var(--bg-main);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.55);
       }
       .market-mobile-filter-btn {
         width: 100%;
@@ -939,11 +945,13 @@
       white-space: nowrap;
     }
 
-    /* 3-Stat Strip */
+    /* Boss Reward Stats Strip */
     .boss-stats-strip {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
+      gap: 0.35rem 0.6rem;
       background: #090c12;
       border: 1px solid #1c2331;
       border-radius: 3px;
@@ -2521,7 +2529,7 @@
     /* Mobile Responsive Fixes (Header, Main Nav, Corps & Floors) */
     @media (max-width: 768px) {
       html, body {
-        overflow-x: hidden;
+        overflow-x: clip;
         max-width: 100%;
       }
 
@@ -2538,6 +2546,10 @@
         padding: 0.42rem 0.5rem;
         font-size: 0.78rem;
         text-align: center;
+      }
+
+      .market-mobile-filter-bar {
+        top: 5.5rem;
       }
 
       main {
@@ -2717,7 +2729,7 @@
       openedMutagens: {},
       weaponCurrency: 'all',
       inventoryCategory: 'stashes',
-      marketSection: 'weapons', // 'weapons', 'clothes', 'pets', 'tattoos'
+      marketSection: 'weapons', // 'weapons', 'clothes', 'rooms', 'pets', 'tattoos'
       marketClothCategory: 'all',
       marketTattooSlot: 'all',
       marketCurrency: 'all',
@@ -2745,9 +2757,361 @@
       scrollTop: document.getElementById('scrollTopBtn')
     };
 
+    const SANITIZER_TAGS = new Set([
+      'a', 'abbr', 'article', 'aside', 'b', 'blockquote', 'br', 'button', 'caption',
+      'code', 'dd', 'details', 'div', 'dl', 'dt', 'em', 'figcaption', 'figure',
+      'footer', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'header', 'hr', 'i', 'img',
+      'kbd', 'label', 'li', 'main', 'nav', 'ol', 'p', 'pre', 'section', 'small',
+      'span', 'strong', 'sub', 'summary', 'sup', 'table', 'tbody', 'td', 'textarea',
+      'tfoot', 'th', 'thead', 'tr', 'u', 'ul'
+    ]);
+    const SANITIZER_ATTRS = new Set([
+      'alt', 'autocomplete', 'checked', 'class', 'colspan', 'disabled', 'for',
+      'height', 'href', 'id', 'loading', 'name', 'placeholder', 'rel', 'role',
+      'rows', 'rowspan', 'selected', 'src', 'style', 'tabindex', 'target', 'title',
+      'type', 'value', 'width'
+    ]);
+    const BLOCKED_TAGS = new Set(['script', 'style', 'iframe', 'object', 'embed', 'link', 'meta', 'base', 'form']);
+
+    function escapeHtml(value) {
+      return String(value ?? '').replace(/[&<>"']/g, character => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      })[character]);
+    }
+
+    function isSafeUrl(value, image = false) {
+      const raw = String(value ?? '').trim();
+      if (!raw) return true;
+      try {
+        const baseUrl = new URL(document.baseURI);
+        const url = new URL(raw, baseUrl);
+        const protocol = url.protocol;
+        if (protocol === 'http:' || protocol === 'https:') return true;
+        if (image && protocol === 'data:') {
+          return /^data:image\/(?:png|jpeg|gif|webp);base64,/i.test(raw);
+        }
+        if (image && protocol === 'file:' && baseUrl.protocol === 'file:') {
+          const root = new URL('./', baseUrl);
+          const rootPath = decodeURIComponent(root.pathname).replace(/\\/g, '/');
+          const imagePath = decodeURIComponent(url.pathname).replace(/\\/g, '/');
+          return url.host === root.host
+            && imagePath.startsWith(rootPath)
+            && !imagePath.slice(rootPath.length).split('/').includes('..');
+        }
+        return !image && (protocol === 'mailto:' || protocol === 'tel:');
+      } catch (_) {
+        return false;
+      }
+    }
+
+    function sanitizeHtml(html) {
+      const parsed = new DOMParser().parseFromString(String(html ?? ''), 'text/html');
+      Array.from(parsed.body.querySelectorAll('*')).forEach(element => {
+        if (BLOCKED_TAGS.has(element.tagName.toLowerCase())) {
+          element.remove();
+          return;
+        }
+        if (!SANITIZER_TAGS.has(element.tagName.toLowerCase())) {
+          element.replaceWith(...element.childNodes);
+          return;
+        }
+        Array.from(element.attributes).forEach(attribute => {
+          const name = attribute.name.toLowerCase();
+          const allowed = SANITIZER_ATTRS.has(name) || name.startsWith('data-') || name.startsWith('aria-');
+          if (!allowed || name.startsWith('on')) {
+            element.removeAttribute(attribute.name);
+            return;
+          }
+          if ((name === 'href' || name === 'src') && !isSafeUrl(attribute.value, name === 'src')) {
+            element.removeAttribute(attribute.name);
+          }
+          if (name === 'style' && /expression|javascript:|vbscript|behavior:|@import/i.test(attribute.value)) {
+            element.removeAttribute(attribute.name);
+          }
+        });
+        if (element.tagName.toLowerCase() === 'a' && element.getAttribute('target') === '_blank') {
+          element.setAttribute('rel', 'noopener noreferrer');
+        }
+      });
+      return parsed.body.innerHTML;
+    }
+
+    function setHtml(element, html) {
+      if (element) element.innerHTML = sanitizeHtml(html);
+    }
+
+    function formatProbability(value) {
+      if (typeof value !== 'number' || !Number.isFinite(value) || value < 0 || value > 100) return '—';
+      return value.toLocaleString('ru-RU', { maximumFractionDigits: 10 });
+    }
+
+    function pluralRu(value, one, few, many) {
+      const number = Number(value);
+      const mod10 = number % 10;
+      const mod100 = number % 100;
+      const word = mod100 >= 11 && mod100 <= 14 ? many : mod10 === 1 ? one : mod10 >= 2 && mod10 <= 4 ? few : many;
+      return `${number.toLocaleString('ru-RU')} ${word}`;
+    }
+
+    function formatRoomPrice(room, compact = false) {
+      const price = room.price || {};
+      const currencies = [
+        ['currency1', 'мон.', 'монета', 'монеты', 'монет'],
+        ['currency2', 'куп.', 'купюра', 'купюры', 'купюр'],
+        ['currency3', 'табл.', 'таблетка', 'таблетки', 'таблеток']
+      ];
+      const parts = currencies
+        .filter(([key]) => price[key] > 0)
+        .map(([key, short, one, few, many]) => compact
+          ? `${Number(price[key]).toLocaleString('ru-RU')} ${short}`
+          : pluralRu(price[key], one, few, many));
+      if (parts.length > 0) return parts.join(', ');
+      const bosses = (room.sources && room.sources.bosses) || [];
+      if (bosses.length > 0) return compact ? 'Дроп с боссов' : 'Не продается (выбивается с боссов)';
+      return room.showInMarket ? 'Бесплатно' : 'Не продается';
+    }
+
+    function formatRoomBaseStats(room) {
+      const stats = room.baseStats || [];
+      if (stats.length === 0) return '';
+      return stats.map(stat => `+${Number(stat.count).toLocaleString('ru-RU')} ${getStatLabel(stat.name)}`).join(', ');
+    }
+
+    function formatRoomBonuses(room) {
+      return Object.entries(room.bonus || {})
+        .filter(([, count]) => Number(count) > 0)
+        .map(([name, count]) => `+${Number(count).toLocaleString('ru-RU')} ${getStatLabel(name)}`)
+        .join(', ');
+    }
+
+    function renderRoomCard(room) {
+      const bosses = (room.sources && room.sources.bosses) || [];
+      const stats = formatRoomBaseStats(room) || formatRoomBonuses(room) || 'Без бонусов';
+      const badgeSource = bosses.length > 0
+        ? `<span style="font-size:0.68rem;color:var(--accent-blue);background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.3);padding:1px 5px;border-radius:2px;" title="${escapeHtml(bosses.map(boss => boss.bossTitle).join(', '))}">🏥 ${bosses.length === 1 ? 'Босс' : 'Боссы'}</span>`
+        : room.showInMarket
+          ? '<span style="font-size:0.68rem;color:var(--accent-gold);background:rgba(234,179,8,0.12);border:1px solid rgba(234,179,8,0.3);padding:1px 5px;border-radius:2px;">В магазине игры</span>'
+          : '';
+      const sourceLabel = room.showInMarket ? 'В магазине игры' : bosses.length > 0 ? 'Дроп с боссов' : 'Источник не указан';
+      return `
+        <div class="card" style="cursor:pointer;" data-action="open-room" data-id="${room.id}" role="button" tabindex="0" title="Подробнее о палате ${escapeHtml(room.title)}">
+          <div style="display:flex;gap:0.65rem;align-items:center;">
+            <img src="${escapeHtml(room.image || room.remoteImage || '')}" data-fallback-src="${escapeHtml(room.remoteImage || '')}" width="56" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:cover;flex-shrink:0;" alt="${escapeHtml(room.title)}"/>
+            <div style="min-width:0;flex:1;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
+                <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${escapeHtml(room.title)}">${escapeHtml(room.title)}</span>
+                ${badgeSource}
+              </div>
+              <div style="font-size:0.75rem;color:var(--accent-green);font-weight:700;display:flex;align-items:center;gap:0.35rem;margin-top:2px;">
+                <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escapeHtml(stats)}</span>
+                <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;margin-left:auto;">#${room.id}</span>
+              </div>
+            </div>
+          </div>
+          <div style="font-size:0.74rem;display:flex;justify-content:space-between;color:var(--text-muted);margin-top:0.3rem;">
+            <span>${sourceLabel}</span>
+            <span style="color:var(--accent-gold);font-weight:600;">${escapeHtml(formatRoomPrice(room, true))}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderRoomDropLink(drop, fromBossId) {
+      const room = ((window.GAME_DATA && window.GAME_DATA.rooms) || []).find(item => item.id === drop.id);
+      const fallbackTitle = String(drop.title || '').replace(/^Доступ:\s*/, '').replace(/^Палата\s*/, '');
+      const title = room ? room.title : fallbackTitle || `Палата #${drop.id}`;
+      return `<a href="#" class="drop-link" data-action="open-room" data-id="${escapeHtml(drop.id)}" data-from-boss="${escapeHtml(fromBossId)}" title="Открыть карточку палаты: ${escapeHtml(title)}">${escapeHtml(title)}</a>`;
+    }
+
+    function renderRoomRequirement(requirement, rooms) {
+      if (requirement.type !== 'room') {
+        return escapeHtml(`${requirement.type || 'Требование'} #${requirement.id ?? ''}`);
+      }
+      const room = rooms.find(item => item.id === requirement.id);
+      const title = room ? room.title : `Палата #${requirement.id}`;
+      const place = requirement.place != null ? ` (место ${escapeHtml(requirement.place)})` : '';
+      return `<a href="#" class="drop-link" data-action="open-room" data-id="${escapeHtml(requirement.id)}" title="Открыть карточку требуемой палаты">${escapeHtml(title)} #${escapeHtml(requirement.id)}</a>${place}`;
+    }
+
+    const BOSS_REWARD_DEFINITIONS = [
+      { key: 'xp', label: 'Опыт', icon: 'icon_xp.png', compact: true, suffix: ' XP', color: 'var(--accent-purple)' },
+      { key: 'coins', label: 'Монеты', icon: 'icon_coin.png', compact: true, probabilityKey: 'coinProbability', color: 'var(--accent-gold)' },
+      { key: 'banknotes', label: 'Купюры', icon: 'icon_real.png', color: 'var(--accent-green)' },
+      { key: 'tablets', label: 'Таблетки', icon: 'icon_pill.png', color: 'var(--accent-blue)' }
+    ];
+
+    function getBossReward(boss, definition) {
+      const value = boss[definition.key];
+      const probabilityKey = definition.probabilityKey || `${definition.key}Probability`;
+      const probability = boss[probabilityKey];
+      return value > 0 && probability > 0 ? { value, probability } : null;
+    }
+
+    function formatBossRewardChance(probability) {
+      return probability === 100 ? '' : ` (${formatProbability(probability)}%)`;
+    }
+
+    function renderBossRewardStats(boss) {
+      const rewards = BOSS_REWARD_DEFINITIONS
+        .filter(definition => definition.compact)
+        .map(definition => {
+          const reward = getBossReward(boss, definition);
+          if (!reward) return '';
+          return `<div class="boss-reward boss-reward-${definition.key}"><img src="images/ui/${definition.icon}?v=2" class="inline-icon" alt=""/> <span>${definition.label}:</span> <strong style="color:${definition.color};">+${reward.value.toLocaleString('ru-RU')}${definition.suffix || ''}${formatBossRewardChance(reward.probability)}</strong></div>`;
+        })
+        .join('');
+
+      return `
+        <div class="boss-stats-strip">
+          ${rewards}
+          <div><span>⏱️ Время:</span> <strong>${boss.durationMinutes} мин</strong></div>
+          <div><span>👥 Лимит:</span> <strong>${boss.maxUserCount} чел</strong></div>
+        </div>
+      `;
+    }
+
+    function renderBossRewardRows(boss) {
+      return BOSS_REWARD_DEFINITIONS.map(definition => {
+        const reward = getBossReward(boss, definition);
+        if (!reward) return '';
+        return `<tr class="boss-reward-row boss-reward-${definition.key}"><th><img src="images/ui/${definition.icon}?v=2" class="inline-icon" alt=""/> ${definition.label}</th><td style="color:${definition.color};font-weight:600;">+${reward.value.toLocaleString('ru-RU')}${definition.suffix || ''}${formatBossRewardChance(reward.probability)}</td></tr>`;
+      }).join('');
+    }
+
+    function getBossArtifactDropProbability(boss) {
+      if (typeof boss.artifactDropProbability === 'number' && Number.isFinite(boss.artifactDropProbability)) {
+        return boss.artifactDropProbability;
+      }
+      const title = (boss.artifactTitle || '').trim().toLowerCase();
+      const drop = (boss.drops || []).find(item => (item.title || '').trim().toLowerCase() === title);
+      return drop ? drop.probability : null;
+    }
+
+    function formatBossArtifactDrop(boss) {
+      const probability = getBossArtifactDropProbability(boss);
+      return probability == null ? 'нет данных' : `${formatProbability(probability)}%`;
+    }
+
+    function getStatContract() {
+      return (window.GAME_DATA && window.GAME_DATA.contracts && window.GAME_DATA.contracts.stats) || {};
+    }
+
+    function canonicalStatKeys() {
+      return Object.values(getStatContract()).map(stat => stat.key);
+    }
+
+    function getStatSource(key) {
+      return Object.keys(getStatContract()).find(source => getStatContract()[source].key === key) || null;
+    }
+
+    function getObjectiveStatKeys() {
+      const optimizer = (window.GAME_DATA && window.GAME_DATA.contracts && window.GAME_DATA.contracts.optimizer) || {};
+      return optimizer.objectiveStats || [];
+    }
+
+    function getStatLabel(name) {
+      const contract = getStatContract();
+      const stat = contract[name] || Object.values(contract).find(item => item.key === name);
+      return stat ? stat.label : name;
+    }
+
+    function compareEnchantStats(a, b) {
+      if (b.score !== a.score) return b.score - a.score;
+      for (const key of canonicalStatKeys()) {
+        if (b[key] !== a[key]) return b[key] - a[key];
+      }
+      return (a.id || 0) - (b.id || 0);
+    }
+
+    function summarizeEquipped(items) {
+      const summary = { totalScore: 0 };
+      canonicalStatKeys().forEach(key => { summary[key] = 0; });
+      items.forEach(item => {
+        summary.totalScore += item.score;
+        canonicalStatKeys().forEach(key => { summary[key] += item[key]; });
+      });
+      return Object.assign(summary, { equipped: items, totalItemsCount: items.length });
+    }
+
+    function dataId(value) {
+      return value != null && value !== '' && Number.isFinite(Number(value)) ? Number(value) : value;
+    }
+
+    function handleDelegatedClick(event) {
+      const control = event.target.closest('[data-action]');
+      if (!control) return;
+      event.preventDefault();
+      const action = control.dataset.action;
+      const id = dataId(control.dataset.id);
+      if (action === 'select-block') selectBlock(control.dataset.zone);
+      else if (action === 'toggle-corps') toggleCorps(id);
+      else if (action === 'open-boss') openBossDetails(id);
+      else if (action === 'open-item') openEventItemDetails(id, dataId(control.dataset.fromBoss));
+      else if (action === 'open-weapon') openWeaponDetails(id, dataId(control.dataset.fromBoss));
+      else if (action === 'open-cloth') openClothDetails(id, dataId(control.dataset.fromBoss));
+      else if (action === 'open-room') openRoomDetails(id, dataId(control.dataset.fromBoss));
+      else if (action === 'open-tattoo') openTattooDetails(id, dataId(control.dataset.fromBoss));
+      else if (action === 'open-floor') openFloorDetails(id);
+      else if (action === 'goto-floor') {
+        closeModal();
+        openFloorDetails(id);
+      }
+      else if (action === 'open-stash') openStashByTitle(control.dataset.title);
+      else if (action === 'toggle-mutagens') toggleBossMutagens(control.dataset.bossId, control);
+      else if (action === 'toggle-biz') toggleBizTable(id, control);
+      else if (action === 'toggle-modal-mutagens') toggleModalMutagens(control);
+      else if (action === 'goto-location') {
+        state.search = '';
+        UI.search.value = '';
+        UI.searchClear.style.display = 'none';
+        selectBlock(control.dataset.zone);
+        selectLocation(id);
+      } else if (action === 'market-section') {
+        state.marketSection = control.dataset.value;
+        state.marketCurrency = 'all';
+        state.marketSidebarOpen = false;
+        renderContent();
+      } else if (action === 'market-currency') {
+        state.marketCurrency = control.dataset.value;
+        renderContent();
+      } else if (action === 'market-category') {
+        state.marketClothCategory = control.dataset.value;
+        renderContent();
+      } else if (action === 'market-slot') {
+        state.marketTattooSlot = control.dataset.value;
+        renderContent();
+      } else if (action === 'weapon-currency') {
+        state.weaponCurrency = control.dataset.value;
+        renderContent();
+      } else if (action === 'open-market-sidebar') openMarketSidebar();
+      else if (action === 'close-market-sidebar') closeMarketSidebar();
+      else if (action === 'reset-market-filters') resetMarketFilters();
+      else if (action === 'copy-export-script') copyExportScript(control);
+      else if (action === 'paste-clipboard') pasteClipboardToCalc();
+      else if (action === 'load-demo') loadDemoMutagens();
+      else if (action === 'clear-calc') clearCalc();
+      else if (action === 'calc-mode') {
+        state.calcMode = control.dataset.value;
+        renderContent();
+      } else if (action === 'calc-equipped-mode') setCalcEquippedMode(control.dataset.value);
+      else if (action === 'calculate') calculateMutagenOptimization();
+    }
+
+    function handleImageError(event) {
+      const image = event.target;
+      if (!(image instanceof HTMLImageElement)) return;
+      const fallback = image.dataset.fallbackSrc;
+      if (fallback && isSafeUrl(fallback, true) && image.src !== new URL(fallback, document.baseURI).href) {
+        delete image.dataset.fallbackSrc;
+        image.src = fallback;
+      } else if (image.dataset.hideOnError === 'true') {
+        image.hidden = true;
+      }
+    }
+
     function init() {
       if (!window.GAME_DATA) {
-        UI.content.innerHTML = '<div style="color:red;padding:2rem;">Файл bundle.js не найден.</div>';
+        setHtml(UI.content, '<div style="color:red;padding:2rem;">Файл bundle.js не найден.</div>');
         return;
       }
       setupEvents();
@@ -2762,6 +3126,8 @@
     }
 
     function setupEvents() {
+      document.addEventListener('click', handleDelegatedClick);
+      document.addEventListener('error', handleImageError, true);
       document.getElementById('navTabs').addEventListener('click', (e) => {
         const btn = e.target.closest('.nav-tab');
         if (!btn) return;
@@ -2861,7 +3227,7 @@
       if (wrap) wrap.classList.toggle('open', willOpen);
       if (btnElem) {
         const count = btnElem.getAttribute('data-count') || '';
-        btnElem.innerHTML = `🧪 Мутагены (${count}) ${willOpen ? '▲' : '▼'}`;
+        btnElem.textContent = `🧪 Мутагены (${count}) ${willOpen ? '▲' : '▼'}`;
         btnElem.classList.toggle('open', willOpen);
       }
     }
@@ -2921,7 +3287,7 @@
     function renderContent() {
       const data = window.GAME_DATA;
       const q = state.search;
-      UI.controls.innerHTML = '';
+      UI.controls.replaceChildren();
 
       if (state.tab === 'floors') {
         renderFloorsCompact(data, q);
@@ -2950,7 +3316,9 @@
       }
 
       let currentZone = data.zones.find(z => z.code === state.activeZoneCode) || data.zones[0];
-      const currentLocs = data.locations.filter(l => currentZone.locationIds.includes(l.id));
+      const currentLocs = data.locations
+        .filter(l => currentZone.locationIds.includes(l.id))
+        .sort((left, right) => left.title.localeCompare(right.title, 'ru', { numeric: true }));
 
       const invMap = {};
       data.inventory.forEach(i => { invMap[i.id] = i.title; });
@@ -2975,7 +3343,7 @@
                 const isActive = z.code === state.activeZoneCode;
                 const zoneTitle = z.title || ('Блок ' + z.code);
                 return `
-                  <button class="elevator-key ${isActive ? 'active' : ''}" onclick="selectBlock('${z.code}')" title="${zoneTitle}">
+                  <button class="elevator-key ${isActive ? 'active' : ''}" data-action="select-block" data-zone="${escapeHtml(z.code)}" title="${escapeHtml(zoneTitle)}">
                     ${z.code}
                   </button>
                 `;
@@ -2999,7 +3367,7 @@
               return `
                 <div class="ward-block-container ${isOpen ? '' : 'collapsed'}" id="ward_${loc.id}">
                   <!-- Ward Header Plaque (Centered Access Info & Click to Expand/Collapse) -->
-                  <div class="ward-header-plaque" onclick="toggleCorps('${loc.id}')" title="Нажмите, чтобы свернуть или развернуть корпус">
+                  <div class="ward-header-plaque" data-action="toggle-corps" data-id="${loc.id}" role="button" tabindex="0" title="Нажмите, чтобы свернуть или развернуть корпус">
                     <div class="ward-title-group">
                       <span class="ward-badge">КОРПУС ${loc.title}</span>
                       <span class="ward-name">${wardName}</span>
@@ -3032,12 +3400,12 @@
                           ${bList.map(b => `
                             <div class="boss-card-compact">
                               <div class="boss-head-row">
-                                <div class="boss-avatar-wrapper" onclick="openBossDetails(${b.id})">
-                                  <img class="boss-avatar-sm" src="${b.portraitImage || b.previewImage || ''}" onerror="if(this.src!=='${b.previewImage||''}')this.src='${b.previewImage||''}';" alt="${b.title}"/>
+                                <div class="boss-avatar-wrapper" data-action="open-boss" data-id="${b.id}" role="button" tabindex="0">
+                                  <img class="boss-avatar-sm" src="${escapeHtml(b.portraitImage || b.previewImage || '')}" data-fallback-src="${escapeHtml(b.previewImage || '')}" alt="${escapeHtml(b.title)}"/>
                                   <span class="avatar-clip"></span>
                                 </div>
                                 <div class="boss-info-sm">
-                                  <div class="boss-title-sm" onclick="openBossDetails(${b.id})">${b.title}</div>
+                                  <div class="boss-title-sm" data-action="open-boss" data-id="${b.id}" role="button" tabindex="0">${escapeHtml(b.title)}</div>
                                   <div class="boss-badges-sm">
                                     <span class="badge-hp">🩸 ${b.health >= 1000 ? (b.health / 1000) + 'k' : b.health} HP</span>
                                     <span class="badge-dmg">⚔️ ${b.damageMin}–${b.damageMax}</span>
@@ -3046,11 +3414,7 @@
                                 </div>
                               </div>
 
-                              <div class="boss-stats-strip">
-                                <div><img src="images/ui/icon_xp.png?v=2" class="inline-icon" alt="XP"/> <span>Опыт:</span> <strong style="color:var(--accent-purple);">+${b.xp.toLocaleString()}</strong></div>
-                                <div><span>⏱️ Время:</span> <strong>${b.durationMinutes} мин</strong></div>
-                                <div><span>👥 Лимит:</span> <strong>${b.maxUserCount} чел</strong></div>
-                              </div>
+                              ${renderBossRewardStats(b)}
 
                               ${b.artifactTitle ? `
                                 <div class="boss-quest-item">
@@ -3058,9 +3422,9 @@
                                   <span>📦 Квестовый предмет: <strong>${(() => {
                                     const artItem = (data.inventory || []).find(i => i.title.trim().toLowerCase() === b.artifactTitle.trim().toLowerCase());
                                     if (artItem) {
-                                      return `<a href="javascript:void(0)" class="drop-link" onclick="openEventItemDetails(${artItem.id})" title="Посмотреть предмет: ${b.artifactTitle}">${b.artifactTitle}</a> (100%)`;
+                                      return `<a href="#" class="drop-link" data-action="open-item" data-id="${artItem.id}" title="Посмотреть предмет: ${escapeHtml(b.artifactTitle)}">${escapeHtml(b.artifactTitle)}</a> (${formatBossArtifactDrop(b)})`;
                                     }
-                                    return `${b.artifactTitle} (100%)`;
+                                    return `${escapeHtml(b.artifactTitle)} (${formatBossArtifactDrop(b)})`;
                                   })()}</strong></span>
                                 </div>
                               ` : ''}
@@ -3076,25 +3440,27 @@
                                     ${mainDrops.map(d => {
                                       let innerHtml = `<span>${d.title}</span>`;
                                       if (d.type === 'inventory') {
-                                        innerHtml = `<span onclick="openEventItemDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть предмет: ${d.title}">${d.title}</span>`;
+                                        innerHtml = `<span data-action="open-item" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть предмет: ${escapeHtml(d.title)}">${escapeHtml(d.title)}</span>`;
                                       } else if (d.type === 'access_weapon') {
-                                        innerHtml = `<span onclick="openWeaponDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть оружие: ${d.title}">${d.title}</span>`;
+                                        innerHtml = `<span data-action="open-weapon" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть оружие: ${escapeHtml(d.title)}">${escapeHtml(d.title)}</span>`;
                                       } else if (d.type === 'access_cloth') {
-                                        innerHtml = `<span onclick="openClothDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть одежду/питомца: ${d.title}">${d.title}</span>`;
+                                        innerHtml = `<span data-action="open-cloth" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть одежду/питомца: ${escapeHtml(d.title)}">${escapeHtml(d.title)}</span>`;
+                                      } else if (d.type === 'access_room') {
+                                        innerHtml = renderRoomDropLink(d, b.id);
                                       } else if (d.type === 'access_ornament') {
                                         const cleanT = d.title.replace(/^Доступ:\s*/, '').replace(/^Тату\s*/, '');
-                                        innerHtml = `<span onclick="openTattooDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть татуировку: ${cleanT}">${cleanT}</span>`;
+                                        innerHtml = `<span data-action="open-tattoo" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть татуировку: ${escapeHtml(cleanT)}">${escapeHtml(cleanT)}</span>`;
                                       }
                                       return `
                                         <span class="drop-tag ${d.type && d.type.startsWith('access_') ? 'is-access' : ''}" title="${d.hint || d.title}">
                                           ${innerHtml}
-                                          <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${d.probability}%</span>
+                                          <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${formatProbability(d.probability)}%</span>
                                         </span>
                                       `;
                                     }).join('')}
 
                                     ${mutagenDrops.length > 0 ? `
-                                      <button class="boss-mutagens-toggle-btn ${isMutOpen ? 'open' : ''}" id="mut_btn_${b.id}" data-count="${mutagenDrops.length}" onclick="toggleBossMutagens(${b.id}, this)">
+                                      <button class="boss-mutagens-toggle-btn ${isMutOpen ? 'open' : ''}" id="mut_btn_${b.id}" data-count="${mutagenDrops.length}" data-action="toggle-mutagens" data-boss-id="${b.id}">
                                         🧪 Мутагены (${mutagenDrops.length}) ${isMutOpen ? '▲' : '▼'}
                                       </button>
                                     ` : ''}
@@ -3105,7 +3471,7 @@
                                       ${mutagenDrops.map(d => `
                                         <span class="drop-tag drop-tag-mutagen" title="${d.hint || d.title}">
                                           <span>${d.title}</span>
-                                          <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${d.probability}%</span>
+                                          <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${formatProbability(d.probability)}%</span>
                                         </span>
                                       `).join('')}
                                     </div>
@@ -3137,7 +3503,7 @@
                               });
                             });
                             const totalStr = Object.values(totals).map(it => 
-                              `<a href="javascript:void(0)" class="biz-item-link" onclick="openEventItemDetails(${it.id})" title="Посмотреть информацию: ${it.name}">${it.name}</a> x${it.count}`
+                              `<a href="#" class="biz-item-link" data-action="open-item" data-id="${it.id}" title="Посмотреть информацию: ${escapeHtml(it.name)}">${escapeHtml(it.name)}</a> x${it.count}`
                             ).join(', ') || 'Без предметов';
                             const topUp = bz.upgrades[bz.upgrades.length - 1] || {};
                             const topReward = topUp.drops && topUp.drops.currency1 ? topUp.drops.currency1.value : (topUp.drops && topUp.drops.currency3 ? topUp.drops.currency3.value : 0);
@@ -3153,7 +3519,7 @@
                                   Макс. ур: ${bz.upgrades.length} &bull; Доход: +${topReward} &bull; Нужно: ${totalStr}
                                 </div>
 
-                                <button class="biz-toggle-table-btn" id="biz_btn_${bz.id}" onclick="toggleBizTable(${bz.id}, this)">
+                                <button class="biz-toggle-table-btn" id="biz_btn_${bz.id}" data-action="toggle-biz" data-id="${bz.id}">
                                   ${isOpen ? 'Свернуть таблицу ▲' : 'Таблица уровней 1..6 ▼'}
                                 </button>
 
@@ -3171,7 +3537,7 @@
                                     ${bz.upgrades.map(up => {
                                       const reqItems = (up.price.items || []).map(it => {
                                         const name = invMap[it.id] || it.id;
-                                        return `<a href="javascript:void(0)" class="biz-item-link" onclick="openEventItemDetails(${it.id})" title="Посмотреть информацию: ${name}">${name}</a> x${it.count}`;
+                                        return `<a href="#" class="biz-item-link" data-action="open-item" data-id="${it.id}" title="Посмотреть информацию: ${escapeHtml(name)}">${escapeHtml(name)}</a> x${it.count}`;
                                       }).join(', ') || 'Бесплатно';
                                       const c1 = up.drops && up.drops.currency1 ? up.drops.currency1.value : '—';
                                       const c2 = up.drops && up.drops.currency2 ? up.drops.currency2.value : '—';
@@ -3218,7 +3584,7 @@
                         if (allCollEls.length <= objects.length) return objects;
                         /* Default probability = most common non-100 prob among existing */
                         const probs = objects.map(o => o.probability).filter(p => p !== 100);
-                        const defaultProb = probs.length ? probs.sort((a,b) => probs.filter(v=>v===b).length - probs.filter(v=>v===a).length)[0] : 0.01;
+                        const defaultProb = probs.length ? probs.sort((a,b) => probs.filter(v=>v===b).length - probs.filter(v=>v===a).length)[0] : 1;
                         const patched = [...objects];
                         for (const el of allCollEls) {
                           if (!objIds.has(el.id)) {
@@ -3246,7 +3612,7 @@
                           ? `Эл. #${info ? info.element_index : o.id}`
                           : (invMap[o.id] || ('#' + o.id));
                         const isGuaranteed = o.probability === 100;
-                        return `<span class="drop-tag"><span>${label}</span><span class="drop-prob ${isGuaranteed ? 'guaranteed' : ''}">${o.probability}%</span></span>`;
+                        return `<span class="drop-tag"><span>${label}</span><span class="drop-prob ${isGuaranteed ? 'guaranteed' : ''}">${formatProbability(o.probability)}%</span></span>`;
                       }).join('');
 
                       /* For rows with different drops, build a compact diff note */
@@ -3265,7 +3631,7 @@
                             ? `Эл. #${info ? info.element_index : o.id}`
                             : (invMap[o.id] || ('#' + o.id));
                           const isGuaranteed = o.probability === 100;
-                          return `<span class="drop-tag" style="border-color:rgba(245,158,11,0.4);"><span>${label}</span><span class="drop-prob ${isGuaranteed ? 'guaranteed' : ''}">${o.probability}%</span></span>`;
+                          return `<span class="drop-tag" style="border-color:rgba(245,158,11,0.4);"><span>${label}</span><span class="drop-prob ${isGuaranteed ? 'guaranteed' : ''}">${formatProbability(o.probability)}%</span></span>`;
                         }).join('');
                         return `<div style="display:flex;flex-wrap:wrap;gap:0.25rem;align-items:center;margin-top:0.2rem;"><span style="color:var(--accent-gold);font-size:0.68rem;font-family:var(--font-mono);">⚠️</span>${diffHtml}</div>`;
                       };
@@ -3323,12 +3689,12 @@
         </div>
       `;
 
-      UI.content.innerHTML = html;
+      setHtml(UI.content, html);
     }
 
     /* Fast Universal Search Handler */
     function renderSearch(data, q) {
-      let html = `<div style="margin-bottom:0.6rem;color:var(--text-muted);font-size:0.82rem;">Результаты поиска «<strong>${q}</strong>»:</div>`;
+      let html = `<div style="margin-bottom:0.6rem;color:var(--text-muted);font-size:0.82rem;">Результаты поиска «<strong>${escapeHtml(q)}</strong>»:</div>`;
       
       const matchedBosses = data.bosses.filter(b => 
         b.title.toLowerCase().includes(q) ||
@@ -3353,6 +3719,10 @@
           p.id.toString() === q
         )
       );
+      const matchedRooms = (data.rooms || []).filter(room =>
+        (room.title && room.title.toLowerCase().includes(q.toLowerCase())) ||
+        room.id.toString() === q
+      );
       const matchedTattoos = (data.tattoos || []).filter(t => 
         (t.title && t.title.toLowerCase().includes(q)) ||
         (t.slotTitle && t.slotTitle.toLowerCase().includes(q)) ||
@@ -3369,8 +3739,8 @@
         i.id.toString() === q
       );
 
-      if (matchedBosses.length === 0 && matchedBiz.length === 0 && matchedLocs.length === 0 && matchedWeapons.length === 0 && matchedClothes.length === 0 && matchedPets.length === 0 && matchedTattoos.length === 0 && matchedMutagens.length === 0 && matchedItems.length === 0) {
-        UI.content.innerHTML = `<div style="padding:2rem;text-align:center;color:var(--text-dim);">Ничего не найдено по запросу «${q}».</div>`;
+      if (matchedBosses.length === 0 && matchedBiz.length === 0 && matchedLocs.length === 0 && matchedWeapons.length === 0 && matchedClothes.length === 0 && matchedRooms.length === 0 && matchedPets.length === 0 && matchedTattoos.length === 0 && matchedMutagens.length === 0 && matchedItems.length === 0) {
+        setHtml(UI.content, `<div style="padding:2rem;text-align:center;color:var(--text-dim);">Ничего не найдено по запросу «${escapeHtml(q)}».</div>`);
         return;
       }
 
@@ -3379,7 +3749,7 @@
         matchedLocs.forEach(l => {
           const z = data.zones.find(zone => zone.id === l.zoneId);
           html += `
-            <button class="block-pill-btn" onclick="state.search=''; UI.search.value=''; selectBlock('${z.code}'); selectLocation(${l.id});">
+            <button class="block-pill-btn" data-action="goto-location" data-zone="${escapeHtml(z.code)}" data-id="${l.id}">
               <span class="block-pill-code">${l.title}</span>
               <span>${l.name || z.title} &rarr;</span>
             </button>
@@ -3402,9 +3772,9 @@
           html += `
             <div class="boss-card-compact">
               <div class="boss-head-row">
-                <img class="boss-avatar-sm" src="${b.portraitImage || b.previewImage || ''}" onerror="if(this.src!=='${b.previewImage||''}')this.src='${b.previewImage||''}';" onclick="openBossDetails(${b.id})" title="Подробнее о буйном" alt="${b.title}"/>
+                <img class="boss-avatar-sm" src="${escapeHtml(b.portraitImage || b.previewImage || '')}" data-fallback-src="${escapeHtml(b.previewImage || '')}" data-action="open-boss" data-id="${b.id}" title="Подробнее о буйном" alt="${escapeHtml(b.title)}"/>
                 <div class="boss-info-sm">
-                  <div class="boss-title-sm" onclick="openBossDetails(${b.id})" title="Подробнее о буйном">${b.title}</div>
+                  <div class="boss-title-sm" data-action="open-boss" data-id="${b.id}" role="button" tabindex="0" title="Подробнее о буйном">${escapeHtml(b.title)}</div>
                   <div class="boss-badges-sm">
                     <span class="badge-hp">🩸 ${b.health.toLocaleString()} HP</span>
                     <span class="badge-dmg">⚔️ ${b.damageMin}–${b.damageMax}</span>
@@ -3412,7 +3782,7 @@
                   </div>
                   ${zone ? `
                     <div style="margin-top:0.35rem;">
-                      <button style="background:none;border:none;color:var(--accent-blue);font-size:0.75rem;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" onclick="state.search=''; UI.search.value=''; selectBlock('${zone.code}'); selectLocation(${loc.id});">
+                      <button style="background:none;border:none;color:var(--accent-blue);font-size:0.75rem;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="goto-location" data-zone="${escapeHtml(zone.code)}" data-id="${loc.id}">
                         🏥 Корпус ${loc.title}${loc.name ? ' (' + loc.name + ')' : ''} &rarr;
                       </button>
                     </div>
@@ -3420,16 +3790,12 @@
                 </div>
               </div>
 
-              <div class="boss-stats-strip">
-                <div><img src="images/ui/icon_xp.png?v=2" class="inline-icon" alt="XP"/> <span>Опыт:</span> <strong style="color:var(--accent-purple);">+${b.xp.toLocaleString()}</strong></div>
-                <div><span>⏱️ Время:</span> <strong>${b.durationMinutes} мин</strong></div>
-                <div><span>👥 Лимит:</span> <strong>${b.maxUserCount} чел</strong></div>
-              </div>
+              ${renderBossRewardStats(b)}
 
               ${b.artifactTitle ? `
                 <div class="boss-quest-item">
                   ${b.artifactImage ? `<img src="${b.artifactImage}" width="18" height="18" style="border-radius:2px;flex-shrink:0;" alt="Квест"/>` : ''}
-                  <span>📦 Квестовый предмет: <strong>${b.artifactTitle} (100%)</strong></span>
+                  <span>📦 Квестовый предмет: <strong>${escapeHtml(b.artifactTitle)} (${formatBossArtifactDrop(b)})</strong></span>
                 </div>
               ` : ''}
 
@@ -3438,25 +3804,27 @@
                   ${mainDrops.map(d => {
                     let innerHtml = `<span>${d.title}</span>`;
                     if (d.type === 'inventory') {
-                      innerHtml = `<span onclick="openEventItemDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть предмет: ${d.title}">${d.title}</span>`;
+                      innerHtml = `<span data-action="open-item" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть предмет: ${escapeHtml(d.title)}">${escapeHtml(d.title)}</span>`;
                     } else if (d.type === 'access_weapon') {
-                      innerHtml = `<span onclick="openWeaponDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть оружие: ${d.title}">${d.title}</span>`;
+                      innerHtml = `<span data-action="open-weapon" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть оружие: ${escapeHtml(d.title)}">${escapeHtml(d.title)}</span>`;
                     } else if (d.type === 'access_cloth') {
-                      innerHtml = `<span onclick="openClothDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть одежду/питомца: ${d.title}">${d.title}</span>`;
+                      innerHtml = `<span data-action="open-cloth" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть одежду/питомца: ${escapeHtml(d.title)}">${escapeHtml(d.title)}</span>`;
+                    } else if (d.type === 'access_room') {
+                      innerHtml = renderRoomDropLink(d, b.id);
                     } else if (d.type === 'access_ornament') {
                       const cleanT = d.title.replace(/^Доступ:\s*/, '').replace(/^Тату\s*/, '');
-                      innerHtml = `<span onclick="openTattooDetails(${d.id})" style="cursor:pointer;text-decoration:underline;" title="Посмотреть татуировку: ${cleanT}">${cleanT}</span>`;
+                      innerHtml = `<span data-action="open-tattoo" data-id="${d.id}" role="button" tabindex="0" style="cursor:pointer;text-decoration:underline;" title="Посмотреть татуировку: ${escapeHtml(cleanT)}">${escapeHtml(cleanT)}</span>`;
                     }
                     return `
                       <span class="drop-tag ${d.type && d.type.startsWith('access_') ? 'is-access' : ''}" title="${d.hint || d.title}">
                         ${innerHtml}
-                        <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${d.probability}%</span>
+                        <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${formatProbability(d.probability)}%</span>
                       </span>
                     `;
                   }).join('')}
 
                   ${mutagenDrops.length > 0 ? `
-                    <button class="boss-mutagens-toggle-btn ${isMutOpen ? 'open' : ''}" id="mut_btn_s_${b.id}" data-count="${mutagenDrops.length}" onclick="toggleBossMutagens('s_' + ${b.id}, this)">
+                    <button class="boss-mutagens-toggle-btn ${isMutOpen ? 'open' : ''}" id="mut_btn_s_${b.id}" data-count="${mutagenDrops.length}" data-action="toggle-mutagens" data-boss-id="s_${b.id}">
                       🧪 Мутагены (${mutagenDrops.length}) ${isMutOpen ? '▲' : '▼'}
                     </button>
                   ` : ''}
@@ -3467,7 +3835,7 @@
                     ${mutagenDrops.map(d => `
                       <span class="drop-tag drop-tag-mutagen" title="${d.hint || d.title}">
                         <span>${d.title}</span>
-                        <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${d.probability}%</span>
+                        <span class="drop-prob ${d.probability === 100 ? 'guaranteed' : ''}">${formatProbability(d.probability)}%</span>
                       </span>
                     `).join('')}
                   </div>
@@ -3500,7 +3868,7 @@
           }
 
           html += `
-            <div class="card" style="cursor:pointer;" onclick="openWeaponDetails(${w.id})" title="Подробнее об оружии, улучшении и источниках">
+            <div class="card" style="cursor:pointer;" data-action="open-weapon" data-id="${w.id}" role="button" tabindex="0" title="Подробнее об оружии, улучшении и источниках">
               <div style="display:flex;gap:0.65rem;align-items:center;">
                 <img src="${w.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${w.title}"/>
                 <div style="min-width:0;flex:1;">
@@ -3527,7 +3895,7 @@
       if (matchedClothes.length > 0) {
         html += `<div style="font-size:0.8rem;font-weight:700;color:var(--accent-green);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.4rem;"><span>👕 Гардероб и одежда (${matchedClothes.length})</span></div>`;
         html += `<div class="grid" style="margin-bottom:1.2rem;">`;
-        const statMap = { skill1: 'Ярость', skill2: 'Защита', skill3: 'Здоровье' };
+
         matchedClothes.slice(0, 40).forEach(c => {
           const p = c.price || {};
           const priceParts = [];
@@ -3540,13 +3908,13 @@
             ? `<span style="font-size:0.68rem;color:var(--accent-blue);background:rgba(56,189,248,0.12);border:1px solid rgba(56,189,248,0.3);padding:1px 5px;border-radius:2px;" title="Выбивается с боссов">🏥 Босс</span>`
             : '';
           const statsSummary = (c.baseStats && c.baseStats.length > 0)
-            ? c.baseStats.map(s => `+${s.count} ${statMap[s.name] || s.name}`).join(', ')
+            ? c.baseStats.map(s => `+${s.count} ${getStatLabel(s.name)}`).join(', ')
             : (c.category || 'Гардероб');
 
           html += `
-            <div class="card" style="cursor:pointer;" onclick="openClothDetails(${c.id})" title="Подробнее о ${c.title}">
+            <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${c.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(c.title)}">
               <div style="display:flex;gap:0.65rem;align-items:center;">
-                <img src="${c.image || c.remoteImage || ''}" onerror="if(this.src!=='${c.remoteImage||''}')this.src='${c.remoteImage||''}';" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${c.title}"/>
+                <img src="${escapeHtml(c.image || c.remoteImage || '')}" data-fallback-src="${escapeHtml(c.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(c.title)}"/>
                 <div style="min-width:0;flex:1;">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                     <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${c.title}">${c.title}</span>
@@ -3568,10 +3936,17 @@
         html += `</div>`;
       }
 
+      if (matchedRooms.length > 0) {
+        html += `<div style="font-size:0.8rem;font-weight:700;color:var(--accent-green);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.4rem;"><span>🛏️ Палаты (${matchedRooms.length})</span></div>`;
+        html += `<div class="grid" style="margin-bottom:1.2rem;">`;
+        html += matchedRooms.map(renderRoomCard).join('');
+        html += `</div>`;
+      }
+
       if (matchedPets.length > 0) {
         html += `<div style="font-size:0.8rem;font-weight:700;color:var(--accent-purple);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.4rem;"><span>🐾 Питомцы (${matchedPets.length})</span></div>`;
         html += `<div class="grid" style="margin-bottom:1.2rem;">`;
-        const statMap = { skill1: 'Ярость', skill2: 'Защита', skill3: 'Здоровье' };
+
         matchedPets.forEach(p => {
           const pr = p.price || {};
           const priceParts = [];
@@ -3585,13 +3960,13 @@
             : `<span style="font-size:0.68rem;color:var(--accent-purple);background:rgba(192,132,252,0.12);border:1px solid rgba(192,132,252,0.3);padding:1px 5px;border-radius:2px;">🐾 Питомец</span>`;
 
           const statsSummary = (p.baseStats && p.baseStats.length > 0)
-            ? p.baseStats.map(s => `+${s.count} ${statMap[s.name] || s.name}`).join(', ')
+            ? p.baseStats.map(s => `+${s.count} ${getStatLabel(s.name)}`).join(', ')
             : 'Верный спутник';
 
           html += `
-            <div class="card" style="cursor:pointer;" onclick="openClothDetails(${p.id})" title="Подробнее о ${p.title}">
+            <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${p.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(p.title)}">
               <div style="display:flex;gap:0.65rem;align-items:center;">
-                <img src="${p.image || p.remoteImage || ''}" onerror="if(this.src!=='${p.remoteImage||''}')this.src='${p.remoteImage||''}';" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${p.title}"/>
+                <img src="${escapeHtml(p.image || p.remoteImage || '')}" data-fallback-src="${escapeHtml(p.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(p.title)}"/>
                 <div style="min-width:0;flex:1;">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                     <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${p.title}">${p.title}</span>
@@ -3629,7 +4004,7 @@
             : '';
 
           html += `
-            <div class="card" style="cursor:pointer;" onclick="openTattooDetails(${t.id})" title="Подробнее о ${t.title}">
+            <div class="card" style="cursor:pointer;" data-action="open-tattoo" data-id="${t.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(t.title)}">
               <div style="display:flex;gap:0.65rem;align-items:center;">
                 <img src="${t.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${t.title}"/>
                 <div style="min-width:0;flex:1;">
@@ -3670,7 +4045,7 @@
                   </div>
                   ${zone ? `
                     <div style="margin-top:0.35rem;">
-                      <button style="background:none;border:none;color:var(--accent-blue);font-size:0.75rem;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" onclick="state.search=''; UI.search.value=''; selectBlock('${zone.code}'); selectLocation(${loc.id});">
+                      <button style="background:none;border:none;color:var(--accent-blue);font-size:0.75rem;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="goto-location" data-zone="${escapeHtml(zone.code)}" data-id="${loc.id}">
                         🏥 Корпус ${loc.title}${loc.name ? ' (' + loc.name + ')' : ''} &rarr;
                       </button>
                     </div>
@@ -3688,14 +4063,14 @@
         html += `<div class="grid" style="margin-bottom:1.2rem;">`;
         matchedMutagens.forEach(e => {
           const buff = (e.buffs && e.buffs[0] && e.buffs[0].stats && e.buffs[0].stats[0]) || {};
-          const statMap = { skill1: 'Ярость / Урон', skill2: 'Защита', skill3: 'Здоровье' };
+
           html += `
             <div class="card">
               <div style="display:flex;gap:0.6rem;align-items:center;">
                 <img src="${e.image || ''}" width="38" height="38" style="background:#000;border-radius:4px;border:1px solid var(--border);" alt="${e.title}"/>
                 <div>
                   <div style="font-weight:700;color:#fff;font-size:0.84rem;">${e.title}</div>
-                  <div style="font-size:0.74rem;color:var(--accent-green);font-weight:600;">+${buff.count || 0} ${statMap[buff.name] || buff.name || ''}</div>
+                  <div style="font-size:0.74rem;color:var(--accent-green);font-weight:600;">+${buff.count || 0} ${getStatLabel(buff.name)}</div>
                 </div>
               </div>
             </div>
@@ -3711,9 +4086,9 @@
           const sp = i.sellPrice || {};
           const priceText = sp.currency1 ? `${sp.currency1} мон.` : 'Не продается';
           html += `
-            <div class="event-item-card" style="cursor:pointer;" onclick="openEventItemDetails(${i.id})" title="Открыть информацию о предмете">
+            <div class="event-item-card" style="cursor:pointer;" data-action="open-item" data-id="${i.id}" role="button" tabindex="0" title="Открыть информацию о предмете">
               <div class="event-item-img">
-                <img src="${i.image || ''}" alt="${i.title}" onerror="this.src='images/ui/unknown.png'"/>
+                <img src="${escapeHtml(i.image || '')}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(i.title)}"/>
               </div>
               <div style="min-width:0;flex:1;">
                 <div style="font-size:0.8rem;font-weight:700;color:#f1f5f9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${i.title}</div>
@@ -3726,35 +4101,39 @@
         html += `</div>`;
       }
 
-      UI.content.innerHTML = html;
+      setHtml(UI.content, html);
     }
 
     /* =========================================================================
-       MARKET VIEW (Weapons, Clothes, Pets, Tattoos with Sidebar Filters)
+       MARKET VIEW (Weapons, Clothes, Rooms, Pets, Tattoos with Sidebar Filters)
        ========================================================================= */
     function renderMarket(data, q) {
       const allWeapons = data.weapons || [];
       const allClothes = (data.clothes || []).filter(c => c.category !== 'Оружие' && c.category !== 'Животное');
+      const allRooms = data.rooms || [];
       const allPets = (data.clothes || []).filter(c => c.category === 'Животное');
       const allTattoos = data.tattoos || [];
 
-      // Clean top ribbon with only the 4 main categories
-      UI.controls.innerHTML = `
+      // Clean top ribbon with the main catalog categories
+      setHtml(UI.controls, `
         <div class="weapon-filter-ribbon">
-          <button class="weapon-filter-btn ${state.marketSection === 'weapons' ? 'active' : ''}" onclick="state.marketSection='weapons'; state.marketCurrency='all'; state.marketSidebarOpen=false; renderContent();">
+          <button class="weapon-filter-btn ${state.marketSection === 'weapons' ? 'active' : ''}" data-action="market-section" data-value="weapons">
             🔪 Оружие
           </button>
-          <button class="weapon-filter-btn ${state.marketSection === 'clothes' ? 'active' : ''}" onclick="state.marketSection='clothes'; state.marketCurrency='all'; state.marketSidebarOpen=false; renderContent();">
+          <button class="weapon-filter-btn ${state.marketSection === 'clothes' ? 'active' : ''}" data-action="market-section" data-value="clothes">
             👕 Одежда
           </button>
-          <button class="weapon-filter-btn ${state.marketSection === 'pets' ? 'active' : ''}" onclick="state.marketSection='pets'; state.marketCurrency='all'; state.marketSidebarOpen=false; renderContent();">
+          <button class="weapon-filter-btn ${state.marketSection === 'rooms' ? 'active' : ''}" data-action="market-section" data-value="rooms">
+            🛏️ Палаты
+          </button>
+          <button class="weapon-filter-btn ${state.marketSection === 'pets' ? 'active' : ''}" data-action="market-section" data-value="pets">
             🐾 Питомцы
           </button>
-          <button class="weapon-filter-btn ${state.marketSection === 'tattoos' ? 'active' : ''}" onclick="state.marketSection='tattoos'; state.marketCurrency='all'; state.marketSidebarOpen=false; renderContent();">
+          <button class="weapon-filter-btn ${state.marketSection === 'tattoos' ? 'active' : ''}" data-action="market-section" data-value="tattoos">
             🐉 Татуировки
           </button>
         </div>
-      `;
+      `);
 
       function getCurrTitle(curr) {
         if (curr === 'currency1') return 'Монеты';
@@ -3791,23 +4170,23 @@
         return `
           <div class="market-side-group">
             <div class="market-side-title">Валюта / Дроп</div>
-            <button class="market-side-btn ${state.marketCurrency === 'all' ? 'active' : ''}" onclick="state.marketCurrency='all'; renderContent();">
+            <button class="market-side-btn ${state.marketCurrency === 'all' ? 'active' : ''}" data-action="market-currency" data-value="all">
               <span>Все валюты</span>
             </button>
-            <button class="market-side-btn ${state.marketCurrency === 'currency1' ? 'active' : ''}" onclick="state.marketCurrency='currency1'; renderContent();">
+            <button class="market-side-btn ${state.marketCurrency === 'currency1' ? 'active' : ''}" data-action="market-currency" data-value="currency1">
               <span>🪙 Монеты</span>
             </button>
-            <button class="market-side-btn ${state.marketCurrency === 'currency3' ? 'active' : ''}" onclick="state.marketCurrency='currency3'; renderContent();">
+            <button class="market-side-btn ${state.marketCurrency === 'currency3' ? 'active' : ''}" data-action="market-currency" data-value="currency3">
               <span>💊 Таблетки</span>
             </button>
-            <button class="market-side-btn ${state.marketCurrency === 'currency2' ? 'active' : ''}" onclick="state.marketCurrency='currency2'; renderContent();">
+            <button class="market-side-btn ${state.marketCurrency === 'currency2' ? 'active' : ''}" data-action="market-currency" data-value="currency2">
               <span>💵 Купюры</span>
             </button>
-            <button class="market-side-btn ${state.marketCurrency === 'boss' ? 'active' : ''}" onclick="state.marketCurrency='boss'; renderContent();">
+            <button class="market-side-btn ${state.marketCurrency === 'boss' ? 'active' : ''}" data-action="market-currency" data-value="boss">
               <span>🏥 Дроп с боссов</span>
             </button>
             ${showFree ? `
-              <button class="market-side-btn ${state.marketCurrency === 'free' ? 'active' : ''}" onclick="state.marketCurrency='free'; renderContent();">
+              <button class="market-side-btn ${state.marketCurrency === 'free' ? 'active' : ''}" data-action="market-currency" data-value="free">
                 <span>🎁 Бесплатное</span>
               </button>
             ` : ''}
@@ -3850,7 +4229,7 @@
             }
 
             cardsHtml += `
-              <div class="card" style="cursor:pointer;" onclick="openWeaponDetails(${w.id})" title="Подробнее об оружии, улучшении и источниках">
+              <div class="card" style="cursor:pointer;" data-action="open-weapon" data-id="${w.id}" role="button" tabindex="0" title="Подробнее об оружии, улучшении и источниках">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
                   <img src="${w.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${w.title}"/>
                   <div style="min-width:0;flex:1;">
@@ -3899,11 +4278,11 @@
         sidebarHtml = `
           <div class="market-side-group">
             <div class="market-side-title">Слот гардероба</div>
-            <button class="market-side-btn ${state.marketClothCategory === 'all' ? 'active' : ''}" onclick="state.marketClothCategory='all'; renderContent();">
+            <button class="market-side-btn ${state.marketClothCategory === 'all' ? 'active' : ''}" data-action="market-category" data-value="all">
               <span>Все вещи</span>
             </button>
             ${categories.map(cat => `
-              <button class="market-side-btn ${state.marketClothCategory === cat ? 'active' : ''}" onclick="state.marketClothCategory='${cat}'; renderContent();">
+              <button class="market-side-btn ${state.marketClothCategory === cat ? 'active' : ''}" data-action="market-category" data-value="${escapeHtml(cat)}">
                 <span>${cat}</span>
               </button>
             `).join('')}
@@ -3911,7 +4290,7 @@
           ${renderCurrencySideGroup(false)}
         `;
 
-        const statMap = { skill1: 'Ярость', skill2: 'Защита', skill3: 'Здоровье' };
+
         if (filtered.length === 0) {
           cardsHtml = `<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-dim);">Предметы одежды не найдены по выбранным фильтрам</div>`;
         } else {
@@ -3924,13 +4303,13 @@
             }
 
             const statsSummary = (c.baseStats && c.baseStats.length > 0)
-              ? c.baseStats.map(s => `+${s.count} ${statMap[s.name] || s.name}`).join(', ')
+              ? c.baseStats.map(s => `+${s.count} ${getStatLabel(s.name)}`).join(', ')
               : (c.category || 'Гардероб');
 
             cardsHtml += `
-              <div class="card" style="cursor:pointer;" onclick="openClothDetails(${c.id})" title="Подробнее о ${c.title}">
+              <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${c.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(c.title)}">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
-                  <img src="${c.image || c.remoteImage || ''}" onerror="if(this.src!=='${c.remoteImage||''}')this.src='${c.remoteImage||''}';" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${c.title}"/>
+                  <img src="${escapeHtml(c.image || c.remoteImage || '')}" data-fallback-src="${escapeHtml(c.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(c.title)}"/>
                   <div style="min-width:0;flex:1;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                       <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${c.title}">${c.title}</span>
@@ -3950,6 +4329,21 @@
             `;
           });
         }
+      } else if (state.marketSection === 'rooms') {
+        const filtered = allRooms.filter(room => {
+          if (!matchCurr(room, state.marketCurrency)) return false;
+          if (!q) return true;
+          return room.id.toString() === q || (room.title && room.title.toLowerCase().includes(q));
+        }).sort((a, b) => a.id - b.id);
+
+        activeFilteredCount = filtered.length;
+        const currT = getCurrTitle(state.marketCurrency);
+        activeFiltersSummary = currT === 'Все' ? 'Все палаты' : currT;
+        sidebarHtml = renderCurrencySideGroup(false);
+
+        cardsHtml = filtered.length > 0
+          ? filtered.map(renderRoomCard).join('')
+          : `<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-dim);">Палаты не найдены по выбранным фильтрам</div>`;
       } else if (state.marketSection === 'pets') {
         let filtered = allPets.filter(p => {
           if (!matchCurr(p, state.marketCurrency)) return false;
@@ -3972,7 +4366,7 @@
 
         sidebarHtml = renderCurrencySideGroup(false);
 
-        const statMap = { skill1: 'Ярость', skill2: 'Защита', skill3: 'Здоровье' };
+
         if (filtered.length === 0) {
           cardsHtml = `<div style="grid-column:1/-1;text-align:center;padding:2rem;color:var(--text-dim);">Питомцы не найдены по выбранным фильтрам</div>`;
         } else {
@@ -3984,13 +4378,13 @@
               : `<span style="font-size:0.68rem;color:var(--accent-purple);background:rgba(192,132,252,0.12);border:1px solid rgba(192,132,252,0.3);padding:1px 5px;border-radius:2px;">🐾 Питомец</span>`;
 
             const statsSummary = (p.baseStats && p.baseStats.length > 0)
-              ? p.baseStats.map(s => `+${s.count} ${statMap[s.name] || s.name}`).join(', ')
+              ? p.baseStats.map(s => `+${s.count} ${getStatLabel(s.name)}`).join(', ')
               : 'Верный спутник';
 
             cardsHtml += `
-              <div class="card" style="cursor:pointer;" onclick="openClothDetails(${p.id})" title="Подробнее о питомце ${p.title}">
+              <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${p.id}" role="button" tabindex="0" title="Подробнее о питомце ${escapeHtml(p.title)}">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
-                  <img src="${p.image || p.remoteImage || ''}" onerror="if(this.src!=='${p.remoteImage||''}')this.src='${p.remoteImage||''}';" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${p.title}"/>
+                  <img src="${escapeHtml(p.image || p.remoteImage || '')}" data-fallback-src="${escapeHtml(p.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(p.title)}"/>
                   <div style="min-width:0;flex:1;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                       <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${p.title}">${p.title}</span>
@@ -4048,7 +4442,7 @@
           <div class="market-side-group">
             <div class="market-side-title">Зона нанесения</div>
             ${slots.map(s => `
-              <button class="market-side-btn ${state.marketTattooSlot === s.key ? 'active' : ''}" onclick="state.marketTattooSlot='${s.key}'; renderContent();">
+              <button class="market-side-btn ${state.marketTattooSlot === s.key ? 'active' : ''}" data-action="market-slot" data-value="${escapeHtml(s.key)}">
                 <span>${s.title}</span>
               </button>
             `).join('')}
@@ -4069,7 +4463,7 @@
             }
 
             cardsHtml += `
-              <div class="card" style="cursor:pointer;" onclick="openTattooDetails(${t.id})" title="Подробнее о ${t.title}">
+              <div class="card" style="cursor:pointer;" data-action="open-tattoo" data-id="${t.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(t.title)}">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
                   <img src="${t.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${t.title}"/>
                   <div style="min-width:0;flex:1;">
@@ -4097,9 +4491,9 @@
       const prevScroll = prevSb ? prevSb.scrollTop : 0;
       const hasActiveFilters = (state.marketCurrency !== 'all' || state.marketClothCategory !== 'all' || state.marketTattooSlot !== 'all');
 
-      UI.content.innerHTML = `
+      setHtml(UI.content, `
         <div class="market-layout">
-          <div class="market-sidebar-backdrop ${state.marketSidebarOpen ? 'open' : ''}" onclick="closeMarketSidebar()"></div>
+          <div class="market-sidebar-backdrop ${state.marketSidebarOpen ? 'open' : ''}" data-action="close-market-sidebar"></div>
           <aside class="market-sidebar ${state.marketSidebarOpen ? 'open' : ''}">
             <div class="market-sidebar-header-mobile">
               <span style="display:flex;align-items:center;gap:0.4rem;">
@@ -4108,23 +4502,23 @@
               </span>
               <div style="display:flex;align-items:center;gap:0.5rem;">
                 ${hasActiveFilters ? `
-                  <button onclick="resetMarketFilters()" style="background:none;border:none;color:#f87171;font-size:0.75rem;cursor:pointer;padding:0;text-decoration:underline;" title="Сбросить все фильтры">
+                  <button data-action="reset-market-filters" style="background:none;border:none;color:#f87171;font-size:0.75rem;cursor:pointer;padding:0;text-decoration:underline;" title="Сбросить все фильтры">
                     Сбросить
                   </button>
                 ` : ''}
-                <button class="market-sidebar-close-btn" onclick="closeMarketSidebar()" title="Закрыть фильтры">✕</button>
+                <button class="market-sidebar-close-btn" data-action="close-market-sidebar" title="Закрыть фильтры">✕</button>
               </div>
             </div>
             ${sidebarHtml}
             <div class="market-sidebar-footer-mobile">
-              <button class="market-apply-btn" onclick="closeMarketSidebar()">
+              <button class="market-apply-btn" data-action="close-market-sidebar">
                 Показать товары (${activeFilteredCount})
               </button>
             </div>
           </aside>
           <div class="market-main">
             <div class="market-mobile-filter-bar">
-              <button class="market-mobile-filter-btn" onclick="openMarketSidebar()">
+              <button class="market-mobile-filter-btn" data-action="open-market-sidebar">
                 <span style="display:flex;align-items:center;gap:0.45rem;">
                   <span style="color:var(--accent-blue);font-size:1.05rem;">🎛️</span>
                   <span>Фильтры каталога</span>
@@ -4137,7 +4531,7 @@
             </div>
           </div>
         </div>
-      `;
+      `);
 
       if (state.marketSidebarOpen) {
         const newSb = document.querySelector('.market-sidebar');
@@ -4164,15 +4558,15 @@
       });
       filtered.sort((a, b) => b.damage - a.damage);
 
-      UI.controls.innerHTML = `
+      setHtml(UI.controls, `
         <div class="weapon-filter-ribbon">
-          <button class="weapon-filter-btn ${state.weaponCurrency === 'all' ? 'active' : ''}" onclick="state.weaponCurrency='all'; renderContent();">Все валюты</button>
-          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency1' ? 'active' : ''}" onclick="state.weaponCurrency='currency1'; renderContent();">🪙 Монеты</button>
-          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency3' ? 'active' : ''}" onclick="state.weaponCurrency='currency3'; renderContent();">💊 Таблетки</button>
-          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency2' ? 'active' : ''}" onclick="state.weaponCurrency='currency2'; renderContent();">💵 Купюры</button>
-          <button class="weapon-filter-btn ${state.weaponCurrency === 'free' ? 'active' : ''}" onclick="state.weaponCurrency='free'; renderContent();">🎁 Бесплатное</button>
+          <button class="weapon-filter-btn ${state.weaponCurrency === 'all' ? 'active' : ''}" data-action="weapon-currency" data-value="all">Все валюты</button>
+          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency1' ? 'active' : ''}" data-action="weapon-currency" data-value="currency1">🪙 Монеты</button>
+          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency3' ? 'active' : ''}" data-action="weapon-currency" data-value="currency3">💊 Таблетки</button>
+          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency2' ? 'active' : ''}" data-action="weapon-currency" data-value="currency2">💵 Купюры</button>
+          <button class="weapon-filter-btn ${state.weaponCurrency === 'free' ? 'active' : ''}" data-action="weapon-currency" data-value="free">🎁 Бесплатное</button>
         </div>
-      `;
+      `);
 
       let html = `<div style="font-size:0.78rem;color:var(--text-muted);margin-bottom:0.5rem;">Оружия: ${filtered.length} (по урону) • Нажмите на оружие для характеристик и прокачки</div><div class="grid">`;
       filtered.forEach(w => {
@@ -4193,7 +4587,7 @@
         }
 
         html += `
-          <div class="card" style="cursor:pointer;" onclick="openWeaponDetails(${w.id})" title="Подробнее об оружии, улучшении и источниках">
+          <div class="card" style="cursor:pointer;" data-action="open-weapon" data-id="${w.id}" role="button" tabindex="0" title="Подробнее об оружии, улучшении и источниках">
             <div style="display:flex;gap:0.65rem;align-items:center;">
               <img src="${w.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${w.title}"/>
               <div style="min-width:0;flex:1;">
@@ -4215,7 +4609,7 @@
         `;
       });
       html += `</div>`;
-      UI.content.innerHTML = html;
+      setHtml(UI.content, html);
     }
 
     function renderAllBosses(data, q) {
@@ -4226,9 +4620,9 @@
       filtered.forEach(b => {
         const loc = data.locations.find(l => l.id === b.locationId);
         html += `
-          <div class="card" style="cursor:pointer;" onclick="openBossDetails(${b.id})">
+          <div class="card" style="cursor:pointer;" data-action="open-boss" data-id="${b.id}" role="button" tabindex="0">
             <div style="display:flex;gap:0.6rem;align-items:center;">
-              <img src="${b.portraitImage || b.previewImage || ''}" onerror="if(this.src!=='${b.previewImage||''}')this.src='${b.previewImage||''}';" width="40" height="40" style="border-radius:4px;object-fit:cover;background:#000;border:1px solid var(--border);"/>
+              <img src="${escapeHtml(b.portraitImage || b.previewImage || '')}" data-fallback-src="${escapeHtml(b.previewImage || '')}" width="40" height="40" style="border-radius:4px;object-fit:cover;background:#000;border:1px solid var(--border);" alt="${escapeHtml(b.title)}"/>
               <div>
                 <div style="font-weight:700;color:#fff;font-size:0.86rem;">#${b.id} ${b.title}</div>
                 <div style="font-size:0.72rem;color:var(--accent-blue);">Корпус ${loc ? (loc.title + (loc.name ? ' — ' + loc.name : '')) : '#' + b.locationId}</div>
@@ -4242,22 +4636,22 @@
         `;
       });
       html += `</div>`;
-      UI.content.innerHTML = html;
+      setHtml(UI.content, html);
     }
 
     /* =========================================================================
        MUTAGEN CALCULATOR & OPTIMIZER (Paimon.moe style)
        ========================================================================= */
-    const EXPORT_DEVTOOLS_SCRIPT = "(async () => {\n  try {\n    console.log('%c\ud83e\uddec [\u041a\u0430\u043b\u044c\u043a\u0443\u043b\u044f\u0442\u043e\u0440 \u041c\u0443\u0442\u0430\u0433\u0435\u043d\u043e\u0432] \u0417\u0430\u043f\u0440\u043e\u0441 \u0434\u0430\u043d\u043d\u044b\u0445 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430...', 'color:#38bdf8;font-weight:bold;font-size:14px;');\n    const res = await fetch('/play/api/player', { credentials: 'include' });\n    if (!res.ok) throw new Error('HTTP ' + res.status);\n    const data = await res.json();\n    \n    const invRaw = data.state?.inventory;\n    const inventory = Array.isArray(invRaw) ? invRaw : (invRaw?.inventory || (invRaw && typeof invRaw === 'object' ? Object.values(invRaw) : []));\n    \n    // \u0421\u043e\u0431\u0438\u0440\u0430\u0435\u043c \u0412\u0421\u0415 \u043a\u0443\u043f\u043b\u0435\u043d\u043d\u044b\u0435 \u0432\u0435\u0449\u0438 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430 (\u043e\u0434\u0435\u0436\u0434\u0430 \u0438 \u043e\u0440\u0443\u0436\u0438\u0435: \u0438 \u043d\u0430\u0434\u0435\u0442\u044b\u0435, \u0438 \u0432 \u0433\u0430\u0440\u0434\u0435\u0440\u043e\u0431\u0435)\n    const allClothMap = new Map();\n    (data.state?.cloth || []).forEach(it => allClothMap.set(it.id, it));\n    (data.state?.wardrobe?.cloth || []).forEach(it => { if (!allClothMap.has(it.id)) allClothMap.set(it.id, it); });\n\n    const allWeaponMap = new Map();\n    (data.state?.weapon || []).forEach(it => allWeaponMap.set(it.id, it));\n    (data.state?.wardrobe?.weapon || []).forEach(it => { if (!allWeaponMap.has(it.id)) allWeaponMap.set(it.id, it); });\n\n    // \u0418\u0441\u043a\u043b\u044e\u0447\u0430\u0435\u043c \u0441\u0438\u0441\u0442\u0435\u043c\u043d\u044b\u0435 \u0437\u0430\u0433\u043b\u0443\u0448\u043a\u0438 \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u044f \u044d\u043a\u0438\u043f\u0438\u0440\u043e\u0432\u043a\u0438 (\"\u0411\u0435\u0437 \u0448\u0430\u043f\u043a\u0438\", \"\u0411\u0435\u0437 \u0430\u043c\u0443\u043b\u0435\u0442\u0430\", \"\u0413\u043e\u043b\u044b\u0435 \u0440\u0443\u043a\u0438\" \u0438 \u0442.\u0434.)\n    const placeholderIds = new Set([146, 1, 4, 8, 13, 58, 59, 61, 60, 76, 77, 256, 257, 569, 570, 63, 25]);\n\n    const equipped = [];\n\n    // \u0412\u0441\u0435 \u043a\u0443\u043f\u043b\u0435\u043d\u043d\u044b\u0435 \u043e\u0440\u0443\u0436\u0438\u044f\n    allWeaponMap.forEach(it => {\n      const hasEnc = it.enchant && Array.isArray(it.enchant) && it.enchant.length > 0 && it.enchant[0].id;\n      if (!hasEnc && placeholderIds.has(it.id)) return;\n      equipped.push({\n        itemId: it.id,\n        category: 'weapon',\n        enchantId: hasEnc ? Number(it.enchant[0].id) : null,\n        isEmpty: !hasEnc,\n        stamp: hasEnc ? it.enchant[0].stamp : null\n      });\n    });\n\n    // \u0412\u0441\u044f \u043a\u0443\u043f\u043b\u0435\u043d\u043d\u0430\u044f \u043e\u0434\u0435\u0436\u0434\u0430\n    allClothMap.forEach(it => {\n      const hasEnc = it.enchant && Array.isArray(it.enchant) && it.enchant.length > 0 && it.enchant[0].id;\n      if (!hasEnc && placeholderIds.has(it.id)) return;\n      equipped.push({\n        itemId: it.id,\n        category: 'cloth',\n        enchantId: hasEnc ? Number(it.enchant[0].id) : null,\n        isEmpty: !hasEnc,\n        stamp: hasEnc ? it.enchant[0].stamp : null\n      });\n    });\n    \n    const payloadObj = {\n      version: 2,\n      player: data.state?.name || '\u0418\u0433\u0440\u043e\u043a',\n      playerSex: data.state?.sex || 'male',\n      inventory: inventory,\n      equipped: equipped,\n      stats: data.state?.stat || {}\n    };\n    const payload = JSON.stringify(payloadObj);\n    \n    window.__REMAD_MUTAGENS__ = payloadObj;\n    window.__REMAD_PAYLOAD__ = payload;\n    const occupiedCnt = equipped.filter(s => !s.isEmpty).length;\n    const emptyCnt = equipped.filter(s => s.isEmpty).length;\n\n    let copied = false;\n    if (navigator.clipboard && navigator.clipboard.writeText) {\n      try { await navigator.clipboard.writeText(payload); copied = true; } catch(e) {}\n    }\n\n    const existing = document.getElementById('remadExportWidget');\n    if (existing) existing.remove();\n    const box = document.createElement('div');\n    box.id = 'remadExportWidget';\n    box.style.cssText = 'position:fixed;top:25px;right:25px;z-index:9999999;background:#090d16;color:#fff;border:2px solid #22c55e;padding:18px 22px;border-radius:10px;box-shadow:0 15px 40px rgba(0,0,0,0.95);max-width:380px;font-family:sans-serif;text-align:center;';\n    box.innerHTML = `\n      <div style=\"font-size:16px;font-weight:bold;color:#22c55e;margin-bottom:6px;\">\ud83e\uddec \u0414\u0430\u043d\u043d\u044b\u0435 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430 \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u044b!</div>\n      <div style=\"font-size:13px;color:#cbd5e1;margin-bottom:12px;\">\u0421\u043b\u043e\u0442\u043e\u0432 \u044d\u043a\u0438\u043f\u0438\u0440\u043e\u0432\u043a\u0438: <strong>${equipped.length}</strong> (\u0437\u0430\u043d\u044f\u0442\u043e: <span style=\"color:#c084fc;font-weight:bold;\">${occupiedCnt}</span>, \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u043e: <span style=\"color:#4ade80;font-weight:bold;\">${emptyCnt}</span>) | \u0418\u043d\u0432\u0435\u043d\u0442\u0430\u0440\u044c: ${inventory.length}</div>\n      <button id=\"remadCopyBtn\" style=\"background:#22c55e;color:#000;border:none;padding:12px 18px;border-radius:6px;font-weight:bold;font-size:14px;cursor:pointer;width:100%;box-shadow:0 4px 14px rgba(34,197,94,0.4);transition:0.2s;\">\n        ${copied ? '\u2705 \u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440 (\u0438\u043b\u0438 \u043a\u043b\u0438\u043a\u043d\u0438\u0442\u0435 \u0435\u0449\u0435 \u0440\u0430\u0437)' : '\ud83d\udccb \u041d\u0430\u0436\u043c\u0438\u0442\u0435 \u0441\u044e\u0434\u0430, \u0447\u0442\u043e\u0431\u044b \u0441\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440'}\n      </button>\n      <div style=\"margin-top:10px;\">\n        <button onclick=\"document.getElementById(\\'remadExportWidget\\').remove()\" style=\"background:transparent;color:#94a3b8;border:1px solid #334155;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:11px;\">\n          \u2715 \u0417\u0430\u043a\u0440\u044b\u0442\u044c\n        </button>\n      </div>\n    `;\n    document.body.appendChild(box);\n\n    const btn = document.getElementById('remadCopyBtn');\n    btn.onclick = async function() {\n      try {\n        await navigator.clipboard.writeText(payload);\n        btn.innerHTML = '\u2705 \u0423\u0441\u043f\u0435\u0448\u043d\u043e \u0441\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440!';\n        btn.style.background = '#38bdf8';\n        btn.style.color = '#000';\n        setTimeout(() => box.remove(), 2000);\n      } catch(err) {\n        prompt('\u0421\u043a\u043e\u043f\u0438\u0440\u0443\u0439\u0442\u0435 \u0432\u0440\u0443\u0447\u043d\u0443\u044e (Ctrl+C, \u0437\u0430\u0442\u0435\u043c Enter):', payload);\n      }\n    };\n\n    console.log('%c\u2705 \u0414\u0410\u041d\u041d\u042b\u0415 \u041c\u0423\u0422\u0410\u0413\u0415\u041d\u041e\u0412 \u0423\u0421\u041f\u0415\u0428\u041d\u041e \u0421\u041a\u041e\u041f\u0418\u0420\u041e\u0412\u0410\u041d\u042b!', 'color:#22c55e;font-size:16px;font-weight:bold;');\n    console.log('\u0418\u0433\u0440\u043e\u043a:', data.state?.name, '| \u0418\u043d\u0432\u0435\u043d\u0442\u0430\u0440\u044c:', inventory.length, '| \u0421\u043b\u043e\u0442\u043e\u0432 \u044d\u043a\u0438\u043f\u0438\u0440\u043e\u0432\u043a\u0438:', equipped.length, '(\u0437\u0430\u043d\u044f\u0442\u043e:', occupiedCnt, ', \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u043e:', emptyCnt + ')');\n    console.log('%c\ud83d\udca1 \u0415\u0441\u043b\u0438 \u0431\u0443\u0444\u0435\u0440 \u043d\u0435 \u043e\u0431\u043d\u043e\u0432\u0438\u043b\u0441\u044f, \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u0432 \u043a\u043e\u043d\u0441\u043e\u043b\u0438: %ccopy(window.__REMAD_MUTAGENS__)', 'color:#94a3b8;', 'color:#38bdf8;font-weight:bold;');\n  } catch(err) {\n    console.error('\u041e\u0448\u0438\u0431\u043a\u0430 \u044d\u043a\u0441\u043f\u043e\u0440\u0442\u0430:', err);\n    alert('\u274c \u041e\u0448\u0438\u0431\u043a\u0430 \u044d\u043a\u0441\u043f\u043e\u0440\u0442\u0430: ' + (err.message || err));\n  }\n})();";
+    const EXPORT_DEVTOOLS_SCRIPT = "(async () => {\n  try {\n    console.log('%c\ud83e\uddec [\u041a\u0430\u043b\u044c\u043a\u0443\u043b\u044f\u0442\u043e\u0440 \u041c\u0443\u0442\u0430\u0433\u0435\u043d\u043e\u0432] \u0417\u0430\u043f\u0440\u043e\u0441 \u0434\u0430\u043d\u043d\u044b\u0445 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430...', 'color:#38bdf8;font-weight:bold;font-size:14px;');\n    const res = await fetch('/play/api/player', { credentials: 'include' });\n    if (!res.ok) throw new Error('HTTP ' + res.status);\n    const data = await res.json();\n    \n    const invRaw = data.state?.inventory;\n    const inventory = Array.isArray(invRaw) ? invRaw : (invRaw?.inventory || (invRaw && typeof invRaw === 'object' ? Object.values(invRaw) : []));\n    \n    // \u0421\u043e\u0431\u0438\u0440\u0430\u0435\u043c \u0412\u0421\u0415 \u043a\u0443\u043f\u043b\u0435\u043d\u043d\u044b\u0435 \u0432\u0435\u0449\u0438 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430 (\u043e\u0434\u0435\u0436\u0434\u0430 \u0438 \u043e\u0440\u0443\u0436\u0438\u0435: \u0438 \u043d\u0430\u0434\u0435\u0442\u044b\u0435, \u0438 \u0432 \u0433\u0430\u0440\u0434\u0435\u0440\u043e\u0431\u0435)\n    const allClothMap = new Map();\n    (data.state?.cloth || []).forEach(it => allClothMap.set(it.id, it));\n    (data.state?.wardrobe?.cloth || []).forEach(it => { if (!allClothMap.has(it.id)) allClothMap.set(it.id, it); });\n\n    const allWeaponMap = new Map();\n    (data.state?.weapon || []).forEach(it => allWeaponMap.set(it.id, it));\n    (data.state?.wardrobe?.weapon || []).forEach(it => { if (!allWeaponMap.has(it.id)) allWeaponMap.set(it.id, it); });\n\n    // \u0418\u0441\u043a\u043b\u044e\u0447\u0430\u0435\u043c \u0441\u0438\u0441\u0442\u0435\u043c\u043d\u044b\u0435 \u0437\u0430\u0433\u043b\u0443\u0448\u043a\u0438 \u043e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0438\u044f \u044d\u043a\u0438\u043f\u0438\u0440\u043e\u0432\u043a\u0438 (\"\u0411\u0435\u0437 \u0448\u0430\u043f\u043a\u0438\", \"\u0411\u0435\u0437 \u0430\u043c\u0443\u043b\u0435\u0442\u0430\", \"\u0413\u043e\u043b\u044b\u0435 \u0440\u0443\u043a\u0438\" \u0438 \u0442.\u0434.)\n    const placeholderIds = new Set([146, 1, 4, 8, 13, 58, 59, 61, 60, 76, 77, 256, 257, 569, 570, 63, 25]);\n\n    const equipped = [];\n\n    // \u0412\u0441\u0435 \u043a\u0443\u043f\u043b\u0435\u043d\u043d\u044b\u0435 \u043e\u0440\u0443\u0436\u0438\u044f\n    allWeaponMap.forEach(it => {\n      const hasEnc = it.enchant && Array.isArray(it.enchant) && it.enchant.length > 0 && it.enchant[0].id;\n      if (!hasEnc && placeholderIds.has(it.id)) return;\n      equipped.push({\n        itemId: it.id,\n        category: 'weapon',\n        enchantId: hasEnc ? Number(it.enchant[0].id) : null,\n        isEmpty: !hasEnc,\n        stamp: hasEnc ? it.enchant[0].stamp : null\n      });\n    });\n\n    // \u0412\u0441\u044f \u043a\u0443\u043f\u043b\u0435\u043d\u043d\u0430\u044f \u043e\u0434\u0435\u0436\u0434\u0430\n    allClothMap.forEach(it => {\n      const hasEnc = it.enchant && Array.isArray(it.enchant) && it.enchant.length > 0 && it.enchant[0].id;\n      if (!hasEnc && placeholderIds.has(it.id)) return;\n      equipped.push({\n        itemId: it.id,\n        category: 'cloth',\n        enchantId: hasEnc ? Number(it.enchant[0].id) : null,\n        isEmpty: !hasEnc,\n        stamp: hasEnc ? it.enchant[0].stamp : null\n      });\n    });\n    \n    const payloadObj = {\n      version: 2,\n      player: data.state?.name || '\u0418\u0433\u0440\u043e\u043a',\n      playerSex: data.state?.sex || 'male',\n      inventory: inventory,\n      equipped: equipped,\n      stats: data.state?.stat || {}\n    };\n    const payload = JSON.stringify(payloadObj);\n    \n    window.__REMAD_MUTAGENS__ = payloadObj;\n    window.__REMAD_PAYLOAD__ = payload;\n    const occupiedCnt = equipped.filter(s => !s.isEmpty).length;\n    const emptyCnt = equipped.filter(s => s.isEmpty).length;\n\n    let copied = false;\n    if (navigator.clipboard && navigator.clipboard.writeText) {\n      try { await navigator.clipboard.writeText(payload); copied = true; } catch(e) {}\n    }\n\n    const existing = document.getElementById('remadExportWidget');\n    if (existing) existing.remove();\n    const box = document.createElement('div');\n    box.id = 'remadExportWidget';\n    box.style.cssText = 'position:fixed;top:25px;right:25px;z-index:9999999;background:#090d16;color:#fff;border:2px solid #22c55e;padding:18px 22px;border-radius:10px;box-shadow:0 15px 40px rgba(0,0,0,0.95);max-width:380px;font-family:sans-serif;text-align:center;';\n    box.innerHTML = `\n      <div style=\"font-size:16px;font-weight:bold;color:#22c55e;margin-bottom:6px;\">\ud83e\uddec \u0414\u0430\u043d\u043d\u044b\u0435 \u043f\u0435\u0440\u0441\u043e\u043d\u0430\u0436\u0430 \u043f\u043e\u043b\u0443\u0447\u0435\u043d\u044b!</div>\n      <div style=\"font-size:13px;color:#cbd5e1;margin-bottom:12px;\">\u0421\u043b\u043e\u0442\u043e\u0432 \u044d\u043a\u0438\u043f\u0438\u0440\u043e\u0432\u043a\u0438: <strong>${equipped.length}</strong> (\u0437\u0430\u043d\u044f\u0442\u043e: <span style=\"color:#c084fc;font-weight:bold;\">${occupiedCnt}</span>, \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u043e: <span style=\"color:#4ade80;font-weight:bold;\">${emptyCnt}</span>) | \u0418\u043d\u0432\u0435\u043d\u0442\u0430\u0440\u044c: ${inventory.length}</div>\n      <button id=\"remadCopyBtn\" style=\"background:#22c55e;color:#000;border:none;padding:12px 18px;border-radius:6px;font-weight:bold;font-size:14px;cursor:pointer;width:100%;box-shadow:0 4px 14px rgba(34,197,94,0.4);transition:0.2s;\">\n        ${copied ? '\u2705 \u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440 (\u0438\u043b\u0438 \u043a\u043b\u0438\u043a\u043d\u0438\u0442\u0435 \u0435\u0449\u0435 \u0440\u0430\u0437)' : '\ud83d\udccb \u041d\u0430\u0436\u043c\u0438\u0442\u0435 \u0441\u044e\u0434\u0430, \u0447\u0442\u043e\u0431\u044b \u0441\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440'}\n      </button>\n      <div style=\"margin-top:10px;\">\n        <button id=\"remadCloseBtn\" style=\"background:transparent;color:#94a3b8;border:1px solid #334155;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:11px;\">\n          \u2715 \u0417\u0430\u043a\u0440\u044b\u0442\u044c\n        </button>\n      </div>\n    `;\n    document.body.appendChild(box);\n\n    const btn = document.getElementById('remadCopyBtn');\n    btn.onclick = async function() {\n      try {\n        await navigator.clipboard.writeText(payload);\n        btn.innerHTML = '\u2705 \u0423\u0441\u043f\u0435\u0448\u043d\u043e \u0441\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440!';\n        btn.style.background = '#38bdf8';\n        btn.style.color = '#000';\n        setTimeout(() => box.remove(), 2000);\n      } catch(err) {\n        prompt('\u0421\u043a\u043e\u043f\u0438\u0440\u0443\u0439\u0442\u0435 \u0432\u0440\u0443\u0447\u043d\u0443\u044e (Ctrl+C, \u0437\u0430\u0442\u0435\u043c Enter):', payload);\n      }\n    };\n\n    console.log('%c\u2705 \u0414\u0410\u041d\u041d\u042b\u0415 \u041c\u0423\u0422\u0410\u0413\u0415\u041d\u041e\u0412 \u0423\u0421\u041f\u0415\u0428\u041d\u041e \u0421\u041a\u041e\u041f\u0418\u0420\u041e\u0412\u0410\u041d\u042b!', 'color:#22c55e;font-size:16px;font-weight:bold;');\n    console.log('\u0418\u0433\u0440\u043e\u043a:', data.state?.name, '| \u0418\u043d\u0432\u0435\u043d\u0442\u0430\u0440\u044c:', inventory.length, '| \u0421\u043b\u043e\u0442\u043e\u0432 \u044d\u043a\u0438\u043f\u0438\u0440\u043e\u0432\u043a\u0438:', equipped.length, '(\u0437\u0430\u043d\u044f\u0442\u043e:', occupiedCnt, ', \u0441\u0432\u043e\u0431\u043e\u0434\u043d\u043e:', emptyCnt + ')');\n    console.log('%c\ud83d\udca1 \u0415\u0441\u043b\u0438 \u0431\u0443\u0444\u0435\u0440 \u043d\u0435 \u043e\u0431\u043d\u043e\u0432\u0438\u043b\u0441\u044f, \u0432\u0432\u0435\u0434\u0438\u0442\u0435 \u0432 \u043a\u043e\u043d\u0441\u043e\u043b\u0438: %ccopy(window.__REMAD_MUTAGENS__)', 'color:#94a3b8;', 'color:#38bdf8;font-weight:bold;');\n  } catch(err) {\n    console.error('\u041e\u0448\u0438\u0431\u043a\u0430 \u044d\u043a\u0441\u043f\u043e\u0440\u0442\u0430:', err);\n    alert('\u274c \u041e\u0448\u0438\u0431\u043a\u0430 \u044d\u043a\u0441\u043f\u043e\u0440\u0442\u0430: ' + (err.message || err));\n  }\n})();";
 
     function copyExportScript(btn) {
       if (navigator.clipboard) {
         navigator.clipboard.writeText(EXPORT_DEVTOOLS_SCRIPT).then(() => {
-          const orig = btn.innerHTML;
-          btn.innerHTML = '✅ Скрипт скопирован в буфер!';
+          const orig = btn.textContent;
+          btn.textContent = '✅ Скрипт скопирован в буфер!';
           btn.style.borderColor = '#22c55e';
           setTimeout(() => {
-            btn.innerHTML = orig;
+            btn.textContent = orig;
             btn.style.borderColor = '';
           }, 3000);
         });
@@ -4420,23 +4814,16 @@
     }
 
     function getEnchantStats(e) {
-      let madness = 0;    // skill1 (Безумие)
-      let aggression = 0; // skill2 (Агрессия)
-      let fury = 0;       // skill3 (Ярость)
-      (e.buffs || []).forEach(b => {
-        (b.stats || []).forEach(s => {
-          if (s.name === 'skill1') madness += s.count;
-          if (s.name === 'skill2') aggression += s.count;
-          if (s.name === 'skill3') fury += s.count;
+      const stats = {};
+      canonicalStatKeys().forEach(key => { stats[key] = 0; });
+      (e.buffs || []).forEach(buff => {
+        (buff.stats || []).forEach(stat => {
+          const definition = getStatContract()[stat.name];
+          if (definition) stats[definition.key] += stat.count;
         });
       });
-      return {
-        madness,
-        aggression,
-        fury,
-        score: madness + aggression + fury,
-        rankScore: (madness + aggression) * 1000 + fury
-      };
+      const score = getObjectiveStatKeys().reduce((sum, key) => sum + stats[key], 0);
+      return Object.assign(stats, { score, rankScore: score });
     }
 
     function evaluateMutagenInventory(inv, enchants, numSlots = 15) {
@@ -4450,35 +4837,15 @@
         if (e && cnt > 0) {
           const st = getEnchantStats(e);
           for (let i = 0; i < cnt; i++) {
-            items.push({
-              id: e.id,
-              title: e.title,
-              score: st.score,
-              rankScore: st.rankScore,
-              madness: st.madness,
-              aggression: st.aggression,
-              fury: st.fury
-            });
+            items.push(Object.assign({ id: e.id, title: e.title }, st));
           }
         }
       }
 
-      items.sort((a, b) => {
-        if (b.rankScore !== a.rankScore) return b.rankScore - a.rankScore;
-        if (b.madness !== a.madness) return b.madness - a.madness;
-        if (b.aggression !== a.aggression) return b.aggression - a.aggression;
-        return b.fury - a.fury;
-      });
+      items.sort(compareEnchantStats);
 
       const equipped = (numSlots != null && numSlots > 0) ? items.slice(0, numSlots) : items;
-      return {
-        totalScore: equipped.reduce((sum, x) => sum + x.score, 0),
-        madness: equipped.reduce((sum, x) => sum + x.madness, 0),
-        aggression: equipped.reduce((sum, x) => sum + x.aggression, 0),
-        fury: equipped.reduce((sum, x) => sum + x.fury, 0),
-        equipped,
-        totalItemsCount: items.length
-      };
+      return summarizeEquipped(equipped);
     }
 
     function runMutagenOptimization(initialInv, enchants, exchanges, numSlots = 15, minStats = null) {
@@ -4503,41 +4870,33 @@
         }
       });
 
-      // Pre-sort all enchant IDs once by (rankScore, madness, aggression, fury) desc
+      // Pre-sort by the shared objective, then by every canonical characteristic.
       const sortedIds = enchants
         .map(e => e.id)
-        .sort((idA, idB) => {
-          const a = statsMap[idA], b = statsMap[idB];
-          if (b.rankScore !== a.rankScore) return b.rankScore - a.rankScore;
-          if (b.madness !== a.madness) return b.madness - a.madness;
-          if (b.aggression !== a.aggression) return b.aggression - a.aggression;
-          return b.fury - a.fury;
-        });
+        .sort((idA, idB) => compareEnchantStats(statsMap[idA], statsMap[idB]));
 
       const fastEvalStats = (curInv) => {
-        let rem = (numSlots != null && numSlots > 0) ? numSlots : null;
-        let madness = 0, aggression = 0, fury = 0, totalScore = 0;
-        for (let i = 0; i < sortedIds.length; i++) {
-          const id = sortedIds[i];
-          const c = curInv[id] || 0;
-          if (c <= 0) continue;
-          const take = (rem == null || c < rem) ? c : rem;
-          const st = statsMap[id];
-          madness += take * st.madness;
-          aggression += take * st.aggression;
-          fury += take * st.fury;
-          totalScore += take * st.rankScore;
-          if (rem != null) {
-            rem -= take;
-            if (rem <= 0) break;
+        let remaining = (numSlots != null && numSlots > 0) ? numSlots : null;
+        const totals = { totalScore: 0 };
+        canonicalStatKeys().forEach(key => { totals[key] = 0; });
+        for (const id of sortedIds) {
+          const count = curInv[id] || 0;
+          if (count <= 0) continue;
+          const take = (remaining == null || count < remaining) ? count : remaining;
+          const stats = statsMap[id];
+          canonicalStatKeys().forEach(key => { totals[key] += take * stats[key]; });
+          totals.totalScore += take * stats.score;
+          if (remaining != null) {
+            remaining -= take;
+            if (remaining <= 0) break;
           }
         }
-        return { madness, aggression, fury, totalScore };
+        return totals;
       };
 
-      const meetsMinStats = (ev) => {
+      const meetsMinStats = (evaluation) => {
         if (!minStats) return true;
-        return ev.madness >= minStats.madness && ev.aggression >= minStats.aggression && ev.fury >= minStats.fury;
+        return canonicalStatKeys().every(key => evaluation[key] >= (minStats[key] || 0));
       };
 
       const seriesList = ['A', 'F', 'Z', 'W', 'X', 'S', 'I'];
@@ -4599,17 +4958,9 @@
             inv[sc.nid] -= 1;
 
             if (!okMin) continue;
-            if (numSlots != null) {
-              if (delta > bestDelta) {
-                bestDelta = delta;
-                bestAction = { kind: 'synth', ref: sc, delta };
-              }
-            } else {
-              const unlimVal = sc.lvl * 10;
-              if (unlimVal > bestDelta) {
-                bestDelta = unlimVal;
-                bestAction = { kind: 'synth', ref: sc, delta };
-              }
+            if (delta > bestDelta) {
+              bestDelta = delta;
+              bestAction = { kind: 'synth', ref: sc, delta };
             }
           }
         }
@@ -4642,7 +4993,7 @@
           }
         }
 
-        if (bestAction && (bestDelta > 0 || (numSlots == null && bestDelta > -999))) {
+        if (bestAction && bestDelta > 0) {
           if (bestAction.kind === 'synth') {
             const sc = bestAction.ref;
             inv[sc.cid] -= 5;
@@ -4654,43 +5005,6 @@
             for (let j = 0; j < ex.drops.length; j++) inv[ex.drops[j].id] = (inv[ex.drops[j].id] || 0) + ex.drops[j].count;
             steps.push({ type: 'exchange', desc: ex.desc, delta: bestAction.delta, cost: ex.cost });
           }
-        } else if (numSlots != null) {
-          let harmlessFound = false;
-          for (let i = 0; i < synthCandidates.length; i++) {
-            const sc = synthCandidates[i];
-            if ((inv[sc.cid] || 0) >= 5) {
-              inv[sc.cid] -= 5;
-              inv[sc.nid] = (inv[sc.nid] || 0) + 1;
-              const testEv = fastEvalStats(inv);
-              const delta = testEv.totalScore - currScore;
-              if (delta >= 0 && meetsMinStats(testEv)) {
-                steps.push({ type: 'synthesis', desc: sc.desc, delta, cost: sc.cost });
-                harmlessFound = true;
-                break;
-              }
-              inv[sc.cid] += 5;
-              inv[sc.nid] -= 1;
-            }
-          }
-          if (!harmlessFound) {
-            for (let i = 0; i < exCandidates.length; i++) {
-              const ex = exCandidates[i];
-              if (ex.rec.every(r => (inv[r.id] || 0) >= r.count)) {
-                for (let j = 0; j < ex.rec.length; j++) inv[ex.rec[j].id] -= ex.rec[j].count;
-                for (let j = 0; j < ex.drops.length; j++) inv[ex.drops[j].id] = (inv[ex.drops[j].id] || 0) + ex.drops[j].count;
-                const testEv = fastEvalStats(inv);
-                const delta = testEv.totalScore - currScore;
-                if (delta >= 0 && meetsMinStats(testEv)) {
-                  steps.push({ type: 'exchange', desc: ex.desc, delta, cost: ex.cost });
-                  harmlessFound = true;
-                  break;
-                }
-                for (let j = 0; j < ex.rec.length; j++) inv[ex.rec[j].id] += ex.rec[j].count;
-                for (let j = 0; j < ex.drops.length; j++) inv[ex.drops[j].id] -= ex.drops[j].count;
-              }
-            }
-          }
-          if (!harmlessFound) break;
         } else {
           break;
         }
@@ -4708,10 +5022,11 @@
         }
       });
 
-      return {
-        optimizedInv: inv,
-        steps: groupedSteps
-      };
+      const optimizedInv = {};
+      Object.entries(inv).forEach(([id, count]) => {
+        if (count > 0) optimizedInv[id] = count;
+      });
+      return { optimizedInv, steps: groupedSteps };
     }
 
     function calculateMutagenOptimization() {
@@ -4757,18 +5072,12 @@
           score: st.score,
           madness: st.madness,
           aggression: st.aggression,
-          fury: st.fury
+          fury: st.fury,
+          stamina: st.stamina
         };
       });
 
-      const currentEquippedEval = {
-        totalScore: currentEquippedItems.reduce((sum, x) => sum + x.score, 0),
-        madness: currentEquippedItems.reduce((sum, x) => sum + x.madness, 0),
-        aggression: currentEquippedItems.reduce((sum, x) => sum + x.aggression, 0),
-        fury: currentEquippedItems.reduce((sum, x) => sum + x.fury, 0),
-        equipped: currentEquippedItems,
-        totalItemsCount: currentEquippedItems.length
-      };
+      const currentEquippedEval = summarizeEquipped(currentEquippedItems);
 
       function evaluateMode(modeType) {
         let pool = Object.assign({}, userInv);
@@ -4790,7 +5099,10 @@
         // Если в экипировке есть мутагены, "было" - это текущие вставленные в вещи мутагены
         const beforeEval = (occupiedSlots.length > 0) ? currentEquippedEval : evaluateMutagenInventory(pool, enchants, numSlots);
         const minStats = (modeType === 'extract' && occupiedSlots.length > 0)
-          ? { madness: beforeEval.madness, aggression: beforeEval.aggression, fury: beforeEval.fury }
+          ? canonicalStatKeys().reduce((stats, key) => {
+              stats[key] = beforeEval[key];
+              return stats;
+            }, {})
           : null;
         const opt = runMutagenOptimization(pool, enchants, exchanges, numSlots, minStats);
         const afterEval = evaluateMutagenInventory(opt.optimizedInv, enchants, numSlots);
@@ -4948,9 +5260,9 @@
           }
           return null;
         };
-        const gameMadBonus = getBonus('skill1');
-        const gameAggBonus = getBonus('skill2');
-        const gameFuryBonus = getBonus('skill3');
+        const gameMadBonus = getBonus(getStatSource('madness'));
+        const gameAggBonus = getBonus(getStatSource('aggression'));
+        const gameFuryBonus = getBonus(getStatSource('fury'));
 
         const isExtract = (cur.modeType === 'extract');
         const extPlan = res.extractPlan;
@@ -5139,7 +5451,7 @@
         `;
       }
 
-      UI.content.innerHTML = `
+      setHtml(UI.content, `
         <div class="calc-container">
           <div class="calc-hero">
             <h2>🧬 Калькулятор & Оптимизатор Мутагенов</h2>
@@ -5155,7 +5467,7 @@
                 <span class="calc-step-num">1</span>
                 <span>Выгрузка мутагенов из игры Remad.me</span>
               </div>
-              <button class="calc-btn calc-btn-purple" onclick="copyExportScript(this)">
+              <button class="calc-btn calc-btn-purple" data-action="copy-export-script">
                 📋 Скопировать код скрипта
               </button>
             </div>
@@ -5179,18 +5491,18 @@
                 <span>Вставка данных на сайт</span>
               </div>
               <div class="calc-btn-row" style="margin-top:0;">
-                <button class="calc-btn" onclick="pasteClipboardToCalc()">
+                <button class="calc-btn" data-action="paste-clipboard">
                   📥 Вставить из буфера
                 </button>
-                <button class="calc-btn" onclick="loadDemoMutagens()">
+                <button class="calc-btn" data-action="load-demo">
                   🎲 Загрузить пример (демо)
                 </button>
-                <button class="calc-btn" onclick="clearCalc()">
+                <button class="calc-btn" data-action="clear-calc">
                   🗑️ Очистить
                 </button>
               </div>
             </div>
-            <textarea id="calcInputText" class="calc-textarea" placeholder="Вставьте скопированный JSON из игры или список мутагенов (например: A-1: 25, F-2: 6, Z-10: 1)...">${state.calcRawInput || ''}</textarea>
+            <textarea id="calcInputText" class="calc-textarea" placeholder="Вставьте скопированный JSON из игры или список мутагенов (например: A-1: 25, F-2: 6, Z-10: 1)...">${escapeHtml(state.calcRawInput || '')}</textarea>
 
             <!-- Step 3 -->
             <div class="calc-step-header" style="margin-top:1.15rem;">
@@ -5203,10 +5515,10 @@
             <!-- Mode Switcher: Slots vs Unlimited -->
             <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-bottom:0.85rem;">
               <div class="calc-mode-switch" style="max-width:440px;flex:1;">
-                <button class="calc-mode-btn ${mode === 'slots' ? 'active' : ''}" onclick="state.calcMode='slots'; renderContent();">
+                <button class="calc-mode-btn ${mode === 'slots' ? 'active' : ''}" data-action="calc-mode" data-value="slots">
                   🎽 Под слоты экипировки (вещи)
                 </button>
-                <button class="calc-mode-btn ${mode === 'unlimited' ? 'active' : ''}" onclick="state.calcMode='unlimited'; renderContent();">
+                <button class="calc-mode-btn ${mode === 'unlimited' ? 'active' : ''}" data-action="calc-mode" data-value="unlimited">
                   📦 Общий синтез (без учета вещей)
                 </button>
               </div>
@@ -5244,7 +5556,7 @@
                 `}
               </div>
               <div class="calc-equipped-opts">
-                <div class="calc-opt-card ${eqMode === 'extract' ? 'active' : ''}" onclick="setCalcEquippedMode('extract')">
+                <div class="calc-opt-card ${eqMode === 'extract' ? 'active' : ''}" data-action="calc-equipped-mode" data-value="extract" role="button" tabindex="0">
                   <div class="calc-opt-header">
                     <span>📦 Вариант 1: Извлечь из вещей</span>
                     <span class="calc-opt-tag calc-opt-tag-green">Максимальный прирост</span>
@@ -5254,7 +5566,7 @@
                   </div>
                 </div>
 
-                <div class="calc-opt-card ${eqMode === 'replace' ? 'active' : ''}" onclick="setCalcEquippedMode('replace')">
+                <div class="calc-opt-card ${eqMode === 'replace' ? 'active' : ''}" data-action="calc-equipped-mode" data-value="replace" role="button" tabindex="0">
                   <div class="calc-opt-header">
                     <span>🔥 Вариант 2: Заменить (старые сгорят)</span>
                     <span class="calc-opt-tag calc-opt-tag-yellow">Экономия пилюль</span>
@@ -5267,7 +5579,7 @@
             </div>
 
             <div>
-              <button class="calc-btn calc-btn-primary" style="padding:0.65rem 1.4rem;font-size:0.88rem;width:100%;justify-content:center;" onclick="calculateMutagenOptimization()">
+              <button class="calc-btn calc-btn-primary" style="padding:0.65rem 1.4rem;font-size:0.88rem;width:100%;justify-content:center;" data-action="calculate">
                 ⚡ Рассчитать оптимизацию (Безумие, Агрессия, Ярость)
               </button>
             </div>
@@ -5275,12 +5587,12 @@
 
           ${resultsHtml}
         </div>
-      `;
+      `);
     }
 
 
             function renderInventory(data, q) {
-      UI.controls.innerHTML = '';
+      UI.controls.replaceChildren();
       const collections = data.collections || [];
       renderStashesView(collections, q);
     }
@@ -5313,7 +5625,7 @@
 
           const floorBadge = c.floor ? `
             <div style="font-size:0.72rem;color:#38bdf8;margin-top:0.2rem;">
-              📍 <a href="javascript:void(0)" class="element-source-link" onclick="openFloorDetails(${c.floor.locId})" title="Дежурства: этаж ${c.floor.title} (${c.floor.name})">Этаж ${c.floor.title}</a>
+              📍 <a href="#" class="element-source-link" data-action="open-floor" data-id="${c.floor.locId}" title="Дежурства: этаж ${escapeHtml(c.floor.title)} (${escapeHtml(c.floor.name)})">Этаж ${escapeHtml(c.floor.title)}</a>
             </div>` : `
             <div style="font-size:0.72rem;color:#c084fc;margin-top:0.2rem;">
               💀 Крафт / Дроп с боссов
@@ -5339,7 +5651,7 @@
             <div class="stash-row">
               <div class="stash-left">
                 <div class="stash-icon-frame">
-                  <img src="${c.image}" alt="${c.title}" onerror="this.src='images/ui/unknown.png'"/>
+                  <img src="${escapeHtml(c.image)}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(c.title)}"/>
                 </div>
                 <div class="stash-meta">
                   <div class="stash-title">${c.title}</div>
@@ -5355,9 +5667,9 @@
                 ${(c.elements || []).map(e => {
                   let sourceHtml = '—';
                   if (e.source && e.source.type === 'floor') {
-                    sourceHtml = `🏥 <a href="javascript:void(0)" class="element-source-link" onclick="openFloorDetails(${e.source.locId})" title="Дежурства: этаж ${e.source.locTitle} (${e.source.locName})">Этаж ${e.source.locTitle}</a>`;
+                    sourceHtml = `🏥 <a href="#" class="element-source-link" data-action="open-floor" data-id="${e.source.locId}" title="Дежурства: этаж ${escapeHtml(e.source.locTitle)} (${escapeHtml(e.source.locName)})">Этаж ${escapeHtml(e.source.locTitle)}</a>`;
                   } else if (e.source && e.source.type === 'boss') {
-                    sourceHtml = `💀 <a href="javascript:void(0)" class="element-source-link" onclick="openBossDetails(${e.source.bossId})" title="Босс: ${e.source.bossTitle}">${e.source.bossTitle}</a>`;
+                    sourceHtml = `💀 <a href="#" class="element-source-link" data-action="open-boss" data-id="${e.source.bossId}" title="Босс: ${escapeHtml(e.source.bossTitle)}">${escapeHtml(e.source.bossTitle)}</a>`;
                   } else if (e.sourceLabel) {
                     sourceHtml = e.sourceLabel;
                   }
@@ -5368,7 +5680,7 @@
                     <div class="element-slot" title="${e.title}">
                       <div class="element-num-badge">${e.index}/${totalCount}</div>
                       <div class="element-img-frame">
-                        <img src="${e.image}" alt="${e.title}" onerror="this.src='images/ui/unknown.png'"/>
+                        <img src="${escapeHtml(e.image)}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(e.title)}"/>
                       </div>
                       <div class="element-name">${e.title}</div>
                       <div class="element-source">${sourceHtml}</div>
@@ -5382,7 +5694,7 @@
       }
 
       html += `</div>`;
-      UI.content.innerHTML = html;
+      setHtml(UI.content, html);
     }
 
     function renderEventItemsView(eventItems, data, q) {
@@ -5399,7 +5711,7 @@
         (b.drops || []).forEach(d => {
           if (d.type === 'inventory') {
             if (!bossDropsMap[d.id]) bossDropsMap[d.id] = [];
-            bossDropsMap[d.id].push({ id: b.id, title: b.title, prob: d.probability || d.prob || 100 });
+            bossDropsMap[d.id].push({ id: b.id, title: b.title, prob: d.probability ?? d.prob ?? 100 });
           }
         });
       });
@@ -5424,14 +5736,14 @@
             const first = bossSources[0];
             const extra = bossSources.length > 1 ? ` +${bossSources.length - 1}` : '';
             dropBadge = `<div style="font-size:0.68rem;color:#38bdf8;margin-top:0.2rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
-              💀 <a href="javascript:void(0)" class="drop-link" onclick="openBossDetails(${first.id})" title="${first.title}">${first.title} (${first.prob}%)${extra}</a>
+              💀 <a href="#" class="drop-link" data-action="open-boss" data-id="${first.id}" title="${escapeHtml(first.title)}">${escapeHtml(first.title)} (${formatProbability(first.prob)}%)${extra}</a>
             </div>`;
           }
 
           html += `
             <div class="event-item-card">
               <div class="event-item-img">
-                <img src="${i.image || ''}" alt="${i.title}" onerror="this.src='images/ui/unknown.png'"/>
+                <img src="${escapeHtml(i.image || '')}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(i.title)}"/>
               </div>
               <div style="min-width:0;flex:1;">
                 <div style="font-size:0.8rem;font-weight:700;color:#f1f5f9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${i.title}">
@@ -5448,7 +5760,7 @@
       }
 
       html += `</div>`;
-      UI.content.innerHTML = html;
+      setHtml(UI.content, html);
     }
 
     function openFloorDetails(locId) {
@@ -5503,7 +5815,7 @@
       UI.modalTitle.textContent = `#${b.id} ${b.title}`;
 
       let bodyHtml = `
-        ${b.previewImage ? `<img src="${b.previewImage}" class="modal-preview-img" alt="${b.title}" onerror="this.style.display='none'"/>` : ''}
+        ${b.previewImage ? `<img src="${escapeHtml(b.previewImage)}" class="modal-preview-img" alt="${escapeHtml(b.title)}" data-hide-on-error="true"/>` : ''}
         ${b.description ? `<p style="color:var(--text-muted);font-size:0.84rem;line-height:1.4;">${b.description}</p>` : ''}
         
         <table class="modal-table">
@@ -5511,14 +5823,14 @@
           <tr><th>Здоровье</th><td style="color:#f87171;font-weight:700;">${b.health.toLocaleString()} HP</td></tr>
           <tr><th>Урон</th><td>${b.damageMin} – ${b.damageMax}</td></tr>
           <tr><th>Время боя</th><td>${b.durationMinutes} мин</td></tr>
-          <tr><th>Опыт</th><td style="color:var(--accent-purple);font-weight:600;">+${b.xp.toLocaleString()} XP</td></tr>
+          ${renderBossRewardRows(b)}
           <tr><th>Условия</th><td>${b.needsText || 'Нет'}</td></tr>
           ${b.artifactTitle ? `<tr><th>Квестовый итем</th><td><strong>${(() => {
             const artItem = (data.inventory || []).find(i => i.title.trim().toLowerCase() === b.artifactTitle.trim().toLowerCase());
             if (artItem) {
-              return `<a href="javascript:void(0)" class="drop-link" onclick="openEventItemDetails(${artItem.id}, ${b.id})" title="Открыть карточку предмета: ${b.artifactTitle}">${b.artifactTitle}</a> (100%)`;
+              return `<a href="#" class="drop-link" data-action="open-item" data-id="${artItem.id}" data-from-boss="${b.id}" title="Открыть карточку предмета: ${escapeHtml(b.artifactTitle)}">${escapeHtml(b.artifactTitle)}</a> (${formatBossArtifactDrop(b)})`;
             }
-            return `${b.artifactTitle} (100%)`;
+            return `${escapeHtml(b.artifactTitle)} (${formatBossArtifactDrop(b)})`;
           })()}</strong></td></tr>` : ''}
         </table>
 
@@ -5535,26 +5847,28 @@
                 let itemHtml = d.title;
                 if (d.type === 'access_weapon') {
                   const cleanTitle = d.title.replace(/^Доступ:\s*/, '');
-                  itemHtml = `🔑 <a href="javascript:void(0)" class="drop-link" onclick="openWeaponDetails(${d.id}, ${b.id})" title="Открыть характеристики и улучшение оружия">${cleanTitle}</a>`;
+                  itemHtml = `🔑 <a href="#" class="drop-link" data-action="open-weapon" data-id="${d.id}" data-from-boss="${b.id}" title="Открыть характеристики и улучшение оружия">${escapeHtml(cleanTitle)}</a>`;
                 } else if (d.type === 'access_cloth') {
                   const cleanTitle = d.title.replace(/^Доступ:\s*/, '');
-                  itemHtml = `🔑 <a href="javascript:void(0)" class="drop-link" onclick="openClothDetails(${d.id}, ${b.id})" title="Открыть информацию об одежде">${cleanTitle}</a>`;
+                  itemHtml = `🔑 <a href="#" class="drop-link" data-action="open-cloth" data-id="${d.id}" data-from-boss="${b.id}" title="Открыть информацию об одежде">${escapeHtml(cleanTitle)}</a>`;
+                } else if (d.type === 'access_room') {
+                  itemHtml = `🔑 ${renderRoomDropLink(d, b.id)}`;
                 } else if (d.type === 'access_ornament') {
                   const cleanTitle = d.title.replace(/^Доступ:\s*/, '').replace(/^Тату\s*/, '');
-                  itemHtml = `🔑 <a href="javascript:void(0)" class="drop-link" onclick="openTattooDetails(${d.id}, ${b.id})" title="Открыть информацию о татуировке">${cleanTitle}</a>`;
+                  itemHtml = `🔑 <a href="#" class="drop-link" data-action="open-tattoo" data-id="${d.id}" data-from-boss="${b.id}" title="Открыть информацию о татуировке">${escapeHtml(cleanTitle)}</a>`;
                 } else if (d.type && d.type.startsWith('access_')) {
                   itemHtml = '🔑 ' + d.title;
                 } else if (d.collectionTitle || (d.title && d.title.startsWith('Заначка '))) {
                   const cTitle = d.collectionTitle || (d.title.match(/«([^»]+)»/) ? d.title.match(/«([^»]+)»/)[1] : '');
-                  itemHtml = `📦 <a href="javascript:void(0)" class="drop-link" onclick="openStashByTitle('${cTitle.replace(/'/g, "\\'")}')" title="Открыть заначку «${cTitle}» в инвентаре">${d.title}</a>`;
+                  itemHtml = `📦 <a href="#" class="drop-link" data-action="open-stash" data-title="${escapeHtml(cTitle)}" title="Открыть заначку «${escapeHtml(cTitle)}» в инвентаре">${escapeHtml(d.title)}</a>`;
                 } else if (d.type === 'inventory') {
-                  itemHtml = `<a href="javascript:void(0)" class="drop-link" onclick="openEventItemDetails(${d.id}, ${b.id})" title="Открыть информацию о предмете">${d.title}</a>`;
+                  itemHtml = `<a href="#" class="drop-link" data-action="open-item" data-id="${d.id}" data-from-boss="${b.id}" title="Открыть информацию о предмете">${escapeHtml(d.title)}</a>`;
                 }
                 return `
                   <tr>
                     <td>${itemHtml}</td>
                     <td>${d.count != null ? d.count : 1}</td>
-                    <td style="color:var(--accent-gold);font-weight:700;">${d.probability}%</td>
+                    <td style="color:var(--accent-gold);font-weight:700;">${formatProbability(d.probability)}%</td>
                   </tr>
                 `;
               }).join('');
@@ -5575,7 +5889,7 @@
             if (mutagenDrops.length > 0) {
               out += `
                 <div style="margin-top:0.75rem;">
-                  <button type="button" class="modal-mutagens-btn" onclick="toggleModalMutagens(this)" style="
+                  <button type="button" class="modal-mutagens-btn" data-action="toggle-modal-mutagens" style=
                     background: #141b27;
                     border: 1px solid #233145;
                     color: #38bdf8;
@@ -5609,7 +5923,7 @@
         </div>
       `;
 
-      UI.modalBody.innerHTML = bodyHtml;
+      setHtml(UI.modalBody, bodyHtml);
       UI.modal.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
@@ -5714,7 +6028,7 @@
                   ${bosses.map(b => `
                     <div style="display:flex;justify-content:space-between;align-items:center;background:#090d16;border:1px solid #252f42;border-radius:3px;padding:0.4rem 0.6rem;font-size:0.78rem;">
                       <div>
-                        <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" onclick="closeModal(); openBossDetails(${b.bossId});" title="Открыть досье босса">
+                        <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="open-boss" data-id="${b.bossId}" title="Открыть досье босса">
                           ${b.bossTitle} &rarr;
                         </button>
                         <span style="color:var(--accent-blue);font-size:0.73rem;margin-left:0.4rem;">(Корпус ${b.locationTitle}${b.locationName ? ' — ' + b.locationName : ''})</span>
@@ -5742,7 +6056,7 @@
       const boss = fromBossId ? data.bosses.find(x => x.id === fromBossId) : null;
       const backBtnHtml = boss ? `
         <div style="margin-bottom:0.75rem;">
-          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" onclick="openBossDetails(${boss.id})">
+          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" data-action="open-boss" data-id="${boss.id}">
             &larr; Назад к боссу #${boss.id} (${boss.title})
           </button>
         </div>
@@ -5771,7 +6085,7 @@
         ${sourcesHtml}
       `;
 
-      UI.modalBody.innerHTML = bodyHtml;
+      setHtml(UI.modalBody, bodyHtml);
       UI.modal.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
@@ -5800,15 +6114,15 @@
         p.currency3 ? plural(p.currency3, 'таблетка', 'таблетки', 'таблеток') : ''
       ].filter(Boolean).join(', ') || 'Не продается (выбивается с боссов)';
 
-      const statMap = { skill1: 'Ярость / Урон', skill2: 'Защита', skill3: 'Здоровье' };
+
       const stats = (c.baseStats || []).map(s => {
-        return `<span style="color:var(--accent-green);font-weight:700;">+${s.count} ${statMap[s.name] || s.name}</span>`;
+        return `<span style="color:var(--accent-green);font-weight:700;">+${s.count} ${getStatLabel(s.name)}</span>`;
       }).join(', ') || '<span style="color:var(--text-muted);">Декоративный предмет гардероба</span>';
 
       const boss = fromBossId ? data.bosses.find(x => x.id === fromBossId) : null;
       const backBtnHtml = boss ? `
         <div style="margin-bottom:0.75rem;">
-          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" onclick="openBossDetails(${boss.id})">
+          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" data-action="open-boss" data-id="${boss.id}">
             &larr; Назад к боссу #${boss.id} (${boss.title})
           </button>
         </div>
@@ -5829,7 +6143,7 @@
             <div style="display:flex;flex-direction:column;gap:0.35rem;">
               ${bosses.map(b => `
                 <div style="display:flex;justify-content:space-between;align-items:center;background:#090d16;border:1px solid #252f42;border-radius:3px;padding:0.4rem 0.6rem;font-size:0.78rem;">
-                  <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" onclick="closeModal(); openBossDetails(${b.bossId});" title="Открыть досье босса">
+                  <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="open-boss" data-id="${b.bossId}" title="Открыть досье босса">
                     #${b.bossId} ${b.bossTitle} &rarr;
                   </button>
                   <span style="color:var(--accent-gold);font-weight:700;font-family:var(--font-mono);">${b.probability}%</span>
@@ -5843,7 +6157,7 @@
       let bodyHtml = `
         ${backBtnHtml}
         <div style="display:flex;gap:1rem;align-items:center;margin-bottom:0.8rem;">
-          <img src="${c.image || c.remoteImage || ''}" onerror="if(this.src!=='${c.remoteImage||''}')this.src='${c.remoteImage||''}';" width="72" height="72" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${c.title}"/>
+          <img src="${escapeHtml(c.image || c.remoteImage || '')}" data-fallback-src="${escapeHtml(c.remoteImage || '')}" width="72" height="72" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${escapeHtml(c.title)}"/>
           <div>
             <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${c.title}</div>
             <div style="font-size:0.85rem;color:var(--accent-blue);font-weight:700;margin-top:3px;">${c.category || 'Предмет гардероба'}</div>
@@ -5861,7 +6175,69 @@
         ${sourcesHtml}
       `;
 
-      UI.modalBody.innerHTML = bodyHtml;
+      setHtml(UI.modalBody, bodyHtml);
+      UI.modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function openRoomDetails(roomId, fromBossId = null) {
+      const data = window.GAME_DATA;
+      const rooms = data.rooms || [];
+      const room = rooms.find(item => item.id === roomId);
+      if (!room) return;
+
+      const bosses = (room.sources && room.sources.bosses) || [];
+      const baseStats = formatRoomBaseStats(room);
+      const bonuses = formatRoomBonuses(room);
+      const requirements = (room.requiresAccess || []).map(item => renderRoomRequirement(item, rooms)).join(', ');
+      const boss = fromBossId ? data.bosses.find(item => item.id === fromBossId) : null;
+      const backBtnHtml = boss ? `
+        <div style="margin-bottom:0.75rem;">
+          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" data-action="open-boss" data-id="${boss.id}">
+            &larr; Назад к боссу #${boss.id} (${escapeHtml(boss.title)})
+          </button>
+        </div>
+      ` : '';
+      const sourcesHtml = bosses.length > 0 ? `
+        <div style="margin-top:0.85rem;background:rgba(255,255,255,0.03);border:1px solid #1e293b;border-radius:4px;padding:0.75rem;">
+          <div style="font-size:0.84rem;font-weight:700;color:#f87171;margin-bottom:0.45rem;">
+            🏥 Выбивается с буйных пациентов (боссов):
+          </div>
+          <div style="display:flex;flex-direction:column;gap:0.35rem;">
+            ${bosses.map(source => `
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:0.5rem;background:#090d16;border:1px solid #252f42;border-radius:3px;padding:0.4rem 0.6rem;font-size:0.78rem;">
+                <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="open-boss" data-id="${source.bossId}" title="Открыть досье босса">
+                  #${source.bossId} ${escapeHtml(source.bossTitle)} &rarr;
+                </button>
+                <span style="color:var(--accent-gold);font-weight:700;font-family:var(--font-mono);white-space:nowrap;">${formatProbability(source.probability)}%</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      ` : `
+        <div style="margin-top:0.85rem;padding:0.65rem 0.75rem;border:1px solid #1e293b;border-radius:4px;font-size:0.78rem;color:var(--text-muted);">
+          В каталоге дропа с боссов эта палата не указана.
+        </div>
+      `;
+
+      UI.modalTitle.textContent = `${room.title} — Палата (#${room.id})`;
+      setHtml(UI.modalBody, `
+        ${backBtnHtml}
+        <img src="${escapeHtml(room.image || room.remoteImage || '')}" data-fallback-src="${escapeHtml(room.remoteImage || '')}" class="modal-preview-img" style="object-fit:cover;width:100%;max-height:240px;" alt="${escapeHtml(room.title)}"/>
+        <div>
+          <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${escapeHtml(room.title)}</div>
+          <div style="font-size:0.85rem;color:var(--accent-blue);font-weight:700;margin-top:3px;">Палата</div>
+          <div style="font-size:0.74rem;color:var(--text-muted);margin-top:2px;">Идентификатор в базе: #${room.id}</div>
+        </div>
+        <table class="modal-table">
+          <tr><th>Характеристики</th><td>${baseStats ? `<span style="color:var(--accent-green);font-weight:700;">${escapeHtml(baseStats)}</span>` : '<span style="color:var(--text-muted);">Нет</span>'}</td></tr>
+          <tr><th>Бонус комнаты</th><td>${bonuses ? `<span style="color:var(--accent-green);font-weight:700;">${escapeHtml(bonuses)}</span>` : '<span style="color:var(--text-muted);">Нет</span>'}</td></tr>
+          <tr><th>Требования</th><td>${requirements || 'Нет'}</td></tr>
+          <tr><th>Цена в игре</th><td style="color:var(--accent-gold);font-weight:600;">${escapeHtml(formatRoomPrice(room))}</td></tr>
+          <tr><th>В магазине игры</th><td>${room.showInMarket ? 'Да' : 'Нет'}</td></tr>
+        </table>
+        ${sourcesHtml}
+      `);
       UI.modal.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
@@ -5893,7 +6269,7 @@
       const boss = fromBossId ? data.bosses.find(x => x.id === fromBossId) : null;
       const backBtnHtml = boss ? `
         <div style="margin-bottom:0.75rem;">
-          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" onclick="openBossDetails(${boss.id})">
+          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" data-action="open-boss" data-id="${boss.id}">
             &larr; Назад к боссу #${boss.id} (${boss.title})
           </button>
         </div>
@@ -5915,7 +6291,7 @@
             <div style="display:flex;flex-direction:column;gap:0.35rem;">
               ${bosses.map(b => `
                 <div style="display:flex;justify-content:space-between;align-items:center;background:#090d16;border:1px solid #252f42;border-radius:3px;padding:0.4rem 0.6rem;font-size:0.78rem;">
-                  <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" onclick="closeModal(); openBossDetails(${b.bossId});" title="Открыть досье босса">
+                  <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="open-boss" data-id="${b.bossId}" title="Открыть досье босса">
                     #${b.bossId} ${b.bossTitle} &rarr;
                   </button>
                   <span style="color:var(--accent-gold);font-weight:700;font-family:var(--font-mono);">${b.probability}%</span>
@@ -5947,7 +6323,7 @@
         ${sourcesHtml}
       `;
 
-      UI.modalBody.innerHTML = bodyHtml;
+      setHtml(UI.modalBody, bodyHtml);
       UI.modal.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
@@ -5971,7 +6347,7 @@
         if (isQuest || drop) {
           const loc = (data.locations || []).find(l => l.id === b.locationId);
           const locTitle = loc ? `Корпус ${loc.title}` : `#${b.locationId}`;
-          const dropProb = drop ? (drop.probability || 100) : null;
+          const dropProb = drop ? (drop.probability ?? 100) : null;
 
           bossSourcesMap[b.id] = {
             bossId: b.id,
@@ -6022,18 +6398,18 @@
 
                 if (bs.isQuest && bs.dropProb && bs.dropProb !== 100) {
                   badge = '<span style="color:#a855f7;font-size:0.7rem;margin-left:0.35rem;font-weight:600;">[Квестовый итем]</span>';
-                  probText = `<span style="color:#10b981;font-weight:700;">100%</span> <span style="color:var(--text-muted);font-size:0.72rem;font-weight:400;">(квест)</span> • <span style="color:var(--accent-gold);font-weight:700;">${bs.dropProb}%</span> <span style="color:var(--text-muted);font-size:0.72rem;font-weight:400;">(дроп)</span>`;
+                  probText = `<span style="color:#10b981;font-weight:700;">100%</span> <span style="color:var(--text-muted);font-size:0.72rem;font-weight:400;">(квест)</span> • <span style="color:var(--accent-gold);font-weight:700;">${formatProbability(bs.dropProb)}%</span> <span style="color:var(--text-muted);font-size:0.72rem;font-weight:400;">(дроп)</span>`;
                 } else if (bs.isQuest) {
                   badge = '<span style="color:#a855f7;font-size:0.7rem;margin-left:0.35rem;font-weight:600;">[Квестовый итем]</span>';
                   probText = '<span style="color:#10b981;font-weight:700;">100%</span>';
                 } else {
-                  probText = `<span style="color:var(--accent-gold);font-weight:700;">${bs.dropProb}%</span>`;
+                  probText = `<span style="color:var(--accent-gold);font-weight:700;">${formatProbability(bs.dropProb)}%</span>`;
                 }
 
                 return `
                   <div style="display:flex;justify-content:space-between;align-items:center;background:#090d16;border:1px solid #252f42;border-radius:3px;padding:0.4rem 0.6rem;font-size:0.78rem;">
                     <div>
-                      <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" onclick="closeModal(); openBossDetails(${bs.bossId});" title="Открыть досье босса">
+                      <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="open-boss" data-id="${bs.bossId}" title="Открыть досье босса">
                         ${bs.isQuest ? '📦' : '💀'} #${bs.bossId} ${bs.bossTitle} &rarr;
                       </button>
                       <span style="color:var(--accent-blue);font-size:0.73rem;margin-left:0.4rem;">(${bs.locTitle})</span>
@@ -6065,7 +6441,7 @@
               ${bizUses.map(bu => `
                 <div style="display:flex;justify-content:space-between;align-items:center;background:#090d16;border:1px solid #252f42;border-radius:3px;padding:0.4rem 0.6rem;font-size:0.78rem;">
                   <div>
-                    <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" onclick="closeModal(); openFloorDetails(${bu.locId});" title="Перейти к объекту в корпус">
+                    <button style="background:none;border:none;color:#fff;font-weight:700;cursor:pointer;padding:0;text-decoration:underline;text-align:left;" data-action="goto-floor" data-id="${bu.locId}" title="Перейти к объекту в корпус">
                       🏥 ${bu.bizTitle} &rarr;
                     </button>
                     ${bu.locTitle ? `<span style="color:var(--accent-blue);font-size:0.73rem;margin-left:0.4rem;">(${bu.locTitle})</span>` : ''}
@@ -6081,7 +6457,7 @@
       const boss = fromBossId ? data.bosses.find(x => x.id === fromBossId) : null;
       const backBtnHtml = boss ? `
         <div style="margin-bottom:0.75rem;">
-          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" onclick="openBossDetails(${boss.id})">
+          <button class="weapon-filter-btn" style="padding:0.32rem 0.75rem;font-size:0.76rem;" data-action="open-boss" data-id="${boss.id}">
             &larr; Назад к боссу #${boss.id} (${boss.title})
           </button>
         </div>
@@ -6091,7 +6467,7 @@
         ${backBtnHtml}
         <div style="display:flex;gap:1rem;align-items:center;margin-bottom:0.85rem;background:#090d16;border:1px solid #1e293b;border-radius:4px;padding:0.75rem;">
           <div style="width:68px;height:68px;background:#06080e;border:1px solid #334155;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <img src="${item.image || ''}" alt="${item.title}" style="max-width:54px;max-height:54px;object-fit:contain;" onerror="this.src='images/ui/unknown.png'"/>
+            <img src="${escapeHtml(item.image || '')}" alt="${escapeHtml(item.title)}" style="max-width:54px;max-height:54px;object-fit:contain;" data-fallback-src="images/ui/unknown.png"/>
           </div>
           <div>
             <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${item.title}</div>
@@ -6109,7 +6485,7 @@
         ${usageHtml}
       `;
 
-      UI.modalBody.innerHTML = bodyHtml;
+      setHtml(UI.modalBody, bodyHtml);
       UI.modal.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
@@ -6144,7 +6520,7 @@
       renderContent();
     }
 
-    window.onload = init;
+    window.addEventListener('load', init);
   </script>
 </body>
 </html>
