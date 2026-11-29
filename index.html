@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-x4Tf+h6TmPJnWfdwSJCUKCBgVARL60BuYI3RzSuWCUg='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-ZximetfJ0otsjqVwFYzTWEGesrHUxzU0+ngSd6JQyLU='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2901,7 +2901,7 @@
       return `
         <div class="card" style="cursor:pointer;" data-action="open-room" data-id="${room.id}" role="button" tabindex="0" title="Подробнее о палате ${escapeHtml(room.title)}">
           <div style="display:flex;gap:0.65rem;align-items:center;">
-            <img src="${escapeHtml(room.image || room.remoteImage || '')}" data-fallback-src="${escapeHtml(room.remoteImage || '')}" width="56" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:cover;flex-shrink:0;" alt="${escapeHtml(room.title)}"/>
+            <img src="${escapeHtml(room.image || room.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(room.remoteImage || 'images/ui/unknown.svg')}" width="56" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:cover;flex-shrink:0;" alt="${escapeHtml(room.title)}"/>
             <div style="min-width:0;flex:1;">
               <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                 <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${escapeHtml(room.title)}">${escapeHtml(room.title)}</span>
@@ -3100,9 +3100,15 @@
       const image = event.target;
       if (!(image instanceof HTMLImageElement)) return;
       const fallback = image.dataset.fallbackSrc;
-      if (fallback && isSafeUrl(fallback, true) && image.src !== new URL(fallback, document.baseURI).href) {
-        delete image.dataset.fallbackSrc;
+      const fallbackUrl = fallback && isSafeUrl(fallback, true)
+        ? new URL(fallback, document.baseURI).href
+        : '';
+      const placeholderUrl = new URL('images/ui/unknown.svg', document.baseURI).href;
+      delete image.dataset.fallbackSrc;
+      if (fallbackUrl && image.src !== fallbackUrl) {
         image.src = fallback;
+      } else if (image.src !== placeholderUrl) {
+        image.src = 'images/ui/unknown.svg';
       } else if (image.dataset.hideOnError === 'true') {
         image.hidden = true;
       }
@@ -3400,7 +3406,7 @@
                             <div class="boss-card-compact">
                               <div class="boss-head-row">
                                 <div class="boss-avatar-wrapper" data-action="open-boss" data-id="${b.id}" role="button" tabindex="0">
-                                  <img class="boss-avatar-sm" src="${escapeHtml(b.portraitImage || b.previewImage || '')}" data-fallback-src="${escapeHtml(b.previewImage || '')}" alt="${escapeHtml(b.title)}"/>
+                                  <img class="boss-avatar-sm" src="${escapeHtml(b.portraitImage || b.previewImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(b.previewImage || 'images/ui/unknown.svg')}" alt="${escapeHtml(b.title)}"/>
                                   <span class="avatar-clip"></span>
                                 </div>
                                 <div class="boss-info-sm">
@@ -3771,7 +3777,7 @@
           html += `
             <div class="boss-card-compact">
               <div class="boss-head-row">
-                <img class="boss-avatar-sm" src="${escapeHtml(b.portraitImage || b.previewImage || '')}" data-fallback-src="${escapeHtml(b.previewImage || '')}" data-action="open-boss" data-id="${b.id}" title="Подробнее о буйном" alt="${escapeHtml(b.title)}"/>
+                <img class="boss-avatar-sm" src="${escapeHtml(b.portraitImage || b.previewImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(b.previewImage || 'images/ui/unknown.svg')}" data-action="open-boss" data-id="${b.id}" title="Подробнее о буйном" alt="${escapeHtml(b.title)}"/>
                 <div class="boss-info-sm">
                   <div class="boss-title-sm" data-action="open-boss" data-id="${b.id}" role="button" tabindex="0" title="Подробнее о буйном">${escapeHtml(b.title)}</div>
                   <div class="boss-badges-sm">
@@ -3869,7 +3875,7 @@
           html += `
             <div class="card" style="cursor:pointer;" data-action="open-weapon" data-id="${w.id}" role="button" tabindex="0" title="Подробнее об оружии, улучшении и источниках">
               <div style="display:flex;gap:0.65rem;align-items:center;">
-                <img src="${w.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${w.title}"/>
+                <img src="${escapeHtml(w.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${escapeHtml(w.title)}"/>
                 <div style="min-width:0;flex:1;">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                     <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${w.title}">${w.title}</span>
@@ -3913,7 +3919,7 @@
           html += `
             <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${c.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(c.title)}">
               <div style="display:flex;gap:0.65rem;align-items:center;">
-                <img src="${escapeHtml(c.image || c.remoteImage || '')}" data-fallback-src="${escapeHtml(c.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(c.title)}"/>
+                <img src="${escapeHtml(c.image || c.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(c.remoteImage || 'images/ui/unknown.svg')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(c.title)}"/>
                 <div style="min-width:0;flex:1;">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                     <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${c.title}">${c.title}</span>
@@ -3965,7 +3971,7 @@
           html += `
             <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${p.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(p.title)}">
               <div style="display:flex;gap:0.65rem;align-items:center;">
-                <img src="${escapeHtml(p.image || p.remoteImage || '')}" data-fallback-src="${escapeHtml(p.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(p.title)}"/>
+                <img src="${escapeHtml(p.image || p.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(p.remoteImage || 'images/ui/unknown.svg')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(p.title)}"/>
                 <div style="min-width:0;flex:1;">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                     <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${p.title}">${p.title}</span>
@@ -4005,7 +4011,7 @@
           html += `
             <div class="card" style="cursor:pointer;" data-action="open-tattoo" data-id="${t.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(t.title)}">
               <div style="display:flex;gap:0.65rem;align-items:center;">
-                <img src="${t.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${t.title}"/>
+                <img src="${escapeHtml(t.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(t.title)}"/>
                 <div style="min-width:0;flex:1;">
                   <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                     <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${t.title}">${t.title}</span>
@@ -4036,7 +4042,7 @@
           html += `
             <div class="biz-card-compact">
               <div class="biz-head-row">
-                <img class="biz-avatar-sm" src="${bz.image || ''}" alt="${bz.title}"/>
+                <img class="biz-avatar-sm" src="${escapeHtml(bz.image || bz.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(bz.remoteImage || 'images/ui/unknown.svg')}" alt="${escapeHtml(bz.title)}"/>
                 <div class="biz-info-sm">
                   <div class="biz-title-sm">${bz.title}</div>
                   <div class="biz-badges-sm">
@@ -4066,7 +4072,7 @@
           html += `
             <div class="card">
               <div style="display:flex;gap:0.6rem;align-items:center;">
-                <img src="${e.image || ''}" width="38" height="38" style="background:#000;border-radius:4px;border:1px solid var(--border);" alt="${e.title}"/>
+                <img src="${escapeHtml(e.image || e.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(e.remoteImage || 'images/ui/unknown.svg')}" width="38" height="38" style="background:#000;border-radius:4px;border:1px solid var(--border);" alt="${escapeHtml(e.title)}"/>
                 <div>
                   <div style="font-weight:700;color:#fff;font-size:0.84rem;">${e.title}</div>
                   <div style="font-size:0.74rem;color:var(--accent-green);font-weight:600;">+${buff.count || 0} ${getStatLabel(buff.name)}</div>
@@ -4087,7 +4093,7 @@
           html += `
             <div class="event-item-card" style="cursor:pointer;" data-action="open-item" data-id="${i.id}" role="button" tabindex="0" title="Открыть информацию о предмете">
               <div class="event-item-img">
-                <img src="${escapeHtml(i.image || '')}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(i.title)}"/>
+                <img src="${escapeHtml(i.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" alt="${escapeHtml(i.title)}"/>
               </div>
               <div style="min-width:0;flex:1;">
                 <div style="font-size:0.8rem;font-weight:700;color:#f1f5f9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${i.title}</div>
@@ -4230,7 +4236,7 @@
             cardsHtml += `
               <div class="card" style="cursor:pointer;" data-action="open-weapon" data-id="${w.id}" role="button" tabindex="0" title="Подробнее об оружии, улучшении и источниках">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
-                  <img src="${w.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${w.title}"/>
+                  <img src="${escapeHtml(w.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${escapeHtml(w.title)}"/>
                   <div style="min-width:0;flex:1;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                       <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${w.title}">${w.title}</span>
@@ -4308,7 +4314,7 @@
             cardsHtml += `
               <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${c.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(c.title)}">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
-                  <img src="${escapeHtml(c.image || c.remoteImage || '')}" data-fallback-src="${escapeHtml(c.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(c.title)}"/>
+                  <img src="${escapeHtml(c.image || c.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(c.remoteImage || 'images/ui/unknown.svg')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(c.title)}"/>
                   <div style="min-width:0;flex:1;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                       <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${c.title}">${c.title}</span>
@@ -4383,7 +4389,7 @@
             cardsHtml += `
               <div class="card" style="cursor:pointer;" data-action="open-cloth" data-id="${p.id}" role="button" tabindex="0" title="Подробнее о питомце ${escapeHtml(p.title)}">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
-                  <img src="${escapeHtml(p.image || p.remoteImage || '')}" data-fallback-src="${escapeHtml(p.remoteImage || '')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(p.title)}"/>
+                  <img src="${escapeHtml(p.image || p.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(p.remoteImage || 'images/ui/unknown.svg')}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(p.title)}"/>
                   <div style="min-width:0;flex:1;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                       <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${p.title}">${p.title}</span>
@@ -4464,7 +4470,7 @@
             cardsHtml += `
               <div class="card" style="cursor:pointer;" data-action="open-tattoo" data-id="${t.id}" role="button" tabindex="0" title="Подробнее о ${escapeHtml(t.title)}">
                 <div style="display:flex;gap:0.65rem;align-items:center;">
-                  <img src="${t.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${t.title}"/>
+                  <img src="${escapeHtml(t.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;padding:2px;" alt="${escapeHtml(t.title)}"/>
                   <div style="min-width:0;flex:1;">
                     <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                       <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${t.title}">${t.title}</span>
@@ -4588,7 +4594,7 @@
         html += `
           <div class="card" style="cursor:pointer;" data-action="open-weapon" data-id="${w.id}" role="button" tabindex="0" title="Подробнее об оружии, улучшении и источниках">
             <div style="display:flex;gap:0.65rem;align-items:center;">
-              <img src="${w.image || ''}" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${w.title}"/>
+              <img src="${escapeHtml(w.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" width="42" height="42" style="background:#000;border-radius:4px;border:1px solid var(--border);object-fit:contain;flex-shrink:0;" alt="${escapeHtml(w.title)}"/>
               <div style="min-width:0;flex:1;">
                 <div style="display:flex;align-items:center;justify-content:space-between;gap:0.3rem;">
                   <span style="font-weight:700;color:#fff;font-size:0.86rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${w.title}">${w.title}</span>
@@ -4621,7 +4627,7 @@
         html += `
           <div class="card" style="cursor:pointer;" data-action="open-boss" data-id="${b.id}" role="button" tabindex="0">
             <div style="display:flex;gap:0.6rem;align-items:center;">
-              <img src="${escapeHtml(b.portraitImage || b.previewImage || '')}" data-fallback-src="${escapeHtml(b.previewImage || '')}" width="40" height="40" style="border-radius:4px;object-fit:cover;background:#000;border:1px solid var(--border);" alt="${escapeHtml(b.title)}"/>
+              <img src="${escapeHtml(b.portraitImage || b.previewImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(b.previewImage || 'images/ui/unknown.svg')}" width="40" height="40" style="border-radius:4px;object-fit:cover;background:#000;border:1px solid var(--border);" alt="${escapeHtml(b.title)}"/>
               <div>
                 <div style="font-weight:700;color:#fff;font-size:0.86rem;">#${b.id} ${b.title}</div>
                 <div style="font-size:0.72rem;color:var(--accent-blue);">Корпус ${loc ? (loc.title + (loc.name ? ' — ' + loc.name : '')) : '#' + b.locationId}</div>
@@ -5650,7 +5656,7 @@
             <div class="stash-row">
               <div class="stash-left">
                 <div class="stash-icon-frame">
-                  <img src="${escapeHtml(c.image)}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(c.title)}"/>
+                  <img src="${escapeHtml(c.image || c.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" alt="${escapeHtml(c.title)}"/>
                 </div>
                 <div class="stash-meta">
                   <div class="stash-title">${c.title}</div>
@@ -5679,7 +5685,7 @@
                     <div class="element-slot" title="${e.title}">
                       <div class="element-num-badge">${e.index}/${totalCount}</div>
                       <div class="element-img-frame">
-                        <img src="${escapeHtml(e.image)}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(e.title)}"/>
+                        <img src="${escapeHtml(e.image || e.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" alt="${escapeHtml(e.title)}"/>
                       </div>
                       <div class="element-name">${e.title}</div>
                       <div class="element-source">${sourceHtml}</div>
@@ -5742,7 +5748,7 @@
           html += `
             <div class="event-item-card">
               <div class="event-item-img">
-                <img src="${escapeHtml(i.image || '')}" data-fallback-src="images/ui/unknown.png" alt="${escapeHtml(i.title)}"/>
+                <img src="${escapeHtml(i.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" alt="${escapeHtml(i.title)}"/>
               </div>
               <div style="min-width:0;flex:1;">
                 <div style="font-size:0.8rem;font-weight:700;color:#f1f5f9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${i.title}">
@@ -6064,7 +6070,7 @@
       let bodyHtml = `
         ${backBtnHtml}
         <div style="display:flex;gap:1rem;align-items:center;margin-bottom:0.8rem;">
-          <img src="${w.image || ''}" width="80" height="80" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${w.title}"/>
+          <img src="${escapeHtml(w.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" width="80" height="80" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${escapeHtml(w.title)}"/>
           <div>
             <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${w.title}</div>
             <div style="font-size:0.85rem;color:#f87171;font-weight:700;margin-top:3px;">Урон оружия: +${w.damage.toLocaleString()}</div>
@@ -6156,7 +6162,7 @@
       let bodyHtml = `
         ${backBtnHtml}
         <div style="display:flex;gap:1rem;align-items:center;margin-bottom:0.8rem;">
-          <img src="${escapeHtml(c.image || c.remoteImage || '')}" data-fallback-src="${escapeHtml(c.remoteImage || '')}" width="72" height="72" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${escapeHtml(c.title)}"/>
+          <img src="${escapeHtml(c.image || c.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(c.remoteImage || 'images/ui/unknown.svg')}" width="72" height="72" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${escapeHtml(c.title)}"/>
           <div>
             <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${c.title}</div>
             <div style="font-size:0.85rem;color:var(--accent-blue);font-weight:700;margin-top:3px;">${c.category || 'Предмет гардероба'}</div>
@@ -6220,7 +6226,7 @@
       UI.modalTitle.textContent = `${room.title} — Палата (#${room.id})`;
       setHtml(UI.modalBody, `
         ${backBtnHtml}
-        <img src="${escapeHtml(room.image || room.remoteImage || '')}" data-fallback-src="${escapeHtml(room.remoteImage || '')}" class="modal-preview-img" style="object-fit:cover;width:100%;max-height:240px;" alt="${escapeHtml(room.title)}"/>
+        <img src="${escapeHtml(room.image || room.remoteImage || 'images/ui/unknown.svg')}" data-fallback-src="${escapeHtml(room.remoteImage || 'images/ui/unknown.svg')}" class="modal-preview-img" style="object-fit:cover;width:100%;max-height:240px;" alt="${escapeHtml(room.title)}"/>
         <div>
           <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${escapeHtml(room.title)}</div>
           <div style="font-size:0.85rem;color:var(--accent-blue);font-weight:700;margin-top:3px;">Палата</div>
@@ -6300,7 +6306,7 @@
       let bodyHtml = `
         ${backBtnHtml}
         <div style="display:flex;gap:1rem;align-items:center;margin-bottom:0.8rem;">
-          <img src="${t.image || ''}" width="80" height="80" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${t.title}"/>
+          <img src="${escapeHtml(t.image || 'images/ui/unknown.svg')}" data-fallback-src="images/ui/unknown.svg" width="80" height="80" style="background:#000;border:1px solid #4a5870;border-radius:4px;object-fit:contain;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,0.7);" alt="${escapeHtml(t.title)}"/>
           <div>
             <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${t.title}</div>
             <div style="font-size:0.85rem;color:var(--accent-blue);font-weight:700;margin-top:3px;">Татуировка • ${t.slotTitle || 'Тело'}</div>
@@ -6462,7 +6468,7 @@
         ${backBtnHtml}
         <div style="display:flex;gap:1rem;align-items:center;margin-bottom:0.85rem;background:#090d16;border:1px solid #1e293b;border-radius:4px;padding:0.75rem;">
           <div style="width:68px;height:68px;background:#06080e;border:1px solid #334155;border-radius:4px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
-            <img src="${escapeHtml(item.image || '')}" alt="${escapeHtml(item.title)}" style="max-width:54px;max-height:54px;object-fit:contain;" data-fallback-src="images/ui/unknown.png"/>
+            <img src="${escapeHtml(item.image || 'images/ui/unknown.svg')}" alt="${escapeHtml(item.title)}" style="max-width:54px;max-height:54px;object-fit:contain;" data-fallback-src="images/ui/unknown.svg"/>
           </div>
           <div>
             <div style="font-size:1.15rem;font-weight:700;color:#fff;font-family:var(--font-header);">${item.title}</div>

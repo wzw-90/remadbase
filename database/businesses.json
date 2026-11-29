@@ -165,7 +165,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_213.webp"
   },
   {
     "id": 2,
@@ -333,7 +334,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_205.webp"
   },
   {
     "id": 7,
@@ -457,7 +459,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/rooms/room-2.webp"
   },
   {
     "id": 3,
@@ -645,7 +648,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_206.webp"
   },
   {
     "id": 4,
@@ -833,7 +837,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_210.webp"
   },
   {
     "id": 5,
@@ -1031,7 +1036,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_211.webp"
   },
   {
     "id": 6,
@@ -1229,7 +1235,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_207.webp"
   },
   {
     "id": 11,
@@ -1422,7 +1429,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_208.webp"
   },
   {
     "id": 12,
@@ -1559,7 +1567,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_211.webp"
   },
   {
     "id": 9,
@@ -1839,7 +1848,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_214.webp"
   },
   {
     "id": 8,
@@ -1945,7 +1955,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_217.webp"
   },
   {
     "id": 13,
@@ -2051,7 +2062,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_215.webp"
   },
   {
     "id": 10,
@@ -2281,7 +2293,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_217.webp"
   },
   {
     "id": 14,
@@ -2438,7 +2451,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_222.webp"
   },
   {
     "id": 15,
@@ -2606,7 +2620,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_216.webp"
   },
   {
     "id": 16,
@@ -2743,7 +2758,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_218.webp"
   },
   {
     "id": 17,
@@ -2911,7 +2927,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_220.webp"
   },
   {
     "id": 18,
@@ -3053,7 +3070,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_219.webp"
   },
   {
     "id": 19,
@@ -3159,7 +3177,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_220.webp"
   },
   {
     "id": 20,
@@ -3316,7 +3335,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_219.webp"
   },
   {
     "id": 21,
@@ -3484,7 +3504,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_226.webp"
   },
   {
     "id": 22,
@@ -3621,7 +3642,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_225.webp"
   },
   {
     "id": 23,
@@ -3789,7 +3811,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_227.webp"
   },
   {
     "id": 24,
@@ -3926,7 +3949,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_228.webp"
   },
   {
     "id": 25,
@@ -4119,7 +4143,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_224.webp"
   },
   {
     "id": 26,
@@ -4287,7 +4312,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_223.webp"
   },
   {
     "id": 27,
@@ -4455,7 +4481,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_231.webp"
   },
   {
     "id": 28,
@@ -4623,7 +4650,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_232.webp"
   },
   {
     "id": 29,
@@ -4796,7 +4824,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_229.webp"
   },
   {
     "id": 30,
@@ -4964,7 +4993,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_230.webp"
   },
   {
     "id": 31,
@@ -5157,7 +5187,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_236.webp"
   },
   {
     "id": 32,
@@ -5325,7 +5356,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_235.webp"
   },
   {
     "id": 33,
@@ -5493,7 +5525,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_237.webp"
   },
   {
     "id": 34,
@@ -5661,7 +5694,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_238.webp"
   },
   {
     "id": 35,
@@ -5829,7 +5863,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_239.webp"
   },
   {
     "id": 36,
@@ -5997,7 +6032,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_240.webp"
   },
   {
     "id": 70,
@@ -6160,7 +6196,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_241.webp"
   },
   {
     "id": 71,
@@ -6323,7 +6360,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_242.webp"
   },
   {
     "id": 72,
@@ -6486,7 +6524,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_243.webp"
   },
   {
     "id": 73,
@@ -6649,7 +6688,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_244.webp"
   },
   {
     "id": 74,
@@ -6812,7 +6852,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_245.webp"
   },
   {
     "id": 75,
@@ -6975,7 +7016,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_246.webp"
   },
   {
     "id": 37,
@@ -7081,7 +7123,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_247.webp"
   },
   {
     "id": 38,
@@ -7202,7 +7245,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_247.webp"
   },
   {
     "id": 39,
@@ -7308,7 +7352,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_249.webp"
   },
   {
     "id": 40,
@@ -7429,7 +7474,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_249.webp"
   },
   {
     "id": 41,
@@ -7535,7 +7581,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_251.webp"
   },
   {
     "id": 42,
@@ -7656,7 +7703,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_251.webp"
   },
   {
     "id": 43,
@@ -7762,7 +7810,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_253.webp"
   },
   {
     "id": 45,
@@ -7883,7 +7932,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_253.webp"
   },
   {
     "id": 46,
@@ -7989,7 +8039,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_255.webp"
   },
   {
     "id": 47,
@@ -8110,7 +8161,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_255.webp"
   },
   {
     "id": 48,
@@ -8216,7 +8268,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_257.webp"
   },
   {
     "id": 49,
@@ -8337,7 +8390,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_257.webp"
   },
   {
     "id": 50,
@@ -8566,7 +8620,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_321.webp"
   },
   {
     "id": 55,
@@ -8795,7 +8850,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_321.webp"
   },
   {
     "id": 51,
@@ -9024,7 +9080,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_325.webp"
   },
   {
     "id": 52,
@@ -9253,7 +9310,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_325.webp"
   },
   {
     "id": 53,
@@ -9482,7 +9540,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_323.webp"
   },
   {
     "id": 54,
@@ -9711,7 +9770,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_323.webp"
   },
   {
     "id": 56,
@@ -9909,7 +9969,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_402.webp"
   },
   {
     "id": 57,
@@ -10137,7 +10198,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_403.webp"
   },
   {
     "id": 58,
@@ -10335,7 +10397,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_404.webp"
   },
   {
     "id": 59,
@@ -10563,7 +10626,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_405.webp"
   },
   {
     "id": 60,
@@ -10791,7 +10855,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_406.webp"
   },
   {
     "id": 61,
@@ -11019,7 +11084,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_407.webp"
   },
   {
     "id": 63,
@@ -11217,7 +11283,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_424.webp"
   },
   {
     "id": 64,
@@ -11445,7 +11512,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_425.webp"
   },
   {
     "id": 65,
@@ -11643,7 +11711,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_426.webp"
   },
   {
     "id": 66,
@@ -11871,7 +11940,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_427.webp"
   },
   {
     "id": 67,
@@ -12099,7 +12169,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_428.webp"
   },
   {
     "id": 68,
@@ -12327,7 +12398,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_429.webp"
   },
   {
     "id": 80,
@@ -12525,7 +12597,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_289.webp"
   },
   {
     "id": 81,
@@ -12753,7 +12826,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_302.webp"
   },
   {
     "id": 82,
@@ -12951,7 +13025,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_507.webp"
   },
   {
     "id": 83,
@@ -13179,7 +13254,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_508.webp"
   },
   {
     "id": 84,
@@ -13407,7 +13483,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_509.webp"
   },
   {
     "id": 85,
@@ -13635,7 +13712,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_510.webp"
   },
   {
     "id": 62,
@@ -13858,7 +13936,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_448.webp"
   },
   {
     "id": 69,
@@ -14081,7 +14160,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_450.webp"
   },
   {
     "id": 76,
@@ -14304,7 +14384,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_449.webp"
   },
   {
     "id": 77,
@@ -14527,7 +14608,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_451.webp"
   },
   {
     "id": 78,
@@ -14750,7 +14832,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_452.webp"
   },
   {
     "id": 79,
@@ -14973,7 +15056,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_453.webp"
   },
   {
     "id": 86,
@@ -15171,7 +15255,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_515.webp"
   },
   {
     "id": 87,
@@ -15399,7 +15484,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_513.webp"
   },
   {
     "id": 88,
@@ -15597,7 +15683,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_519.webp"
   },
   {
     "id": 89,
@@ -15825,7 +15912,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_518.webp"
   },
   {
     "id": 90,
@@ -16053,7 +16141,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_514.webp"
   },
   {
     "id": 91,
@@ -16281,7 +16370,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_517.webp"
   },
   {
     "id": 92,
@@ -16479,7 +16569,8 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_516.webp"
   },
   {
     "id": 93,
@@ -16677,6 +16768,7 @@
       }
     ],
     "needs": "",
-    "needsText": "Нет условий (доступно сразу)"
+    "needsText": "Нет условий (доступно сразу)",
+    "image": "images/inventory/item_512.webp"
   }
 ]
