@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OLNHE8F29zQF/evwVq5YPrBL4yOhy5QfdQ3rJSXN3KI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MdXgzn2qHTniHZW1hVvdW4f6OZsKxe191AFFtwPQF44='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2941,11 +2941,13 @@
       return `<a href="#" class="drop-link" data-action="open-room" data-id="${escapeHtml(drop.id)}" data-from-boss="${escapeHtml(fromBossId)}" title="Открыть карточку палаты: ${escapeHtml(title)}">${escapeHtml(title)}</a>`;
     }
 
+    const BOSS_QUEST_ITEM_ICON = 'images/bosses/artifacts/boss_22_artifact.png';
+
     const BOSS_REWARD_DEFINITIONS = [
       { key: 'xp', label: 'Опыт', icon: 'icon_xp.png', compact: true, suffix: ' XP', color: 'var(--accent-purple)' },
       { key: 'coins', label: 'Монеты', icon: 'icon_coin.png', compact: true, probabilityKey: 'coinProbability', color: 'var(--accent-gold)' },
       { key: 'banknotes', label: 'Купюры', icon: 'icon_real.png', color: 'var(--accent-green)' },
-      { key: 'tablets', label: 'Таблетки', icon: 'icon_pill.png', color: 'var(--accent-blue)' }
+      { key: 'tablets', label: 'Таблетки', icon: 'icon_pill.png', compact: true, color: 'var(--accent-blue)' }
     ];
 
     function getBossReward(boss, definition) {
@@ -2998,6 +3000,10 @@
     function formatBossArtifactDrop(boss) {
       const probability = getBossArtifactDropProbability(boss);
       return probability == null ? 'нет данных' : `${formatProbability(probability)}%`;
+    }
+
+    function renderBossQuestItemIcon() {
+      return `<img src="${BOSS_QUEST_ITEM_ICON}" width="18" height="18" style="border-radius:2px;flex-shrink:0;" alt="Квест"/>`;
     }
 
     function getStatContract() {
@@ -3436,7 +3442,7 @@
 
                               ${b.artifactTitle ? `
                                 <div class="boss-quest-item">
-                                  ${b.artifactImage ? `<img src="${b.artifactImage}" width="18" height="18" style="border-radius:2px;"/>` : ''}
+                                  ${renderBossQuestItemIcon()}
                                   <span>📦 Квестовый предмет: <strong>${(() => {
                                     const artItem = (data.inventory || []).find(i => i.title.trim().toLowerCase() === b.artifactTitle.trim().toLowerCase());
                                     if (artItem) {
@@ -3524,17 +3530,19 @@
                               `<a href="#" class="biz-item-link" data-action="open-item" data-id="${it.id}" title="Посмотреть информацию: ${escapeHtml(it.name)}">${escapeHtml(it.name)}</a> x${it.count}`
                             ).join(', ') || 'Без предметов';
                             const topUp = bz.upgrades[bz.upgrades.length - 1] || {};
-                            const currencyMeta = {
+                            const rewardMeta = {
                               currency1: { icon: 'icon_coin.png', label: 'Монеты' },
                               currency2: { icon: 'icon_real.png', label: 'Купюры' },
-                              currency3: { icon: 'icon_pill.png', label: 'Пилюли' }
+                              currency3: { icon: 'icon_pill.png', label: 'Пилюли' },
+                              xp: { icon: 'icon_xp.png', label: 'Опыт', suffix: ' XP' }
                             };
-                            const topRewardEntry = Object.entries(currencyMeta).find(([key]) => {
+                            const topRewardEntry = Object.entries(rewardMeta).find(([key]) => {
                               const drop = topUp.drops && topUp.drops[key];
                               return drop && Number(drop.value) > 0;
                             });
                             const topReward = topRewardEntry ? topUp.drops[topRewardEntry[0]].value : 0;
                             const topRewardMeta = topRewardEntry ? topRewardEntry[1] : null;
+                            const topRewardSuffix = topRewardMeta ? topRewardMeta.suffix || '' : '';
                             const topRewardIcon = topRewardMeta
                               ? `<img src="images/ui/${topRewardMeta.icon}?v=2" class="inline-icon" alt="${topRewardMeta.label}" title="${topRewardMeta.label}"/>`
                               : '';
@@ -3547,7 +3555,7 @@
                                 </div>
 
                                 <div class="biz-summary-line">
-                                  Макс. ур: ${bz.upgrades.length} &bull; Доход: +${topReward}${topRewardIcon ? ` ${topRewardIcon}` : ''} &bull; Нужно: ${totalStr}
+                                  Макс. ур: ${bz.upgrades.length} &bull; Доход: +${Number(topReward).toLocaleString('ru-RU')}${topRewardSuffix}${topRewardIcon ? ` ${topRewardIcon}` : ''} &bull; Нужно: ${totalStr}
                                 </div>
 
                                 <button class="biz-toggle-table-btn" id="biz_btn_${bz.id}" data-action="toggle-biz" data-id="${bz.id}">
@@ -3559,6 +3567,7 @@
                                     <tr>
                                       <th>Ур.</th>
                                       <th>Требуется</th>
+                                      <th><img src="images/ui/icon_xp.png?v=2" class="inline-icon" alt="Опыт"/> Опыт</th>
                                       <th><img src="images/ui/icon_coin.png?v=2" class="inline-icon" alt="Монеты"/> Золото</th>
                                       <th><img src="images/ui/icon_pill.png?v=2" class="inline-icon" alt="Пилюли"/> Пилюли</th>
                                       <th><img src="images/ui/icon_real.png?v=2" class="inline-icon" alt="Купюры"/> Купюры</th>
@@ -3570,6 +3579,7 @@
                                         const name = invMap[it.id] || it.id;
                                         return `<a href="#" class="biz-item-link" data-action="open-item" data-id="${it.id}" title="Посмотреть информацию: ${escapeHtml(name)}">${escapeHtml(name)}</a> x${it.count}`;
                                       }).join(', ') || 'Бесплатно';
+                                      const xp = up.drops && up.drops.xp ? up.drops.xp.value : '—';
                                       const c1 = up.drops && up.drops.currency1 ? up.drops.currency1.value : '—';
                                       const c2 = up.drops && up.drops.currency2 ? up.drops.currency2.value : '—';
                                       const c3 = up.drops && up.drops.currency3 ? up.drops.currency3.value : '—';
@@ -3577,6 +3587,7 @@
                                         <tr>
                                           <td style="font-weight:700;color:#fff;">${up.level}</td>
                                           <td style="color:#f1f5f9;">${reqItems}</td>
+                                          <td style="color:var(--accent-purple);font-weight:600;">${xp}</td>
                                           <td style="color:var(--accent-gold);font-weight:600;">${c1}</td>
                                           <td style="color:var(--accent-pills);font-weight:600;">${c3}</td>
                                           <td style="color:var(--accent-green);font-weight:600;">${c2}</td>
@@ -3825,7 +3836,7 @@
 
               ${b.artifactTitle ? `
                 <div class="boss-quest-item">
-                  ${b.artifactImage ? `<img src="${b.artifactImage}" width="18" height="18" style="border-radius:2px;flex-shrink:0;" alt="Квест"/>` : ''}
+                  ${renderBossQuestItemIcon()}
                   <span>📦 Квестовый предмет: <strong>${escapeHtml(b.artifactTitle)} (${formatBossArtifactDrop(b)})</strong></span>
                 </div>
               ` : ''}
