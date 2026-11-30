@@ -1413,13 +1413,26 @@
       padding: 0.85rem 1.5rem;
       margin-top: 2rem;
       font-family: var(--font-mono);
-      font-size: 0.78rem;
-      color: var(--text-dim);
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: var(--text-muted);
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 1rem;
+    }
+
+    footer a {
+      color: inherit;
+      font-weight: inherit;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    footer a:focus-visible {
+      outline: 2px solid #7dd3fc;
+      outline-offset: 3px;
     }
 
     /* Corps Jump Bar */
@@ -2713,8 +2726,8 @@
   <button class="scroll-top-btn" id="scrollTopBtn" title="Наверх">&uarr;</button>
 
   <footer>
-    <div>Онлайн-база знаний по игре «Безумие» (Remad.me)</div>
-    <div>Все корпуса, боссы, характеристики, шансы дропа, бизнесы и работы</div>
+    <div>Не официальная онлайн-база знаний по игре «Безумие» (Remad.me)</div>
+    <div>Автор: @wzw <a href="https://dalink.to/wzw90" target="_blank" rel="noopener noreferrer">на развитие проекта</a></div>
   </footer>
 
   <script>
