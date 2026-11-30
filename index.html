@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VXgQrI0TCJWSypmjyXegw8DmZo3yCNJueuXltCtjIZc='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-OLNHE8F29zQF/evwVq5YPrBL4yOhy5QfdQ3rJSXN3KI='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3524,7 +3524,20 @@
                               `<a href="#" class="biz-item-link" data-action="open-item" data-id="${it.id}" title="Посмотреть информацию: ${escapeHtml(it.name)}">${escapeHtml(it.name)}</a> x${it.count}`
                             ).join(', ') || 'Без предметов';
                             const topUp = bz.upgrades[bz.upgrades.length - 1] || {};
-                            const topReward = topUp.drops && topUp.drops.currency1 ? topUp.drops.currency1.value : (topUp.drops && topUp.drops.currency3 ? topUp.drops.currency3.value : 0);
+                            const currencyMeta = {
+                              currency1: { icon: 'icon_coin.png', label: 'Монеты' },
+                              currency2: { icon: 'icon_real.png', label: 'Купюры' },
+                              currency3: { icon: 'icon_pill.png', label: 'Пилюли' }
+                            };
+                            const topRewardEntry = Object.entries(currencyMeta).find(([key]) => {
+                              const drop = topUp.drops && topUp.drops[key];
+                              return drop && Number(drop.value) > 0;
+                            });
+                            const topReward = topRewardEntry ? topUp.drops[topRewardEntry[0]].value : 0;
+                            const topRewardMeta = topRewardEntry ? topRewardEntry[1] : null;
+                            const topRewardIcon = topRewardMeta
+                              ? `<img src="images/ui/${topRewardMeta.icon}?v=2" class="inline-icon" alt="${topRewardMeta.label}" title="${topRewardMeta.label}"/>`
+                              : '';
 
                             return `
                               <div class="biz-card-compact">
@@ -3534,7 +3547,7 @@
                                 </div>
 
                                 <div class="biz-summary-line">
-                                  Макс. ур: ${bz.upgrades.length} &bull; Доход: +${topReward} &bull; Нужно: ${totalStr}
+                                  Макс. ур: ${bz.upgrades.length} &bull; Доход: +${topReward}${topRewardIcon ? ` ${topRewardIcon}` : ''} &bull; Нужно: ${totalStr}
                                 </div>
 
                                 <button class="biz-toggle-table-btn" id="biz_btn_${bz.id}" data-action="toggle-biz" data-id="${bz.id}">
