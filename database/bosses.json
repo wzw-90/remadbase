@@ -956,15 +956,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 223,
-        "title": "Доступ: Джинсовка [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 178,
-        "title": "Доступ: Джинсовка [Перчатки (м)]",
+        "title": "Доступ: Джинсовка [Перчатки]",
         "once": true,
         "probability": 1
       },
@@ -1121,15 +1114,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 196,
-        "title": "Доступ: Джинсовка [Аксессуары (ж)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
         "id": 187,
-        "title": "Доступ: Джинсовка [Аксессуары (м)]",
+        "title": "Доступ: Джинсовка [Аксессуары]",
         "once": true,
         "probability": 0.1
       },
@@ -1293,15 +1279,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 232,
-        "title": "Доступ: Джинсовка [Обувь (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 168,
-        "title": "Доступ: Джинсовка [Обувь (м)]",
+        "title": "Доступ: Джинсовка [Обувь]",
         "once": true,
         "probability": 1
       }
@@ -1452,14 +1431,7 @@
       {
         "type": "access_cloth",
         "id": 159,
-        "title": "Доступ: Джинсовка [Штаны (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 241,
-        "title": "Доступ: Джинсовка [Штаны (ж)]",
+        "title": "Доступ: Джинсовка [Штаны]",
         "once": true,
         "probability": 1
       },
@@ -1617,28 +1589,14 @@
       {
         "type": "access_cloth",
         "id": 205,
-        "title": "Доступ: Джинсовка [Маска (м)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
-        "id": 214,
-        "title": "Доступ: Джинсовка [Маска (ж)]",
+        "title": "Доступ: Джинсовка [Маска]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 309,
-        "title": "Доступ: Джинсовка [Головной убор (м)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
-        "id": 315,
-        "title": "Доступ: Джинсовка [Головной убор (ж)]",
+        "title": "Доступ: Джинсовка [Головной убор]",
         "once": true,
         "probability": 0.1
       },
@@ -1796,14 +1754,7 @@
       {
         "type": "access_cloth",
         "id": 150,
-        "title": "Доступ: Джинсовка [Майка (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 250,
-        "title": "Доступ: Джинсовка [Майка (ж)]",
+        "title": "Доступ: Джинсовка [Майка]",
         "once": true,
         "probability": 1
       },
@@ -1961,14 +1912,7 @@
       {
         "type": "access_cloth",
         "id": 189,
-        "title": "Доступ: Чумной доктор [Аксессуары (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 198,
-        "title": "Доступ: Дель Арте [Аксессуары (ж)]",
+        "title": "Доступ: Чумной доктор [Аксессуары]",
         "once": true,
         "probability": 1
       },
@@ -2126,14 +2070,7 @@
       {
         "type": "access_cloth",
         "id": 180,
-        "title": "Доступ: Чумной доктор [Перчатки (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 225,
-        "title": "Доступ: Дель Арте [Перчатки (ж)]",
+        "title": "Доступ: Чумной доктор [Перчатки]",
         "once": true,
         "probability": 1
       }
@@ -2284,14 +2221,7 @@
       {
         "type": "access_cloth",
         "id": 152,
-        "title": "Доступ: Чумной доктор [Майка (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 252,
-        "title": "Доступ: Дель Арте [Майка (ж)]",
+        "title": "Доступ: Чумной доктор [Майка]",
         "once": true,
         "probability": 1
       },
@@ -2449,14 +2379,7 @@
       {
         "type": "access_cloth",
         "id": 161,
-        "title": "Доступ: Чумной доктор [Штаны (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 243,
-        "title": "Доступ: Дель Арте [Штаны (ж)]",
+        "title": "Доступ: Чумной доктор [Штаны]",
         "once": true,
         "probability": 1
       },
@@ -2614,14 +2537,7 @@
       {
         "type": "access_cloth",
         "id": 207,
-        "title": "Доступ: Чумной доктор [Маска (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 216,
-        "title": "Доступ: Дель Арте [Маска (ж)]",
+        "title": "Доступ: Чумной доктор [Маска]",
         "once": true,
         "probability": 1
       },
@@ -2786,28 +2702,14 @@
       {
         "type": "access_cloth",
         "id": 170,
-        "title": "Доступ: Чумной доктор [Обувь (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 234,
-        "title": "Доступ: Дель Арте [Обувь (ж)]",
+        "title": "Доступ: Чумной доктор [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 324,
-        "title": "Доступ: Чумной доктор [Головной убор (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 334,
-        "title": "Доступ: Дель Арте [Головной убор (ж)]",
+        "title": "Доступ: Чумной доктор [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -2964,29 +2866,29 @@
       },
       {
         "type": "access_cloth",
-        "id": 422,
-        "title": "Доступ: Лохмотья [Майка (ж)]",
+        "id": 429,
+        "title": "Доступ: Лохмотья [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 430,
-        "title": "Доступ: Лохмотья [Штаны (м)]",
+        "title": "Доступ: Лохмотья [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 462,
-        "title": "Доступ: Биомех [Головной убор (м)]",
+        "title": "Доступ: Биомех [Головной убор]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 472,
-        "title": "Доступ: Биомех [Обувь (ж)]",
+        "id": 465,
+        "title": "Доступ: Биомех [Обувь]",
         "once": true,
         "probability": 1
       },
@@ -3001,13 +2903,6 @@
         "type": "access_room",
         "id": 14,
         "title": "Доступ: Палата «Прачечная»",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 468,
-        "title": "Доступ: Биомех [Головной убор (ж)]",
         "once": true,
         "probability": 1
       }
@@ -3073,29 +2968,29 @@
       },
       {
         "type": "access_cloth",
-        "id": 423,
-        "title": "Доступ: Лохмотья [Штаны (ж)]",
+        "id": 430,
+        "title": "Доступ: Лохмотья [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 431,
-        "title": "Доступ: Лохмотья [Обувь (м)]",
+        "title": "Доступ: Лохмотья [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 463,
-        "title": "Доступ: Биомех [Маска (м)]",
+        "title": "Доступ: Биомех [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 474,
-        "title": "Доступ: Биомех [Майка (ж)]",
+        "id": 467,
+        "title": "Доступ: Биомех [Майка]",
         "once": true,
         "probability": 1
       },
@@ -3259,29 +3154,29 @@
       },
       {
         "type": "access_cloth",
-        "id": 424,
-        "title": "Доступ: Лохмотья [Обувь (ж)]",
+        "id": 431,
+        "title": "Доступ: Лохмотья [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 433,
-        "title": "Доступ: Лохмотья [Аксессуары (м)]",
+        "title": "Доступ: Лохмотья [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 475,
-        "title": "Доступ: Биомех [Аксессуары (м)]",
+        "title": "Доступ: Биомех [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 471,
-        "title": "Доступ: Биомех [Перчатки (ж)]",
+        "id": 464,
+        "title": "Доступ: Биомех [Перчатки]",
         "once": true,
         "probability": 1
       }
@@ -3431,43 +3326,43 @@
       },
       {
         "type": "access_cloth",
-        "id": 426,
-        "title": "Доступ: Лохмотья [Аксессуары (ж)]",
+        "id": 433,
+        "title": "Доступ: Лохмотья [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 432,
-        "title": "Доступ: Лохмотья [Перчатки (м)]",
+        "title": "Доступ: Лохмотья [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 469,
-        "title": "Доступ: Биомех [Маска (ж)]",
+        "id": 463,
+        "title": "Доступ: Биомех [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 465,
-        "title": "Доступ: Биомех [Обувь (м)]",
+        "title": "Доступ: Биомех [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 470,
-        "title": "Доступ: Биомех [Аксессуары (ж)]",
+        "id": 475,
+        "title": "Доступ: Биомех [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 464,
-        "title": "Доступ: Биомех [Перчатки (м)]",
+        "title": "Доступ: Биомех [Перчатки]",
         "once": true,
         "probability": 1
       },
@@ -3624,29 +3519,29 @@
       },
       {
         "type": "access_cloth",
-        "id": 428,
-        "title": "Доступ: Лохмотья [Головной убор (ж)]",
+        "id": 435,
+        "title": "Доступ: Лохмотья [Головной убор]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 425,
-        "title": "Доступ: Лохмотья [Перчатки (ж)]",
+        "id": 432,
+        "title": "Доступ: Лохмотья [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 434,
-        "title": "Доступ: Лохмотья [Маска (м)]",
+        "title": "Доступ: Лохмотья [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 467,
-        "title": "Доступ: Биомех [Майка (м)]",
+        "title": "Доступ: Биомех [Майка]",
         "once": true,
         "probability": 1
       },
@@ -3810,8 +3705,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 427,
-        "title": "Доступ: Лохмотья [Маска (ж)]",
+        "id": 434,
+        "title": "Доступ: Лохмотья [Маска]",
         "once": true,
         "probability": 1
       },
@@ -3825,28 +3720,21 @@
       {
         "type": "access_cloth",
         "id": 429,
-        "title": "Доступ: Лохмотья [Майка (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 473,
-        "title": "Доступ: Биомех [Штаны (ж)]",
+        "title": "Доступ: Лохмотья [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 466,
-        "title": "Доступ: Биомех [Штаны (м)]",
+        "title": "Доступ: Биомех [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 435,
-        "title": "Доступ: Лохмотья [Головной убор (м)]",
+        "title": "Доступ: Лохмотья [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -4004,14 +3892,7 @@
       {
         "type": "access_cloth",
         "id": 172,
-        "title": "Доступ: Кибер-костюм [Обувь (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 229,
-        "title": "Доступ: Кибер-костюм [Обувь (ж)]",
+        "title": "Доступ: Кибер-костюм [Обувь]",
         "once": true,
         "probability": 1
       },
@@ -4169,14 +4050,7 @@
       {
         "type": "access_cloth",
         "id": 202,
-        "title": "Доступ: Кибер-костюм [Маска (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 211,
-        "title": "Доступ: Кибер-костюм [Маска (ж)]",
+        "title": "Доступ: Кибер-костюм [Маска]",
         "once": true,
         "probability": 1
       }
@@ -4326,15 +4200,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 193,
-        "title": "Доступ: Кибер-костюм [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 184,
-        "title": "Доступ: Кибер-костюм [Аксессуары (м)]",
+        "title": "Доступ: Кибер-костюм [Аксессуары]",
         "once": true,
         "probability": 1
       },
@@ -4506,14 +4373,7 @@
       {
         "type": "access_cloth",
         "id": 156,
-        "title": "Доступ: Кибер-костюм [Штаны (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 238,
-        "title": "Доступ: Кибер-костюм [Штаны (ж)]",
+        "title": "Доступ: Кибер-костюм [Штаны]",
         "once": true,
         "probability": 1
       },
@@ -4685,28 +4545,14 @@
       {
         "type": "access_cloth",
         "id": 405,
-        "title": "Доступ: Кибер-костюм [Головной убор (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 399,
-        "title": "Доступ: Кибер-костюм [Головной убор (ж)]",
+        "title": "Доступ: Кибер-костюм [Головной убор]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 551,
-        "title": "Доступ: Киберчервь [Животное (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 563,
-        "title": "Доступ: Киберчервь [Животное (ж)]",
+        "title": "Доступ: Киберчервь [Животное]",
         "once": true,
         "probability": 1
       },
@@ -4864,28 +4710,14 @@
       {
         "type": "access_cloth",
         "id": 147,
-        "title": "Доступ: Кибер-костюм [Майка (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 247,
-        "title": "Доступ: Кибер-костюм [Майка (ж)]",
+        "title": "Доступ: Кибер-костюм [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 175,
-        "title": "Доступ: Кибер-костюм [Перчатки (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 220,
-        "title": "Доступ: Кибер-костюм [Перчатки (ж)]",
+        "title": "Доступ: Кибер-костюм [Перчатки]",
         "once": true,
         "probability": 1
       },
@@ -5042,15 +4874,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 659,
-        "title": "Доступ: Голый [Майка (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 666,
-        "title": "Доступ: Голый [Майка (м)]",
+        "title": "Доступ: Голый [Майка]",
         "once": true,
         "probability": 1
       },
@@ -5207,15 +5032,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 660,
-        "title": "Доступ: Голый [Штаны (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 667,
-        "title": "Доступ: Голый [Штаны (м)]",
+        "title": "Доступ: Голый [Штаны]",
         "once": true,
         "probability": 1
       },
@@ -5387,14 +5205,7 @@
       {
         "type": "access_cloth",
         "id": 668,
-        "title": "Доступ: Голый [Обувь (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 661,
-        "title": "Доступ: Голый [Обувь (ж)]",
+        "title": "Доступ: Голый [Обувь]",
         "once": true,
         "probability": 1
       },
@@ -5551,15 +5362,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 662,
-        "title": "Доступ: Голый [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 669,
-        "title": "Доступ: Голый [Перчатки (м)]",
+        "title": "Доступ: Голый [Перчатки]",
         "once": true,
         "probability": 1
       },
@@ -5723,15 +5527,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 663,
-        "title": "Доступ: Голый [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 670,
-        "title": "Доступ: Голый [Аксессуары (м)]",
+        "title": "Доступ: Голый [Аксессуары]",
         "once": true,
         "probability": 1
       },
@@ -5888,29 +5685,15 @@
       },
       {
         "type": "access_cloth",
-        "id": 664,
-        "title": "Доступ: Голый [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 665,
-        "title": "Доступ: Голый [Головной убор (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
         "id": 671,
-        "title": "Доступ: Голый [Маска (м)]",
+        "title": "Доступ: Голый [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 672,
-        "title": "Доступ: Голый [Головной убор (м)]",
+        "title": "Доступ: Голый [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -5997,113 +5780,57 @@
       },
       {
         "type": "access_cloth",
-        "id": 377,
-        "title": "Доступ: Снежная Королева [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 378,
-        "title": "Доступ: Снежная Королева [Обувь (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 380,
-        "title": "Доступ: Снежная Королева [Майка (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 381,
-        "title": "Доступ: Снежная Королева [Головной убор (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 382,
-        "title": "Доступ: Снежная Королева [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 383,
-        "title": "Доступ: Снежная Королева [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 384,
-        "title": "Доступ: Снежище [Майка (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 385,
-        "title": "Доступ: Снежище [Штаны (м)]",
+        "id": 387,
+        "title": "Доступ: Снежище [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 386,
-        "title": "Доступ: Снежище [Обувь (м)]",
+        "title": "Доступ: Снежище [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 387,
-        "title": "Доступ: Снежище [Перчатки (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 388,
-        "title": "Доступ: Снежище [Аксессуары (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 389,
-        "title": "Доступ: Снежище [Маска (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 379,
-        "title": "Доступ: Снежная Королева [Штаны (ж)]",
+        "id": 384,
+        "title": "Доступ: Снежище [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 390,
-        "title": "Доступ: Снежище [Головной убор (м)]",
+        "title": "Доступ: Снежище [Головной убор]",
+        "once": true,
+        "probability": 1
+      },
+      {
+        "type": "access_cloth",
+        "id": 389,
+        "title": "Доступ: Снежище [Маска]",
+        "once": true,
+        "probability": 1
+      },
+      {
+        "type": "access_cloth",
+        "id": 388,
+        "title": "Доступ: Снежище [Аксессуары]",
+        "once": true,
+        "probability": 1
+      },
+      {
+        "type": "access_cloth",
+        "id": 385,
+        "title": "Доступ: Снежище [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1108,
-        "title": "Доступ: Йети [Животное (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1109,
-        "title": "Доступ: Йети [Животное (ж)]",
+        "title": "Доступ: Йети [Животное]",
         "once": true,
         "probability": 1
       }
@@ -6163,112 +5890,56 @@
       {
         "type": "access_cloth",
         "id": 613,
-        "title": "Доступ: Крик [Майка (м)]",
+        "title": "Доступ: Крик [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 614,
-        "title": "Доступ: Крик [Штаны (м)]",
+        "title": "Доступ: Крик [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 615,
-        "title": "Доступ: Крик [Обувь (м)]",
+        "title": "Доступ: Крик [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 616,
-        "title": "Доступ: Крик [Перчатки (м)]",
+        "title": "Доступ: Крик [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 617,
-        "title": "Доступ: Крик [Аксессуары (м)]",
+        "title": "Доступ: Крик [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 618,
-        "title": "Доступ: Крик [Маска (м)]",
+        "title": "Доступ: Крик [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 619,
-        "title": "Доступ: Крик [Головной убор (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 620,
-        "title": "Доступ: Крик [Майка (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 621,
-        "title": "Доступ: Крик [Штаны (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 622,
-        "title": "Доступ: Крик [Обувь (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 623,
-        "title": "Доступ: Крик [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 624,
-        "title": "Доступ: Крик [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 625,
-        "title": "Доступ: Крик [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 626,
-        "title": "Доступ: Крик [Головной убор (ж)]",
+        "title": "Доступ: Крик [Головной убор]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 628,
-        "title": "Доступ: Зубастик [Животное (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 630,
-        "title": "Доступ: Зубастик [Животное (ж)]",
+        "title": "Доступ: Зубастик [Животное]",
         "once": true,
         "probability": 1
       },
@@ -6349,49 +6020,49 @@
       {
         "type": "access_cloth",
         "id": 1572,
-        "title": "Доступ: Супермен [Майка (м)]",
+        "title": "Доступ: Супермен [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1580,
-        "title": "Доступ: Супервумен [Штаны (ж)]",
+        "id": 1573,
+        "title": "Доступ: Супермен [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1574,
-        "title": "Доступ: Супермен [Обувь (м)]",
+        "title": "Доступ: Супермен [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1582,
-        "title": "Доступ: Супервумен [Перчатки (ж)]",
+        "id": 1575,
+        "title": "Доступ: Супермен [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1576,
-        "title": "Доступ: Супермен [Аксессуары (м)]",
+        "title": "Доступ: Супермен [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1584,
-        "title": "Доступ: Супервумен [Маска (ж)]",
+        "id": 1577,
+        "title": "Доступ: Супермен [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1578,
-        "title": "Доступ: Супермен [Головной убор (м)]",
+        "title": "Доступ: Супермен [Головной убор]",
         "once": true,
         "probability": 1
       }
@@ -6464,50 +6135,50 @@
       },
       {
         "type": "access_cloth",
-        "id": 1579,
-        "title": "Доступ: Супервумен [Майка (ж)]",
+        "id": 1572,
+        "title": "Доступ: Супермен [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1573,
-        "title": "Доступ: Супермен [Штаны (м)]",
+        "title": "Доступ: Супермен [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1581,
-        "title": "Доступ: Супервумен [Обувь (ж)]",
+        "id": 1574,
+        "title": "Доступ: Супермен [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1575,
-        "title": "Доступ: Супермен [Перчатки (м)]",
+        "title": "Доступ: Супермен [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1583,
-        "title": "Доступ: Супервумен [Аксессуары (ж)]",
+        "id": 1576,
+        "title": "Доступ: Супермен [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1577,
-        "title": "Доступ: Супермен [Маска (м)]",
+        "title": "Доступ: Супермен [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1585,
-        "title": "Доступ: Супервумен [Головной убор (ж)]",
+        "id": 1578,
+        "title": "Доступ: Супермен [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -6602,112 +6273,56 @@
       {
         "type": "access_cloth",
         "id": 1724,
-        "title": "Доступ: Бафомет [Майка (м)]",
+        "title": "Доступ: Бафомет [Майка]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1725,
-        "title": "Доступ: Бафомет [Штаны (м)]",
+        "title": "Доступ: Бафомет [Штаны]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1726,
-        "title": "Доступ: Бафомет [Обувь (м)]",
+        "title": "Доступ: Бафомет [Обувь]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1727,
-        "title": "Доступ: Бафомет [Перчатки (м)]",
+        "title": "Доступ: Бафомет [Перчатки]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1728,
-        "title": "Доступ: Бафомет [Аксессуары (м)]",
+        "title": "Доступ: Бафомет [Аксессуары]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1729,
-        "title": "Доступ: Бафомет [Маска (м)]",
+        "title": "Доступ: Бафомет [Маска]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1730,
-        "title": "Доступ: Бафомет [Головной убор (м)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1731,
-        "title": "Доступ: Бафомет [Майка (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1732,
-        "title": "Доступ: Бафомет [Штаны (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1733,
-        "title": "Доступ: Бафомет [Обувь (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1734,
-        "title": "Доступ: Бафомет [Перчатки (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1735,
-        "title": "Доступ: Бафомет [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1736,
-        "title": "Доступ: Бафомет [Маска (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1737,
-        "title": "Доступ: Бафомет [Головной убор (ж)]",
+        "title": "Доступ: Бафомет [Головной убор]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1738,
-        "title": "Доступ: Имп [Животное (м)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1739,
-        "title": "Доступ: Имп [Животное (ж)]",
+        "title": "Доступ: Имп [Животное]",
         "once": true,
         "probability": 1.5
       },
@@ -6872,98 +6487,49 @@
       {
         "type": "access_cloth",
         "id": 799,
-        "title": "Доступ: Гайвер [Майка (м)]",
+        "title": "Доступ: Гайвер [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 800,
-        "title": "Доступ: Гайвер [Штаны (м)]",
+        "title": "Доступ: Гайвер [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 801,
-        "title": "Доступ: Гайвер [Обувь (м)]",
+        "title": "Доступ: Гайвер [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 802,
-        "title": "Доступ: Гайвер [Перчатки (м)]",
+        "title": "Доступ: Гайвер [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 803,
-        "title": "Доступ: Гайвер [Аксессуары (м)]",
+        "title": "Доступ: Гайвер [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 804,
-        "title": "Доступ: Гайвер [Маска (м)]",
+        "title": "Доступ: Гайвер [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 805,
-        "title": "Доступ: Гайвер [Головной убор (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 806,
-        "title": "Доступ: Гайвер [Майка (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 807,
-        "title": "Доступ: Гайвер [Штаны (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 808,
-        "title": "Доступ: Гайвер [Обувь (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 809,
-        "title": "Доступ: Гайвер [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 810,
-        "title": "Доступ: Гайвер [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 811,
-        "title": "Доступ: Гайвер [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 812,
-        "title": "Доступ: Гайвер [Головной убор (ж)]",
+        "title": "Доступ: Гайвер [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -7044,56 +6610,56 @@
       {
         "type": "access_cloth",
         "id": 969,
-        "title": "Доступ: Носферату [Майка (м)]",
+        "title": "Доступ: Носферату [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 970,
-        "title": "Доступ: Носферату [Штаны (м)]",
+        "title": "Доступ: Носферату [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 971,
-        "title": "Доступ: Носферату [Обувь (м)]",
+        "title": "Доступ: Носферату [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 972,
-        "title": "Доступ: Носферату [Перчатки (м)]",
+        "title": "Доступ: Носферату [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 973,
-        "title": "Доступ: Носферату [Аксессуары (м)]",
+        "title": "Доступ: Носферату [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 974,
-        "title": "Доступ: Носферату [Маска (м)]",
+        "title": "Доступ: Носферату [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 975,
-        "title": "Доступ: Носферату [Головной убор (м)]",
+        "title": "Доступ: Носферату [Головной убор]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 976,
-        "title": "Доступ: Король тыкв [Животное (м)]",
+        "title": "Доступ: Король тыкв [Животное]",
         "once": true,
         "probability": 1
       },
@@ -7101,62 +6667,6 @@
         "type": "access_weapon",
         "id": 977,
         "title": "Доступ: Оружие «Деревянный крест»",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 978,
-        "title": "Доступ: Носферату [Майка (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 979,
-        "title": "Доступ: Носферату [Штаны (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 980,
-        "title": "Доступ: Носферату [Обувь (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 981,
-        "title": "Доступ: Носферату [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 982,
-        "title": "Доступ: Носферату [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 983,
-        "title": "Доступ: Носферату [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 984,
-        "title": "Доступ: Носферату [Головной убор (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 985,
-        "title": "Доступ: Король тыкв [Животное (ж)]",
         "once": true,
         "probability": 1
       },
@@ -7251,28 +6761,14 @@
       {
         "type": "access_cloth",
         "id": 1472,
-        "title": "Доступ: Хамелеон [Животное (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1473,
-        "title": "Доступ: Хамелеон [Животное (ж)]",
+        "title": "Доступ: Хамелеон [Животное]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1570,
-        "title": "Доступ: Дверг [Животное (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1571,
-        "title": "Доступ: Дверг [Животное (ж)]",
+        "title": "Доступ: Дверг [Животное]",
         "once": true,
         "probability": 1
       }
@@ -7332,7 +6828,7 @@
       {
         "type": "access_cloth",
         "id": 1132,
-        "title": "Доступ: R2D2 [Животное (м)]",
+        "title": "Доступ: R2D2 [Животное]",
         "once": true,
         "probability": 25
       },
@@ -7405,8 +6901,8 @@
       },
       {
         "type": "access_cloth",
-        "id": 1133,
-        "title": "Доступ: R2D2 [Животное (ж)]",
+        "id": 1132,
+        "title": "Доступ: R2D2 [Животное]",
         "once": true,
         "probability": 25
       },
@@ -7501,14 +6997,7 @@
       {
         "type": "access_cloth",
         "id": 1740,
-        "title": "Доступ: Серпент [Животное (м)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1741,
-        "title": "Доступ: Серпент [Животное (ж)]",
+        "title": "Доступ: Серпент [Животное]",
         "once": true,
         "probability": 1.5
       },
@@ -7571,98 +7060,49 @@
       {
         "type": "access_cloth",
         "id": 1870,
-        "title": "Доступ: Гидралиск [Майка (м)]",
+        "title": "Доступ: Гидралиск [Майка]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1871,
-        "title": "Доступ: Гидралиск [Штаны (м)]",
+        "title": "Доступ: Гидралиск [Штаны]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1872,
-        "title": "Доступ: Гидралиск [Обувь (м)]",
+        "title": "Доступ: Гидралиск [Обувь]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1873,
-        "title": "Доступ: Гидралиск [Перчатки (м)]",
+        "title": "Доступ: Гидралиск [Перчатки]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1874,
-        "title": "Доступ: Гидралиск [Аксессуары (м)]",
+        "title": "Доступ: Гидралиск [Аксессуары]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1875,
-        "title": "Доступ: Гидралиск [Маска (м)]",
+        "title": "Доступ: Гидралиск [Маска]",
         "once": true,
         "probability": 1.5
       },
       {
         "type": "access_cloth",
         "id": 1876,
-        "title": "Доступ: Гидралиск [Головной убор (м)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1877,
-        "title": "Доступ: Гидралиск [Майка (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1878,
-        "title": "Доступ: Гидралиск [Штаны (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1879,
-        "title": "Доступ: Гидралиск [Обувь (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1880,
-        "title": "Доступ: Гидралиск [Перчатки (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1881,
-        "title": "Доступ: Гидралиск [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1882,
-        "title": "Доступ: Гидралиск [Маска (ж)]",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1883,
-        "title": "Доступ: Гидралиск [Головной убор (ж)]",
+        "title": "Доступ: Гидралиск [Головной убор]",
         "once": true,
         "probability": 1.5
       }
@@ -7722,98 +7162,49 @@
       {
         "type": "access_cloth",
         "id": 1110,
-        "title": "Доступ: Инквизитор [Майка (м)]",
+        "title": "Доступ: Инквизитор [Майка]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1111,
-        "title": "Доступ: Инквизитор [Штаны (м)]",
+        "title": "Доступ: Инквизитор [Штаны]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1112,
-        "title": "Доступ: Инквизитор [Обувь (м)]",
+        "title": "Доступ: Инквизитор [Обувь]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1113,
-        "title": "Доступ: Инквизитор [Перчатки (м)]",
+        "title": "Доступ: Инквизитор [Перчатки]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1114,
-        "title": "Доступ: Инквизитор [Аксессуары (м)]",
+        "title": "Доступ: Инквизитор [Аксессуары]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1115,
-        "title": "Доступ: Инквизитор [Маска (м)]",
+        "title": "Доступ: Инквизитор [Маска]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1116,
-        "title": "Доступ: Инквизитор [Головной убор (м)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1117,
-        "title": "Доступ: Инквизитор [Майка (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1118,
-        "title": "Доступ: Инквизитор [Штаны (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1119,
-        "title": "Доступ: Инквизитор [Аксессуары (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1120,
-        "title": "Доступ: Инквизитор [Обувь (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1121,
-        "title": "Доступ: Инквизитор [Перчатки (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1122,
-        "title": "Доступ: Инквизитор [Маска (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1123,
-        "title": "Доступ: Инквизитор [Головной убор (ж)]",
+        "title": "Доступ: Инквизитор [Головной убор]",
         "once": true,
         "probability": 10
       },
@@ -7992,112 +7383,56 @@
       {
         "type": "access_cloth",
         "id": 1456,
-        "title": "Доступ: Беовульф [Майка (м)]",
+        "title": "Доступ: Беовульф [Майка]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1457,
-        "title": "Доступ: Беовульф [Штаны (м)]",
+        "title": "Доступ: Беовульф [Штаны]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1458,
-        "title": "Доступ: Беовульф [Обувь (м)]",
+        "title": "Доступ: Беовульф [Обувь]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1459,
-        "title": "Доступ: Беовульф [Перчатки (м)]",
+        "title": "Доступ: Беовульф [Перчатки]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1460,
-        "title": "Доступ: Беовульф [Аксессуары (м)]",
+        "title": "Доступ: Беовульф [Аксессуары]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1461,
-        "title": "Доступ: Беовульф [Маска (м)]",
+        "title": "Доступ: Беовульф [Маска]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1462,
-        "title": "Доступ: Беовульф [Головной убор (м)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1463,
-        "title": "Доступ: Беовульф [Майка (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1464,
-        "title": "Доступ: Беовульф [Штаны (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1465,
-        "title": "Доступ: Беовульф [Обувь (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1466,
-        "title": "Доступ: Беовульф [Перчатки (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1467,
-        "title": "Доступ: Беовульф [Аксессуары (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1468,
-        "title": "Доступ: Беовульф [Маска (ж)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1469,
-        "title": "Доступ: Беовульф [Головной убор (ж)]",
+        "title": "Доступ: Беовульф [Головной убор]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1470,
-        "title": "Доступ: Беовульф [Животное (м)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1471,
-        "title": "Доступ: Беовульф [Животное (ж)]",
+        "title": "Доступ: Беовульф [Животное]",
         "once": true,
         "probability": 10
       },
@@ -8164,98 +7499,49 @@
       {
         "type": "access_cloth",
         "id": 1336,
-        "title": "Доступ: Халк [Майка (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1337,
-        "title": "Доступ: Халк [Майка (ж)]",
+        "title": "Доступ: Халк [Майка]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1338,
-        "title": "Доступ: Халк [Штаны (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1339,
-        "title": "Доступ: Халк [Штаны (ж)]",
+        "title": "Доступ: Халк [Штаны]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1340,
-        "title": "Доступ: Халк [Обувь (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1341,
-        "title": "Доступ: Халк [Обувь (ж)]",
+        "title": "Доступ: Халк [Обувь]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1342,
-        "title": "Доступ: Халк [Перчатки (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1343,
-        "title": "Доступ: Халк [Перчатки (ж)]",
+        "title": "Доступ: Халк [Перчатки]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1344,
-        "title": "Доступ: Халк [Аксессуары (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1345,
-        "title": "Доступ: Халк [Аксессуары (ж)]",
+        "title": "Доступ: Халк [Аксессуары]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1346,
-        "title": "Доступ: Халк [Маска (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1347,
-        "title": "Доступ: Халк [Маска (ж)]",
+        "title": "Доступ: Халк [Маска]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1348,
-        "title": "Доступ: Халк [Головной убор (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1349,
-        "title": "Доступ: Халк [Головной убор (ж)]",
+        "title": "Доступ: Халк [Головной убор]",
         "once": true,
         "probability": 5
       },
@@ -8322,98 +7608,49 @@
       {
         "type": "access_cloth",
         "id": 1322,
-        "title": "Доступ: Росомаха [Майка (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1323,
-        "title": "Доступ: Росомаха [Майка (ж)]",
+        "title": "Доступ: Росомаха [Майка]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1324,
-        "title": "Доступ: Росомаха [Штаны (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1325,
-        "title": "Доступ: Росомаха [Штаны (ж)]",
+        "title": "Доступ: Росомаха [Штаны]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1326,
-        "title": "Доступ: Росомаха [Обувь (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1327,
-        "title": "Доступ: Росомаха [Обувь (ж)]",
+        "title": "Доступ: Росомаха [Обувь]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1328,
-        "title": "Доступ: Росомаха [Перчатки (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1329,
-        "title": "Доступ: Росомаха [Перчатки (ж)]",
+        "title": "Доступ: Росомаха [Перчатки]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1330,
-        "title": "Доступ: Росомаха [Аксессуары (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1331,
-        "title": "Доступ: Росомаха [Аксессуары (ж)]",
+        "title": "Доступ: Росомаха [Аксессуары]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1332,
-        "title": "Доступ: Росомаха [Маска (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1333,
-        "title": "Доступ: Росомаха [Маска (ж)]",
+        "title": "Доступ: Росомаха [Маска]",
         "once": true,
         "probability": 5
       },
       {
         "type": "access_cloth",
         "id": 1334,
-        "title": "Доступ: Росомаха [Головной убор (м)]",
-        "once": true,
-        "probability": 5
-      },
-      {
-        "type": "access_cloth",
-        "id": 1335,
-        "title": "Доступ: Росомаха [Головной убор (ж)]",
+        "title": "Доступ: Росомаха [Головной убор]",
         "once": true,
         "probability": 5
       },
@@ -8550,98 +7787,49 @@
       {
         "type": "access_cloth",
         "id": 1884,
-        "title": "Доступ: Hamato Yoshi [Майка (м)]",
+        "title": "Доступ: Hamato Yoshi [Майка]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1885,
-        "title": "Доступ: Hamato Yoshi [Штаны (м)]",
+        "title": "Доступ: Hamato Yoshi [Штаны]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1886,
-        "title": "Доступ: Hamato Yoshi [Обувь (м)]",
+        "title": "Доступ: Hamato Yoshi [Обувь]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1887,
-        "title": "Доступ: Hamato Yoshi [Перчатки (м)]",
+        "title": "Доступ: Hamato Yoshi [Перчатки]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1888,
-        "title": "Доступ: Hamato Yoshi [Аксессуары (м)]",
+        "title": "Доступ: Hamato Yoshi [Аксессуары]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1889,
-        "title": "Доступ: Hamato Yoshi [Маска (м)]",
+        "title": "Доступ: Hamato Yoshi [Маска]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1890,
-        "title": "Доступ: Hamato Yoshi [Головной убор (м)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1891,
-        "title": "Доступ: Hamato Yoshi [Майка (ж)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1892,
-        "title": "Доступ: Hamato Yoshi [Штаны (ж)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1893,
-        "title": "Доступ: Hamato Yoshi [Обувь (ж)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1894,
-        "title": "Доступ: Hamato Yoshi [Перчатки (ж)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1895,
-        "title": "Доступ: Hamato Yoshi [Аксессуары (ж)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1896,
-        "title": "Доступ: Hamato Yoshi [Маска (ж)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1897,
-        "title": "Доступ: Hamato Yoshi [Головной убор (ж)]",
+        "title": "Доступ: Hamato Yoshi [Головной убор]",
         "once": true,
         "probability": 0.01
       }
@@ -9547,98 +8735,49 @@
       {
         "type": "access_cloth",
         "id": 831,
-        "title": "Доступ: Палач [Майка (м)]",
+        "title": "Доступ: Палач [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 832,
-        "title": "Доступ: Палач [Штаны (м)]",
+        "title": "Доступ: Палач [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 833,
-        "title": "Доступ: Палач [Обувь (м)]",
+        "title": "Доступ: Палач [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 834,
-        "title": "Доступ: Палач [Перчатки (м)]",
+        "title": "Доступ: Палач [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 835,
-        "title": "Доступ: Палач [Аксессуары (м)]",
+        "title": "Доступ: Палач [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 836,
-        "title": "Доступ: Палач [Маска (м)]",
+        "title": "Доступ: Палач [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 837,
-        "title": "Доступ: Палач [Головной убор (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 838,
-        "title": "Доступ: Палач [Майка (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 839,
-        "title": "Доступ: Палач [Штаны (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 840,
-        "title": "Доступ: Палач [Обувь (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 841,
-        "title": "Доступ: Палач [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 842,
-        "title": "Доступ: Палач [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 843,
-        "title": "Доступ: Палач [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 844,
-        "title": "Доступ: Палач [Головной убор (ж)]",
+        "title": "Доступ: Палач [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -10565,98 +9704,49 @@
       {
         "type": "access_cloth",
         "id": 901,
-        "title": "Доступ: Лич [Майка (м)]",
+        "title": "Доступ: Лич [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 902,
-        "title": "Доступ: Лич [Штаны (м)]",
+        "title": "Доступ: Лич [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 903,
-        "title": "Доступ: Лич [Обувь (м)]",
+        "title": "Доступ: Лич [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 904,
-        "title": "Доступ: Лич [Перчатки (м)]",
+        "title": "Доступ: Лич [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 905,
-        "title": "Доступ: Лич [Аксессуары (м)]",
+        "title": "Доступ: Лич [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 906,
-        "title": "Доступ: Лич [Маска (м)]",
+        "title": "Доступ: Лич [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 907,
-        "title": "Доступ: Лич [Головной убор (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 908,
-        "title": "Доступ: Лич [Майка (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 909,
-        "title": "Доступ: Лич [Штаны (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 910,
-        "title": "Доступ: Лич [Обувь (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 911,
-        "title": "Доступ: Лич [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 912,
-        "title": "Доступ: Лич [Аксессуары (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 913,
-        "title": "Доступ: Лич [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 914,
-        "title": "Доступ: Лич [Головной убор (ж)]",
+        "title": "Доступ: Лич [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -10834,29 +9924,22 @@
       },
       {
         "type": "access_cloth",
-        "id": 1166,
-        "title": "Доступ: Кирка [Оружие (ж)]",
+        "id": 1165,
+        "title": "Доступ: Кирка [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1199,
-        "title": "Доступ: Лансер [Оружие (м)]",
+        "title": "Доступ: Лансер [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1193,
-        "title": "Доступ: Череподробитель [Оружие (м)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1200,
-        "title": "Доступ: Лансер [Оружие (ж)]",
+        "title": "Доступ: Череподробитель [Оружие]",
         "once": true,
         "probability": 10
       }
@@ -11522,29 +10605,29 @@
       },
       {
         "type": "access_cloth",
-        "id": 1194,
-        "title": "Доступ: Череподробитель [Оружие (ж)]",
+        "id": 1193,
+        "title": "Доступ: Череподробитель [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1201,
-        "title": "Доступ: Конфета [Оружие (м)]",
+        "title": "Доступ: Конфета [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1204,
-        "title": "Доступ: Череп [Оружие (ж)]",
+        "id": 1203,
+        "title": "Доступ: Череп [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1197,
-        "title": "Доступ: Алебарда [Оружие (м)]",
+        "title": "Доступ: Алебарда [Оружие]",
         "once": true,
         "probability": 10
       }
@@ -11702,42 +10785,35 @@
       {
         "type": "access_cloth",
         "id": 1195,
-        "title": "Доступ: Моргенштерн Greenlight Edition [Оружие (м)]",
+        "title": "Доступ: Моргенштерн Greenlight Edition [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1202,
-        "title": "Доступ: Конфета [Оружие (ж)]",
+        "id": 1201,
+        "title": "Доступ: Конфета [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1198,
-        "title": "Доступ: Алебарда [Оружие (ж)]",
+        "id": 1197,
+        "title": "Доступ: Алебарда [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1205,
-        "title": "Доступ: Трезубец [Оружие (м)]",
-        "once": true,
-        "probability": 10
-      },
-      {
-        "type": "access_cloth",
-        "id": 1196,
-        "title": "Доступ: Моргенштерн Greenlight Edition [Оружие (ж)]",
+        "title": "Доступ: Трезубец [Оружие]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1203,
-        "title": "Доступ: Череп [Оружие (м)]",
+        "title": "Доступ: Череп [Оружие]",
         "once": true,
         "probability": 10
       },
@@ -11902,14 +10978,7 @@
       {
         "type": "access_cloth",
         "id": 1309,
-        "title": "Доступ: Чихуахуа [Животное (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1310,
-        "title": "Доступ: Чихуахуа [Животное (ж)]",
+        "title": "Доступ: Чихуахуа [Животное]",
         "once": true,
         "probability": 3
       }
@@ -12225,56 +11294,49 @@
       {
         "type": "access_cloth",
         "id": 1225,
-        "title": "Доступ: Ручная пила [Оружие (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1232,
-        "title": "Доступ: Утка всевластия [Оружие (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1227,
-        "title": "Доступ: Серп [Оружие (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1234,
-        "title": "Доступ: Колючий друг [Оружие (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1229,
-        "title": "Доступ: Убийственная курица [Оружие (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1236,
-        "title": "Доступ: Колесо любви [Оружие (ж)]",
+        "title": "Доступ: Ручная пила [Оружие]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1231,
-        "title": "Доступ: Утка всевластия [Оружие (м)]",
+        "title": "Доступ: Утка всевластия [Оружие]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1238,
-        "title": "Доступ: Успокоительное [Оружие (ж)]",
+        "id": 1227,
+        "title": "Доступ: Серп [Оружие]",
+        "once": true,
+        "probability": 3
+      },
+      {
+        "type": "access_cloth",
+        "id": 1233,
+        "title": "Доступ: Колючий друг [Оружие]",
+        "once": true,
+        "probability": 3
+      },
+      {
+        "type": "access_cloth",
+        "id": 1229,
+        "title": "Доступ: Убийственная курица [Оружие]",
+        "once": true,
+        "probability": 3
+      },
+      {
+        "type": "access_cloth",
+        "id": 1235,
+        "title": "Доступ: Колесо любви [Оружие]",
+        "once": true,
+        "probability": 3
+      },
+      {
+        "type": "access_cloth",
+        "id": 1237,
+        "title": "Доступ: Успокоительное [Оружие]",
         "once": true,
         "probability": 3
       }
@@ -12431,43 +11493,43 @@
       },
       {
         "type": "access_cloth",
-        "id": 1226,
-        "title": "Доступ: Ручная пила [Оружие (ж)]",
+        "id": 1225,
+        "title": "Доступ: Ручная пила [Оружие]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1233,
-        "title": "Доступ: Колючий друг [Оружие (м)]",
+        "title": "Доступ: Колючий друг [Оружие]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1228,
-        "title": "Доступ: Серп [Оружие (ж)]",
+        "id": 1179,
+        "title": "Доступ: Серп [Оружие]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1235,
-        "title": "Доступ: Колесо любви [Оружие (м)]",
+        "title": "Доступ: Колесо любви [Оружие]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1230,
-        "title": "Доступ: Убийственная курица [Оружие (ж)]",
+        "id": 1229,
+        "title": "Доступ: Убийственная курица [Оружие]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1237,
-        "title": "Доступ: Успокоительное [Оружие (м)]",
+        "title": "Доступ: Успокоительное [Оружие]",
         "once": true,
         "probability": 3
       },
@@ -12955,98 +12017,49 @@
       {
         "type": "access_cloth",
         "id": 1428,
-        "title": "Доступ: Потрошитель [Майка (м)]",
+        "title": "Доступ: Потрошитель [Майка]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1429,
-        "title": "Доступ: Потрошитель [Штаны (м)]",
+        "title": "Доступ: Потрошитель [Штаны]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1430,
-        "title": "Доступ: Потрошитель [Обувь (м)]",
+        "title": "Доступ: Потрошитель [Обувь]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1431,
-        "title": "Доступ: Потрошитель [Перчатки (м)]",
+        "title": "Доступ: Потрошитель [Перчатки]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1432,
-        "title": "Доступ: Потрошитель [Аксессуары (м)]",
+        "title": "Доступ: Потрошитель [Аксессуары]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1433,
-        "title": "Доступ: Потрошитель [Маска (м)]",
+        "title": "Доступ: Потрошитель [Маска]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1434,
-        "title": "Доступ: Потрошитель [Головной убор (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1435,
-        "title": "Доступ: Потрошитель [Майка (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1436,
-        "title": "Доступ: Потрошитель [Штаны (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1437,
-        "title": "Доступ: Потрошитель [Обувь (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1438,
-        "title": "Доступ: Потрошитель [Перчатки (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1439,
-        "title": "Доступ: Потрошитель [Аксессуары (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1440,
-        "title": "Доступ: Потрошитель [Маска (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1441,
-        "title": "Доступ: Потрошитель [Головной убор (ж)]",
+        "title": "Доступ: Потрошитель [Головной убор]",
         "once": true,
         "probability": 3
       }
@@ -13376,98 +12389,49 @@
       {
         "type": "access_cloth",
         "id": 1442,
-        "title": "Доступ: Пандорум [Майка (м)]",
+        "title": "Доступ: Пандорум [Майка]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1443,
-        "title": "Доступ: Пандорум [Штаны (м)]",
+        "title": "Доступ: Пандорум [Штаны]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1444,
-        "title": "Доступ: Пандорум [Обувь (м)]",
+        "title": "Доступ: Пандорум [Обувь]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1445,
-        "title": "Доступ: Пандорум [Перчатки (м)]",
+        "title": "Доступ: Пандорум [Перчатки]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1446,
-        "title": "Доступ: Пандорум [Аксессуары (м)]",
+        "title": "Доступ: Пандорум [Аксессуары]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1447,
-        "title": "Доступ: Пандорум [Маска (м)]",
+        "title": "Доступ: Пандорум [Маска]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1448,
-        "title": "Доступ: Пандорум [Головной убор (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1449,
-        "title": "Доступ: Пандорум [Майка (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1450,
-        "title": "Доступ: Пандорум [Штаны (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1451,
-        "title": "Доступ: Пандорум [Обувь (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1452,
-        "title": "Доступ: Пандорум [Перчатки (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1453,
-        "title": "Доступ: Пандорум [Аксессуары (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1454,
-        "title": "Доступ: Пандорум [Маска (ж)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1455,
-        "title": "Доступ: Пандорум [Головной убор (ж)]",
+        "title": "Доступ: Пандорум [Головной убор]",
         "once": true,
         "probability": 3
       }
@@ -13625,14 +12589,7 @@
       {
         "type": "access_cloth",
         "id": 1368,
-        "title": "Доступ: Рафаэль [Животное (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1369,
-        "title": "Доступ: Рафаэль [Животное (ж)]",
+        "title": "Доступ: Рафаэль [Животное]",
         "once": true,
         "probability": 3
       },
@@ -13797,14 +12754,7 @@
       {
         "type": "access_cloth",
         "id": 1362,
-        "title": "Доступ: Нэнси [Животное (м)]",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_cloth",
-        "id": 1363,
-        "title": "Доступ: Нэнси [Животное (ж)]",
+        "title": "Доступ: Нэнси [Животное]",
         "once": true,
         "probability": 3
       }
@@ -14113,42 +13063,42 @@
       {
         "type": "access_cloth",
         "id": 1686,
-        "title": "Доступ: Juggernaut [Обувь (м)]",
+        "title": "Доступ: Juggernaut [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1694,
-        "title": "Доступ: Juggernaut [Перчатки (ж)]",
+        "id": 1687,
+        "title": "Доступ: Juggernaut [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1688,
-        "title": "Доступ: Juggernaut [Аксессуары (м)]",
+        "title": "Доступ: Juggernaut [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1707,
-        "title": "Доступ: Deathstroke [Обувь (ж)]",
+        "id": 1700,
+        "title": "Доступ: Deathstroke [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1701,
-        "title": "Доступ: Deathstroke [Перчатки (м)]",
+        "title": "Доступ: Deathstroke [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1709,
-        "title": "Доступ: Deathstroke [Аксессуары (ж)]",
+        "id": 1702,
+        "title": "Доступ: Deathstroke [Аксессуары]",
         "once": true,
         "probability": 1
       }
@@ -14284,43 +13234,43 @@
       },
       {
         "type": "access_cloth",
-        "id": 1693,
-        "title": "Доступ: Juggernaut [Обувь (ж)]",
+        "id": 1686,
+        "title": "Доступ: Juggernaut [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1687,
-        "title": "Доступ: Juggernaut [Перчатки (м)]",
+        "title": "Доступ: Juggernaut [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1695,
-        "title": "Доступ: Juggernaut [Аксессуары (ж)]",
+        "id": 1688,
+        "title": "Доступ: Juggernaut [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1700,
-        "title": "Доступ: Deathstroke [Обувь (м)]",
+        "title": "Доступ: Deathstroke [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1708,
-        "title": "Доступ: Deathstroke [Перчатки (ж)]",
+        "id": 1701,
+        "title": "Доступ: Deathstroke [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1702,
-        "title": "Доступ: Deathstroke [Аксессуары (м)]",
+        "title": "Доступ: Deathstroke [Аксессуары]",
         "once": true,
         "probability": 1
       },
@@ -14470,36 +13420,36 @@
       },
       {
         "type": "access_cloth",
-        "id": 1715,
-        "title": "Доступ: Медуза [Животное (ж)]",
+        "id": 1714,
+        "title": "Доступ: Медуза [Животное]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1684,
-        "title": "Доступ: Juggernaut [Майка (м)]",
+        "title": "Доступ: Juggernaut [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1692,
-        "title": "Доступ: Juggernaut [Штаны (ж)]",
+        "id": 1685,
+        "title": "Доступ: Juggernaut [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1689,
-        "title": "Доступ: Juggernaut [Маска (м)]",
+        "title": "Доступ: Juggernaut [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1697,
-        "title": "Доступ: Juggernaut [Головной убор (ж)]",
+        "id": 1690,
+        "title": "Доступ: Juggernaut [Головной убор]",
         "once": true,
         "probability": 1
       }
@@ -14643,35 +13593,35 @@
       {
         "type": "access_cloth",
         "id": 1714,
-        "title": "Доступ: Медуза [Животное (м)]",
+        "title": "Доступ: Медуза [Животное]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1691,
-        "title": "Доступ: Juggernaut [Майка (ж)]",
+        "id": 1684,
+        "title": "Доступ: Juggernaut [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1685,
-        "title": "Доступ: Juggernaut [Штаны (м)]",
+        "title": "Доступ: Juggernaut [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1696,
-        "title": "Доступ: Juggernaut [Маска (ж)]",
+        "id": 1689,
+        "title": "Доступ: Juggernaut [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1690,
-        "title": "Доступ: Juggernaut [Головной убор (м)]",
+        "title": "Доступ: Juggernaut [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -14821,36 +13771,36 @@
       },
       {
         "type": "access_cloth",
-        "id": 1723,
-        "title": "Доступ: Лилит [Животное (ж)]",
+        "id": 1722,
+        "title": "Доступ: Лилит [Животное]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1698,
-        "title": "Доступ: Deathstroke [Майка (м)]",
+        "title": "Доступ: Deathstroke [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1706,
-        "title": "Доступ: Deathstroke [Штаны (ж)]",
+        "id": 1699,
+        "title": "Доступ: Deathstroke [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1703,
-        "title": "Доступ: Deathstroke [Маска (м)]",
+        "title": "Доступ: Deathstroke [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1711,
-        "title": "Доступ: Deathstroke [Головной убор (ж)]",
+        "id": 1704,
+        "title": "Доступ: Deathstroke [Головной убор]",
         "once": true,
         "probability": 1
       }
@@ -14994,35 +13944,35 @@
       {
         "type": "access_cloth",
         "id": 1722,
-        "title": "Доступ: Лилит [Животное (м)]",
+        "title": "Доступ: Лилит [Животное]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1705,
-        "title": "Доступ: Deathstroke [Майка (ж)]",
+        "id": 1698,
+        "title": "Доступ: Deathstroke [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1699,
-        "title": "Доступ: Deathstroke [Штаны (м)]",
+        "title": "Доступ: Deathstroke [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1710,
-        "title": "Доступ: Deathstroke [Маска (ж)]",
+        "id": 1703,
+        "title": "Доступ: Deathstroke [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1704,
-        "title": "Доступ: Deathstroke [Головной убор (м)]",
+        "title": "Доступ: Deathstroke [Головной убор]",
         "once": true,
         "probability": 1
       },
@@ -15201,28 +14151,14 @@
       {
         "type": "access_cloth",
         "id": 1530,
-        "title": "Доступ: Славянин [Майка (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1537,
-        "title": "Доступ: Славянка [Майка (ж)]",
+        "title": "Доступ: Славянин [Майка]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1544,
-        "title": "Доступ: Араб [Майка (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1551,
-        "title": "Доступ: Араб [Майка (ж)]",
+        "title": "Доступ: Араб [Майка]",
         "once": true,
         "probability": 1
       }
@@ -15394,28 +14330,14 @@
       {
         "type": "access_cloth",
         "id": 1531,
-        "title": "Доступ: Славянин [Штаны (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1538,
-        "title": "Доступ: Славянка [Штаны (ж)]",
+        "title": "Доступ: Славянин [Штаны]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1545,
-        "title": "Доступ: Араб [Штаны (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1552,
-        "title": "Доступ: Араб [Штаны (ж)]",
+        "title": "Доступ: Араб [Штаны]",
         "once": true,
         "probability": 1
       }
@@ -15627,35 +14549,21 @@
       {
         "type": "access_cloth",
         "id": 1532,
-        "title": "Доступ: Славянин [Обувь (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1539,
-        "title": "Доступ: Славянка [Обувь (ж)]",
+        "title": "Доступ: Славянин [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1546,
-        "title": "Доступ: Араб [Обувь (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1553,
-        "title": "Доступ: Араб [Обувь (ж)]",
+        "title": "Доступ: Араб [Обувь]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1536,
-        "title": "Доступ: Славянин [Головной убор (м)]",
+        "title": "Доступ: Славянин [Головной убор]",
         "once": true,
         "probability": 1
       }
@@ -15867,35 +14775,21 @@
       {
         "type": "access_cloth",
         "id": 1533,
-        "title": "Доступ: Славянин [Перчатки (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1540,
-        "title": "Доступ: Славянка [Перчатки (ж)]",
+        "title": "Доступ: Славянин [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1547,
-        "title": "Доступ: Араб [Перчатки (м)]",
+        "title": "Доступ: Араб [Перчатки]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1554,
-        "title": "Доступ: Араб [Перчатки (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1543,
-        "title": "Доступ: Славянка [Головной убор (ж)]",
+        "id": 1536,
+        "title": "Доступ: Славянин [Головной убор]",
         "once": true,
         "probability": 1
       }
@@ -16107,35 +15001,21 @@
       {
         "type": "access_cloth",
         "id": 1534,
-        "title": "Доступ: Славянин [Аксессуары (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1541,
-        "title": "Доступ: Славянка [Аксессуары (ж)]",
+        "title": "Доступ: Славянин [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1548,
-        "title": "Доступ: Араб [Аксессуары (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1555,
-        "title": "Доступ: Араб [Аксессуары (ж)]",
+        "title": "Доступ: Араб [Аксессуары]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1550,
-        "title": "Доступ: Араб [Головной убор (м)]",
+        "title": "Доступ: Араб [Головной убор]",
         "once": true,
         "probability": 1
       }
@@ -16347,35 +15227,21 @@
       {
         "type": "access_cloth",
         "id": 1535,
-        "title": "Доступ: Славянин [Маска (м)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1542,
-        "title": "Доступ: Славянка [Маска (ж)]",
+        "title": "Доступ: Славянин [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
         "id": 1549,
-        "title": "Доступ: Араб [Маска (м)]",
+        "title": "Доступ: Араб [Маска]",
         "once": true,
         "probability": 1
       },
       {
         "type": "access_cloth",
-        "id": 1556,
-        "title": "Доступ: Араб [Маска (ж)]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1557,
-        "title": "Доступ: Араб [Головной убор (ж)]",
+        "id": 1550,
+        "title": "Доступ: Араб [Головной убор]",
         "once": true,
         "probability": 1
       }
@@ -16418,36 +15284,36 @@
       },
       {
         "type": "access_cloth",
-        "id": 1781,
-        "title": "Доступ: Убийца богов [Обувь (ж)]",
+        "id": 1774,
+        "title": "Доступ: Убийца богов [Обувь]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1775,
-        "title": "Доступ: Убийца богов [Перчатки (м)]",
+        "title": "Доступ: Убийца богов [Перчатки]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1783,
-        "title": "Доступ: Убийца богов [Аксессуары (ж)]",
+        "id": 1776,
+        "title": "Доступ: Убийца богов [Аксессуары]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1777,
-        "title": "Доступ: Убийца богов [Маска (м)]",
+        "title": "Доступ: Убийца богов [Маска]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1785,
-        "title": "Доступ: Убийца богов [Головной убор (ж)]",
+        "id": 1778,
+        "title": "Доступ: Убийца богов [Головной убор]",
         "once": true,
         "probability": 0.1
       },
@@ -16497,36 +15363,36 @@
       },
       {
         "type": "access_cloth",
-        "id": 1795,
-        "title": "Доступ: Трон [Обувь (ж)]",
+        "id": 1788,
+        "title": "Доступ: Трон [Обувь]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1789,
-        "title": "Доступ: Трон [Перчатки (м)]",
+        "title": "Доступ: Трон [Перчатки]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1797,
-        "title": "Доступ: Трон [Аксессуары (ж)]",
+        "id": 1790,
+        "title": "Доступ: Трон [Аксессуары]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1791,
-        "title": "Доступ: Трон [Маска (м)]",
+        "title": "Доступ: Трон [Маска]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1799,
-        "title": "Доступ: Трон [Головной убор (ж)]",
+        "id": 1792,
+        "title": "Доступ: Трон [Головной убор]",
         "once": true,
         "probability": 0.1
       }
@@ -16570,35 +15436,35 @@
       {
         "type": "access_cloth",
         "id": 1788,
-        "title": "Доступ: Трон [Обувь (м)]",
+        "title": "Доступ: Трон [Обувь]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1796,
-        "title": "Доступ: Трон [Перчатки (ж)]",
+        "id": 1789,
+        "title": "Доступ: Трон [Перчатки]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1790,
-        "title": "Доступ: Трон [Аксессуары (м)]",
+        "title": "Доступ: Трон [Аксессуары]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1798,
-        "title": "Доступ: Трон [Маска (ж)]",
+        "id": 1791,
+        "title": "Доступ: Трон [Маска]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1792,
-        "title": "Доступ: Трон [Головной убор (м)]",
+        "title": "Доступ: Трон [Головной убор]",
         "once": true,
         "probability": 0.1
       },
@@ -16662,36 +15528,36 @@
       },
       {
         "type": "access_cloth",
-        "id": 1767,
-        "title": "Доступ: Назгул [Обувь (ж)]",
+        "id": 1760,
+        "title": "Доступ: Назгул [Обувь]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1761,
-        "title": "Доступ: Назгул [Перчатки (м)]",
+        "title": "Доступ: Назгул [Перчатки]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1769,
-        "title": "Доступ: Назгул [Аксессуары (ж)]",
+        "id": 1762,
+        "title": "Доступ: Назгул [Аксессуары]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1763,
-        "title": "Доступ: Назгул [Маска (м)]",
+        "title": "Доступ: Назгул [Маска]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1771,
-        "title": "Доступ: Назгул [Головной убор (ж)]",
+        "id": 1764,
+        "title": "Доступ: Назгул [Головной убор]",
         "once": true,
         "probability": 0.1
       }
@@ -16735,49 +15601,49 @@
       {
         "type": "access_cloth",
         "id": 1758,
-        "title": "Доступ: Назгул [Майка (м)]",
+        "title": "Доступ: Назгул [Майка]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1766,
-        "title": "Доступ: Назгул [Штаны (ж)]",
+        "id": 1759,
+        "title": "Доступ: Назгул [Штаны]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1772,
-        "title": "Доступ: Убийца богов [Майка (м)]",
+        "title": "Доступ: Убийца богов [Майка]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1780,
-        "title": "Доступ: Убийца богов [Штаны (ж)]",
+        "id": 1773,
+        "title": "Доступ: Убийца богов [Штаны]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1786,
-        "title": "Доступ: Трон [Майка (м)]",
+        "title": "Доступ: Трон [Майка]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1794,
-        "title": "Доступ: Трон [Штаны (ж)]",
+        "id": 1787,
+        "title": "Доступ: Трон [Штаны]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1745,
-        "title": "Доступ: Ми-ми-ми [Животное (ж)]",
+        "id": 1744,
+        "title": "Доступ: Ми-ми-ми [Животное]",
         "once": true,
         "probability": 0.1
       },
@@ -16835,42 +15701,42 @@
       {
         "type": "access_cloth",
         "id": 1774,
-        "title": "Доступ: Убийца богов [Обувь (м)]",
+        "title": "Доступ: Убийца богов [Обувь]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1782,
-        "title": "Доступ: Убийца богов [Перчатки (ж)]",
+        "id": 1775,
+        "title": "Доступ: Убийца богов [Перчатки]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1776,
-        "title": "Доступ: Убийца богов [Аксессуары (м)]",
+        "title": "Доступ: Убийца богов [Аксессуары]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1784,
-        "title": "Доступ: Убийца богов [Маска (ж)]",
+        "id": 1777,
+        "title": "Доступ: Убийца богов [Маска]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1778,
-        "title": "Доступ: Убийца богов [Головной убор (м)]",
+        "title": "Доступ: Убийца богов [Головной убор]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1743,
-        "title": "Доступ: Лепрекон [Животное (ж)]",
+        "id": 1742,
+        "title": "Доступ: Лепрекон [Животное]",
         "once": true,
         "probability": 0.1
       }
@@ -16951,49 +15817,49 @@
       {
         "type": "access_cloth",
         "id": 1759,
-        "title": "Доступ: Назгул [Штаны (м)]",
+        "title": "Доступ: Назгул [Штаны]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
-        "id": 1765,
-        "title": "Доступ: Назгул [Майка (ж)]",
+        "id": 1758,
+        "title": "Доступ: Назгул [Майка]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1773,
-        "title": "Доступ: Убийца богов [Штаны (м)]",
+        "title": "Доступ: Убийца богов [Штаны]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
-        "id": 1779,
-        "title": "Доступ: Убийца богов [Майка (ж)]",
+        "id": 1772,
+        "title": "Доступ: Убийца богов [Майка]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1787,
-        "title": "Доступ: Трон [Штаны (м)]",
+        "title": "Доступ: Трон [Штаны]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
-        "id": 1793,
-        "title": "Доступ: Трон [Майка (ж)]",
+        "id": 1786,
+        "title": "Доступ: Трон [Майка]",
         "once": true,
         "probability": 0.01
       },
       {
         "type": "access_cloth",
         "id": 1742,
-        "title": "Доступ: Лепрекон [Животное (м)]",
+        "title": "Доступ: Лепрекон [Животное]",
         "once": true,
         "probability": 0.01
       },
@@ -17051,42 +15917,42 @@
       {
         "type": "access_cloth",
         "id": 1760,
-        "title": "Доступ: Назгул [Обувь (м)]",
+        "title": "Доступ: Назгул [Обувь]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1768,
-        "title": "Доступ: Назгул [Перчатки (ж)]",
+        "id": 1761,
+        "title": "Доступ: Назгул [Перчатки]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1762,
-        "title": "Доступ: Назгул [Аксессуары (м)]",
+        "title": "Доступ: Назгул [Аксессуары]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
-        "id": 1770,
-        "title": "Доступ: Назгул [Маска (ж)]",
+        "id": 1763,
+        "title": "Доступ: Назгул [Маска]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1764,
-        "title": "Доступ: Назгул [Головной убор (м)]",
+        "title": "Доступ: Назгул [Головной убор]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1744,
-        "title": "Доступ: Ми-ми-ми [Животное (м)]",
+        "title": "Доступ: Ми-ми-ми [Животное]",
         "once": true,
         "probability": 0.1
       },
@@ -17146,28 +16012,14 @@
       {
         "type": "access_cloth",
         "id": 1946,
-        "title": "Доступ: Зепар [Животное (м)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1947,
-        "title": "Доступ: Зепар [Животное (ж)]",
+        "title": "Доступ: Зепар [Животное]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1948,
-        "title": "Доступ: Валафар [Животное (м)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1949,
-        "title": "Доступ: Валафар [Животное (ж)]",
+        "title": "Доступ: Валафар [Животное]",
         "once": true,
         "probability": 0.1
       }
@@ -17248,42 +16100,21 @@
       {
         "type": "access_cloth",
         "id": 1940,
-        "title": "Доступ: Небирос [Животное (м)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1941,
-        "title": "Доступ: Небирос [Животное (ж)]",
+        "title": "Доступ: Небирос [Животное]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1942,
-        "title": "Доступ: Бельфегор [Животное (м)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1943,
-        "title": "Доступ: Бельфегор [Животное (ж)]",
+        "title": "Доступ: Бельфегор [Животное]",
         "once": true,
         "probability": 0.1
       },
       {
         "type": "access_cloth",
         "id": 1944,
-        "title": "Доступ: Валафар [Животное (м)]",
-        "once": true,
-        "probability": 0.1
-      },
-      {
-        "type": "access_cloth",
-        "id": 1945,
-        "title": "Доступ: Валафар [Животное (ж)]",
+        "title": "Доступ: Валафар [Животное]",
         "once": true,
         "probability": 0.1
       }
@@ -17484,14 +16315,7 @@
       {
         "type": "access_cloth",
         "id": 1950,
-        "title": "Доступ: Гиблинг [Животное (м)]",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_cloth",
-        "id": 1951,
-        "title": "Доступ: Гиблинг [Животное (ж)]",
+        "title": "Доступ: Гиблинг [Животное]",
         "once": true,
         "probability": 0.01
       },

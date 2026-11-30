@@ -145,7 +145,7 @@
   },
   {
     "id": 115,
-    "title": "«Голова право» №4",
+    "title": "Лицевой каттинг",
     "rawTitle": "male_head_right_04",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -167,11 +167,16 @@
     "image": "images/market/ornaments/ornament-115.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 2,
+      "title": "Лицевой каттинг",
+      "itemCount": 3
     }
   },
   {
     "id": 116,
-    "title": "«Голова право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "male_head_right_05",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -193,11 +198,16 @@
     "image": "images/market/ornaments/ornament-116.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 7,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 117,
-    "title": "«Голова право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_head_right_boss",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -232,11 +242,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 118,
-    "title": "«Голова право» №7",
+    "title": "Трайбл",
     "rawTitle": "male_head_right_07",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -258,11 +273,16 @@
     "image": "images/market/ornaments/ornament-118.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 11,
+      "title": "Трайбл",
+      "itemCount": 3
     }
   },
   {
     "id": 119,
-    "title": "«Голова право» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_head_right_$1",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -284,11 +304,16 @@
     "image": "images/market/ornaments/ornament-119.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 190,
-    "title": "«Голова право» №4",
+    "title": "Лицевой каттинг",
     "rawTitle": "female_head_right_04",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -310,11 +335,16 @@
     "image": "images/market/ornaments/ornament-190.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 22,
+      "title": "Лицевой каттинг",
+      "itemCount": 3
     }
   },
   {
     "id": 191,
-    "title": "«Голова право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "female_head_right_05",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -336,6 +366,11 @@
     "image": "images/market/ornaments/ornament-191.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 27,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
@@ -364,7 +399,7 @@
   },
   {
     "id": 193,
-    "title": "«Голова право» №7",
+    "title": "Трайбл",
     "rawTitle": "female_head_right_07",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -386,11 +421,16 @@
     "image": "images/market/ornaments/ornament-193.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 31,
+      "title": "Трайбл",
+      "itemCount": 3
     }
   },
   {
     "id": 194,
-    "title": "«Голова право» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_head_right_$1",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -412,11 +452,16 @@
     "image": "images/market/ornaments/ornament-194.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 197,
-    "title": "«Голова право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_head_right_boss",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -451,11 +496,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 294,
-    "title": "«Голова право» $2",
+    "title": "Летописец",
     "rawTitle": "male_head_right_$2",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -477,11 +527,16 @@
     "image": "images/market/ornaments/ornament-294.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 295,
-    "title": "«Голова право» $2",
+    "title": "Летописец",
     "rawTitle": "female_head_right_$2",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -503,11 +558,16 @@
     "image": "images/market/ornaments/ornament-295.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 339,
-    "title": "«Голова право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_head_right_august",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -529,11 +589,16 @@
     "image": "images/market/ornaments/ornament-339.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 354,
-    "title": "«Голова право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_head_right_august",
     "slotId": 1,
     "slotTitle": "Голова право",
@@ -555,6 +620,11 @@
     "image": "images/market/ornaments/ornament-354.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
@@ -739,7 +809,7 @@
   },
   {
     "id": 120,
-    "title": "«Голова лево» №4",
+    "title": "Лицевой каттинг",
     "rawTitle": "male_head_left_04",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -767,11 +837,16 @@
     "image": "images/market/ornaments/ornament-120.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 2,
+      "title": "Лицевой каттинг",
+      "itemCount": 3
     }
   },
   {
     "id": 121,
-    "title": "«Голова лево» №5",
+    "title": "Каттинг",
     "rawTitle": "male_head_left_05",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -799,11 +874,16 @@
     "image": "images/market/ornaments/ornament-121.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 8,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 122,
-    "title": "«Голова лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_head_left_boss",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -844,11 +924,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 123,
-    "title": "«Голова лево» №7",
+    "title": "Трайбл",
     "rawTitle": "male_head_left_07",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -876,11 +961,16 @@
     "image": "images/market/ornaments/ornament-123.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 11,
+      "title": "Трайбл",
+      "itemCount": 3
     }
   },
   {
     "id": 124,
-    "title": "«Голова лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_head_left_$1",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -908,11 +998,16 @@
     "image": "images/market/ornaments/ornament-124.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 195,
-    "title": "«Голова лево» №4",
+    "title": "Лицевой каттинг",
     "rawTitle": "female_head_left_04",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -940,11 +1035,16 @@
     "image": "images/market/ornaments/ornament-195.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 22,
+      "title": "Лицевой каттинг",
+      "itemCount": 3
     }
   },
   {
     "id": 196,
-    "title": "«Голова лево» №5",
+    "title": "Каттинг",
     "rawTitle": "female_head_left_05",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -972,11 +1072,16 @@
     "image": "images/market/ornaments/ornament-196.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 28,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 198,
-    "title": "«Голова лево» №7",
+    "title": "Трайбл",
     "rawTitle": "female_head_left_07",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -1004,11 +1109,16 @@
     "image": "images/market/ornaments/ornament-198.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 31,
+      "title": "Трайбл",
+      "itemCount": 3
     }
   },
   {
     "id": 199,
-    "title": "«Голова лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_head_left_$1",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -1036,11 +1146,16 @@
     "image": "images/market/ornaments/ornament-199.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 202,
-    "title": "«Голова лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_head_left_boss",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -1081,11 +1196,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 293,
-    "title": "«Голова лево» $2",
+    "title": "Летописец",
     "rawTitle": "male_head_left_$2",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -1113,11 +1233,16 @@
     "image": "images/market/ornaments/ornament-293.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 296,
-    "title": "«Голова лево» $2",
+    "title": "Летописец",
     "rawTitle": "female_head_left_$2",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -1145,11 +1270,16 @@
     "image": "images/market/ornaments/ornament-296.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 340,
-    "title": "«Голова лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_head_left_august",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -1177,11 +1307,16 @@
     "image": "images/market/ornaments/ornament-340.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 355,
-    "title": "«Голова лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_head_left_august",
     "slotId": 2,
     "slotTitle": "Голова лево",
@@ -1209,6 +1344,11 @@
     "image": "images/market/ornaments/ornament-355.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
@@ -1275,7 +1415,7 @@
   },
   {
     "id": 7,
-    "title": "«Шея» №3",
+    "title": "Хекс-знаки",
     "rawTitle": "male_neck_03'",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1302,6 +1442,11 @@
     "image": "images/market/ornaments/ornament-7.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 18,
+      "title": "Хекс-знаки",
+      "itemCount": 3
     }
   },
   {
@@ -1368,7 +1513,7 @@
   },
   {
     "id": 49,
-    "title": "«Шея» №3",
+    "title": "Хекс-знаки",
     "rawTitle": "female_neck_03'",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1395,6 +1540,11 @@
     "image": "images/market/ornaments/ornament-49.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 38,
+      "title": "Хекс-знаки",
+      "itemCount": 3
     }
   },
   {
@@ -1461,7 +1611,7 @@
   },
   {
     "id": 125,
-    "title": "«Шея» №4",
+    "title": "Лицевой каттинг",
     "rawTitle": "male_neck_04",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1490,11 +1640,16 @@
     "image": "images/market/ornaments/ornament-125.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 2,
+      "title": "Лицевой каттинг",
+      "itemCount": 3
     }
   },
   {
     "id": 126,
-    "title": "«Шея» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "male_neck_05",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1523,11 +1678,16 @@
     "image": "images/market/ornaments/ornament-126.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 7,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 127,
-    "title": "«Шея» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_neck_boss",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1569,11 +1729,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 128,
-    "title": "«Шея» №7",
+    "title": "Трайбл",
     "rawTitle": "male_neck_07",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1602,11 +1767,16 @@
     "image": "images/market/ornaments/ornament-128.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 11,
+      "title": "Трайбл",
+      "itemCount": 3
     }
   },
   {
     "id": 129,
-    "title": "«Шея» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_neck_$1",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1635,11 +1805,16 @@
     "image": "images/market/ornaments/ornament-129.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 200,
-    "title": "«Шея» №4",
+    "title": "Лицевой каттинг",
     "rawTitle": "female_neck_04",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1668,11 +1843,16 @@
     "image": "images/market/ornaments/ornament-200.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 22,
+      "title": "Лицевой каттинг",
+      "itemCount": 3
     }
   },
   {
     "id": 201,
-    "title": "«Шея» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "female_neck_05",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1701,11 +1881,16 @@
     "image": "images/market/ornaments/ornament-201.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 27,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 203,
-    "title": "«Шея» №7",
+    "title": "Трайбл",
     "rawTitle": "female_neck_07",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1734,11 +1919,16 @@
     "image": "images/market/ornaments/ornament-203.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 31,
+      "title": "Трайбл",
+      "itemCount": 3
     }
   },
   {
     "id": 204,
-    "title": "«Шея» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_neck_$1",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1767,11 +1957,16 @@
     "image": "images/market/ornaments/ornament-204.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 268,
-    "title": "«Шея» №3",
+    "title": "Олд-скул",
     "rawTitle": "male_neck_03",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1798,11 +1993,16 @@
     "image": "images/market/ornaments/ornament-268.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 19,
+      "title": "Олд-скул",
+      "itemCount": 3
     }
   },
   {
     "id": 272,
-    "title": "«Шея» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_neck_boss",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1844,11 +2044,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 274,
-    "title": "«Шея» №3",
+    "title": "Олд-скул",
     "rawTitle": "female_neck_03",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1875,11 +2080,16 @@
     "image": "images/market/ornaments/ornament-274.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 39,
+      "title": "Олд-скул",
+      "itemCount": 3
     }
   },
   {
     "id": 292,
-    "title": "«Шея» $2",
+    "title": "Летописец",
     "rawTitle": "male_neck_$2",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1908,11 +2118,16 @@
     "image": "images/market/ornaments/ornament-292.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 297,
-    "title": "«Шея» $2",
+    "title": "Летописец",
     "rawTitle": "female_neck_$2",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1941,11 +2156,16 @@
     "image": "images/market/ornaments/ornament-297.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 341,
-    "title": "«Шея» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_neck_august",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -1974,11 +2194,16 @@
     "image": "images/market/ornaments/ornament-341.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 356,
-    "title": "«Шея» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_neck_august",
     "slotId": 3,
     "slotTitle": "Шея",
@@ -2007,6 +2232,11 @@
     "image": "images/market/ornaments/ornament-356.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
@@ -2071,7 +2301,7 @@
   },
   {
     "id": 10,
-    "title": "«Плечо право» №3",
+    "title": "Нью-скул",
     "rawTitle": "male_shoulder_right_03''",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2097,6 +2327,11 @@
     "image": "images/market/ornaments/ornament-10.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 20,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
@@ -2161,7 +2396,7 @@
   },
   {
     "id": 52,
-    "title": "«Плечо право» №3",
+    "title": "Нью-скул",
     "rawTitle": "female_shoulder_right_03''",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2187,6 +2422,11 @@
     "image": "images/market/ornaments/ornament-52.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 40,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
@@ -2251,7 +2491,7 @@
   },
   {
     "id": 130,
-    "title": "«Плечо право» №4",
+    "title": "Ключичные швы",
     "rawTitle": "male_shoulder_right_04",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2279,11 +2519,16 @@
     "image": "images/market/ornaments/ornament-130.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 3,
+      "title": "Ключичные швы",
+      "itemCount": 3
     }
   },
   {
     "id": 131,
-    "title": "«Плечо право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "male_shoulder_right_05",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2311,11 +2556,16 @@
     "image": "images/market/ornaments/ornament-131.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 7,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 132,
-    "title": "«Плечо право» №6",
+    "title": "Сэлтик",
     "rawTitle": "male_shoulder_right_06",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2343,11 +2593,16 @@
     "image": "images/market/ornaments/ornament-132.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 15,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 133,
-    "title": "«Плечо право» №7",
+    "title": "Ориентал",
     "rawTitle": "male_shoulder_right_07",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2375,11 +2630,16 @@
     "image": "images/market/ornaments/ornament-133.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 134,
-    "title": "«Плечо право» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_shoulder_right_$1",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2407,11 +2667,16 @@
     "image": "images/market/ornaments/ornament-134.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 205,
-    "title": "«Плечо право» №4",
+    "title": "Ключичные швы",
     "rawTitle": "female_shoulder_right_04",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2439,11 +2704,16 @@
     "image": "images/market/ornaments/ornament-205.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 23,
+      "title": "Ключичные швы",
+      "itemCount": 3
     }
   },
   {
     "id": 206,
-    "title": "«Плечо право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "female_shoulder_right_05",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2471,11 +2741,16 @@
     "image": "images/market/ornaments/ornament-206.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 27,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 207,
-    "title": "«Плечо право» №6",
+    "title": "Сэлтик",
     "rawTitle": "female_shoulder_right_06",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2503,11 +2778,16 @@
     "image": "images/market/ornaments/ornament-207.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 35,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 208,
-    "title": "«Плечо право» №7",
+    "title": "Ориентал",
     "rawTitle": "female_shoulder_right_07",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2535,11 +2815,16 @@
     "image": "images/market/ornaments/ornament-208.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 209,
-    "title": "«Плечо право» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_shoulder_right_$1",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2567,11 +2852,16 @@
     "image": "images/market/ornaments/ornament-209.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 265,
-    "title": "«Плечо право» №8",
+    "title": "Фэйс-ту-фэйс",
     "rawTitle": "male_shoulder_right_08",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2599,11 +2889,16 @@
     "image": "images/market/ornaments/ornament-265.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 43,
+      "title": "Фэйс-ту-фэйс",
+      "itemCount": 3
     }
   },
   {
     "id": 273,
-    "title": "«Плечо право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_shoulder_right_boss",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2631,11 +2926,16 @@
     "image": "images/market/ornaments/ornament-273.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 279,
-    "title": "«Плечо право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_shoulder_right_boss",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2663,11 +2963,16 @@
     "image": "images/market/ornaments/ornament-279.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 291,
-    "title": "«Плечо право» $2",
+    "title": "Летописец",
     "rawTitle": "male_shoulder_right_$2",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2695,11 +3000,16 @@
     "image": "images/market/ornaments/ornament-291.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 298,
-    "title": "«Плечо право» $2",
+    "title": "Летописец",
     "rawTitle": "female_shoulder_right_$2",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2727,11 +3037,16 @@
     "image": "images/market/ornaments/ornament-298.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 319,
-    "title": "«Плечо право» №8",
+    "title": "Фэйс-ту-фэйс",
     "rawTitle": "female_shoulder_right_08",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2759,11 +3074,16 @@
     "image": "images/market/ornaments/ornament-319.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 44,
+      "title": "Фэйс-ту-фэйс",
+      "itemCount": 3
     }
   },
   {
     "id": 342,
-    "title": "«Плечо право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_shoulder_right_august",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2791,11 +3111,16 @@
     "image": "images/market/ornaments/ornament-342.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 357,
-    "title": "«Плечо право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_shoulder_right_august",
     "slotId": 4,
     "slotTitle": "Плечо право",
@@ -2823,6 +3148,11 @@
     "image": "images/market/ornaments/ornament-357.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
@@ -2887,7 +3217,7 @@
   },
   {
     "id": 13,
-    "title": "«Ключица право» №3",
+    "title": "Олд-скул",
     "rawTitle": "male_clavicle_right_03",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -2913,6 +3243,11 @@
     "image": "images/market/ornaments/ornament-13.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 19,
+      "title": "Олд-скул",
+      "itemCount": 3
     }
   },
   {
@@ -2977,7 +3312,7 @@
   },
   {
     "id": 55,
-    "title": "«Ключица право» №3",
+    "title": "Олд-скул",
     "rawTitle": "female_clavicle_right_03",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3003,6 +3338,11 @@
     "image": "images/market/ornaments/ornament-55.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 39,
+      "title": "Олд-скул",
+      "itemCount": 3
     }
   },
   {
@@ -3067,7 +3407,7 @@
   },
   {
     "id": 135,
-    "title": "«Ключица право» №4",
+    "title": "Ключичные швы",
     "rawTitle": "male_clavicle_right_04",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3095,11 +3435,16 @@
     "image": "images/market/ornaments/ornament-135.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 3,
+      "title": "Ключичные швы",
+      "itemCount": 3
     }
   },
   {
     "id": 136,
-    "title": "«Ключица право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "male_clavicle_right_05",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3127,11 +3472,16 @@
     "image": "images/market/ornaments/ornament-136.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 7,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 137,
-    "title": "«Ключица право» №6",
+    "title": "Сэлтик",
     "rawTitle": "male_clavicle_right_06",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3159,11 +3509,16 @@
     "image": "images/market/ornaments/ornament-137.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 15,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 138,
-    "title": "«Ключица право» №7",
+    "title": "Ориентал",
     "rawTitle": "male_clavicle_right_07",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3191,11 +3546,16 @@
     "image": "images/market/ornaments/ornament-138.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 139,
-    "title": "«Ключица право» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_clavicle_right_$1",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3223,11 +3583,16 @@
     "image": "images/market/ornaments/ornament-139.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 210,
-    "title": "«Ключица право» №4",
+    "title": "Ключичные швы",
     "rawTitle": "female_clavicle_right_04",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3255,11 +3620,16 @@
     "image": "images/market/ornaments/ornament-210.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 23,
+      "title": "Ключичные швы",
+      "itemCount": 3
     }
   },
   {
     "id": 211,
-    "title": "«Ключица право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "female_clavicle_right_05",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3287,11 +3657,16 @@
     "image": "images/market/ornaments/ornament-211.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 27,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 212,
-    "title": "«Ключица право» №6",
+    "title": "Сэлтик",
     "rawTitle": "female_clavicle_right_06",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3319,11 +3694,16 @@
     "image": "images/market/ornaments/ornament-212.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 35,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 213,
-    "title": "«Ключица право» №7",
+    "title": "Ориентал",
     "rawTitle": "female_clavicle_right_07",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3351,11 +3731,16 @@
     "image": "images/market/ornaments/ornament-213.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 214,
-    "title": "«Ключица право» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_clavicle_right_$1",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3383,11 +3768,16 @@
     "image": "images/market/ornaments/ornament-214.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 266,
-    "title": "«Ключица право» №8",
+    "title": "Тотем",
     "rawTitle": "male_clavicle_right_08",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3415,11 +3805,16 @@
     "image": "images/market/ornaments/ornament-266.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 45,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 269,
-    "title": "«Ключица право» №3",
+    "title": "Хекс-знаки",
     "rawTitle": "male_clavicle_right_03'",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3445,11 +3840,16 @@
     "image": "images/market/ornaments/ornament-269.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 18,
+      "title": "Хекс-знаки",
+      "itemCount": 3
     }
   },
   {
     "id": 270,
-    "title": "«Ключица право» №3",
+    "title": "Нью-скул",
     "rawTitle": "male_clavicle_right_03''",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3475,11 +3875,16 @@
     "image": "images/market/ornaments/ornament-270.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 20,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
     "id": 275,
-    "title": "«Ключица право» №3",
+    "title": "Хекс-знаки",
     "rawTitle": "female_clavicle_right_03'",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3505,11 +3910,16 @@
     "image": "images/market/ornaments/ornament-275.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 38,
+      "title": "Хекс-знаки",
+      "itemCount": 3
     }
   },
   {
     "id": 276,
-    "title": "«Ключица право» №3",
+    "title": "Нью-скул",
     "rawTitle": "female_clavicle_right_03''",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3535,11 +3945,16 @@
     "image": "images/market/ornaments/ornament-276.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 40,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
     "id": 278,
-    "title": "«Ключица право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_clavicle_right_boss",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3580,11 +3995,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 290,
-    "title": "«Ключица право» $2",
+    "title": "Летописец",
     "rawTitle": "male_clavicle_right_$2",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3612,11 +4032,16 @@
     "image": "images/market/ornaments/ornament-290.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 299,
-    "title": "«Ключица право» $2",
+    "title": "Летописец",
     "rawTitle": "female_clavicle_right_$2",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3644,11 +4069,16 @@
     "image": "images/market/ornaments/ornament-299.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 320,
-    "title": "«Ключица право» №8",
+    "title": "Тотем",
     "rawTitle": "female_clavicle_right_08",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3676,11 +4106,16 @@
     "image": "images/market/ornaments/ornament-320.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 46,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 331,
-    "title": "«Ключица право» №9",
+    "title": "Чужой",
     "rawTitle": "male_clavicle_right_09",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3708,11 +4143,16 @@
     "image": "images/market/ornaments/ornament-331.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 49,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 335,
-    "title": "«Ключица право» №9",
+    "title": "Чужой",
     "rawTitle": "female_clavicle_right_09",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3740,11 +4180,16 @@
     "image": "images/market/ornaments/ornament-335.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 50,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 343,
-    "title": "«Ключица право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_clavicle_right_august",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3772,11 +4217,16 @@
     "image": "images/market/ornaments/ornament-343.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 358,
-    "title": "«Ключица право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_clavicle_right_august",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3804,11 +4254,16 @@
     "image": "images/market/ornaments/ornament-358.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 378,
-    "title": "«Ключица право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_clavicle_right_boss",
     "slotId": 5,
     "slotTitle": "Ключица право",
@@ -3849,6 +4304,11 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -3875,7 +4335,7 @@
   },
   {
     "id": 15,
-    "title": "«Ключица лево» №3",
+    "title": "Хекс-знаки",
     "rawTitle": "male_clavicle_left_03'",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -3893,6 +4353,11 @@
     "image": "images/market/ornaments/ornament-15.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 18,
+      "title": "Хекс-знаки",
+      "itemCount": 3
     }
   },
   {
@@ -3919,7 +4384,7 @@
   },
   {
     "id": 57,
-    "title": "«Ключица лево» №3",
+    "title": "Хекс-знаки",
     "rawTitle": "female_clavicle_left_03'",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -3937,6 +4402,11 @@
     "image": "images/market/ornaments/ornament-57.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 38,
+      "title": "Хекс-знаки",
+      "itemCount": 3
     }
   },
   {
@@ -3985,7 +4455,7 @@
   },
   {
     "id": 140,
-    "title": "«Ключица лево» №4",
+    "title": "Ключичные швы",
     "rawTitle": "male_clavicle_left_04",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4005,11 +4475,16 @@
     "image": "images/market/ornaments/ornament-140.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 3,
+      "title": "Ключичные швы",
+      "itemCount": 3
     }
   },
   {
     "id": 141,
-    "title": "«Ключица лево» №5",
+    "title": "Лёгкие ожоги",
     "rawTitle": "male_clavicle_left_05",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4029,11 +4504,16 @@
     "image": "images/market/ornaments/ornament-141.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 9,
+      "title": "Лёгкие ожоги",
+      "itemCount": 2
     }
   },
   {
     "id": 142,
-    "title": "«Ключица лево» №6",
+    "title": "Сэлтик",
     "rawTitle": "male_clavicle_left_06",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4053,11 +4533,16 @@
     "image": "images/market/ornaments/ornament-142.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 15,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 143,
-    "title": "«Ключица лево» №7",
+    "title": "Ориентал",
     "rawTitle": "male_clavicle_left_07",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4077,11 +4562,16 @@
     "image": "images/market/ornaments/ornament-143.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 144,
-    "title": "«Ключица лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_clavicle_left_$1",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4107,11 +4597,16 @@
     "image": "images/market/ornaments/ornament-144.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 215,
-    "title": "«Ключица лево» №4",
+    "title": "Ключичные швы",
     "rawTitle": "female_clavicle_left_04",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4131,11 +4626,16 @@
     "image": "images/market/ornaments/ornament-215.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 23,
+      "title": "Ключичные швы",
+      "itemCount": 3
     }
   },
   {
     "id": 216,
-    "title": "«Ключица лево» №5",
+    "title": "Лёгкие ожоги",
     "rawTitle": "female_clavicle_left_05",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4155,11 +4655,16 @@
     "image": "images/market/ornaments/ornament-216.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 29,
+      "title": "Лёгкие ожоги",
+      "itemCount": 2
     }
   },
   {
     "id": 217,
-    "title": "«Ключица лево» №6",
+    "title": "Сэлтик",
     "rawTitle": "female_clavicle_left_06",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4179,11 +4684,16 @@
     "image": "images/market/ornaments/ornament-217.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 35,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 218,
-    "title": "«Ключица лево» №7",
+    "title": "Ориентал",
     "rawTitle": "female_clavicle_left_07",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4203,11 +4713,16 @@
     "image": "images/market/ornaments/ornament-218.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 219,
-    "title": "«Ключица лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_clavicle_left_$1",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4233,11 +4748,16 @@
     "image": "images/market/ornaments/ornament-219.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 289,
-    "title": "«Ключица лево» $2",
+    "title": "Летописец",
     "rawTitle": "male_clavicle_left_$2",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4263,11 +4783,16 @@
     "image": "images/market/ornaments/ornament-289.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 300,
-    "title": "«Ключица лево» $2",
+    "title": "Летописец",
     "rawTitle": "female_clavicle_left_$2",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4293,11 +4818,16 @@
     "image": "images/market/ornaments/ornament-300.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 310,
-    "title": "«Ключица лево» №8",
+    "title": "Тотем",
     "rawTitle": "male_clavicle_left_08",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4317,11 +4847,16 @@
     "image": "images/market/ornaments/ornament-310.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 45,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 321,
-    "title": "«Ключица лево» №8",
+    "title": "Тотем",
     "rawTitle": "female_clavicle_left_08",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4341,11 +4876,16 @@
     "image": "images/market/ornaments/ornament-321.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 46,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 330,
-    "title": "«Ключица лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_clavicle_left_boss",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4365,11 +4905,16 @@
     "image": "images/market/ornaments/ornament-330.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 344,
-    "title": "«Ключица лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_clavicle_left_august",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4402,11 +4947,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 359,
-    "title": "«Ключица лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_clavicle_left_august",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4439,11 +4989,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 379,
-    "title": "«Ключица лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_clavicle_left_boss",
     "slotId": 6,
     "slotTitle": "Ключица лево",
@@ -4463,6 +5018,11 @@
     "image": "images/market/ornaments/ornament-379.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -4643,7 +5203,7 @@
   },
   {
     "id": 145,
-    "title": "«Плечо лево» №4",
+    "title": "Пакинг",
     "rawTitle": "male_shoulder_left_04",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4663,11 +5223,16 @@
     "image": "images/market/ornaments/ornament-145.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 5,
+      "title": "Пакинг",
+      "itemCount": 3
     }
   },
   {
     "id": 146,
-    "title": "«Плечо лево» №5",
+    "title": "Лёгкие ожоги",
     "rawTitle": "male_shoulder_left_05",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4687,11 +5252,16 @@
     "image": "images/market/ornaments/ornament-146.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 9,
+      "title": "Лёгкие ожоги",
+      "itemCount": 2
     }
   },
   {
     "id": 147,
-    "title": "«Плечо лево» №6",
+    "title": "Байкер",
     "rawTitle": "male_shoulder_left_06",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4711,11 +5281,16 @@
     "image": "images/market/ornaments/ornament-147.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 16,
+      "title": "Байкер",
+      "itemCount": 3
     }
   },
   {
     "id": 148,
-    "title": "«Плечо лево» №7",
+    "title": "Ориентал",
     "rawTitle": "male_shoulder_left_07",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4735,11 +5310,16 @@
     "image": "images/market/ornaments/ornament-148.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 149,
-    "title": "«Плечо лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_shoulder_left_$1",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4765,11 +5345,16 @@
     "image": "images/market/ornaments/ornament-149.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 220,
-    "title": "«Плечо лево» №4",
+    "title": "Пакинг",
     "rawTitle": "female_shoulder_left_04",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4789,11 +5374,16 @@
     "image": "images/market/ornaments/ornament-220.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 25,
+      "title": "Пакинг",
+      "itemCount": 3
     }
   },
   {
     "id": 221,
-    "title": "«Плечо лево» №5",
+    "title": "Лёгкие ожоги",
     "rawTitle": "female_shoulder_left_05",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4813,11 +5403,16 @@
     "image": "images/market/ornaments/ornament-221.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 29,
+      "title": "Лёгкие ожоги",
+      "itemCount": 2
     }
   },
   {
     "id": 222,
-    "title": "«Плечо лево» №6",
+    "title": "Байкер",
     "rawTitle": "female_shoulder_left_06",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4837,11 +5432,16 @@
     "image": "images/market/ornaments/ornament-222.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 36,
+      "title": "Байкер",
+      "itemCount": 3
     }
   },
   {
     "id": 223,
-    "title": "«Плечо лево» №7",
+    "title": "Ориентал",
     "rawTitle": "female_shoulder_left_07",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4861,11 +5461,16 @@
     "image": "images/market/ornaments/ornament-223.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 224,
-    "title": "«Плечо лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_shoulder_left_$1",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4891,11 +5496,16 @@
     "image": "images/market/ornaments/ornament-224.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 271,
-    "title": "«Плечо лево» №3",
+    "title": "Якудза",
     "rawTitle": "male_shoulder_left_03",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4913,11 +5523,16 @@
     "image": "images/market/ornaments/ornament-271.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 17,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
     "id": 277,
-    "title": "«Плечо лево» №3",
+    "title": "Якудза",
     "rawTitle": "female_shoulder_left_03",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4935,11 +5550,16 @@
     "image": "images/market/ornaments/ornament-277.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 37,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
     "id": 288,
-    "title": "«Плечо лево» $2",
+    "title": "Летописец",
     "rawTitle": "male_shoulder_left_$2",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4965,11 +5585,16 @@
     "image": "images/market/ornaments/ornament-288.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 301,
-    "title": "«Плечо лево» $2",
+    "title": "Летописец",
     "rawTitle": "female_shoulder_left_$2",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -4995,11 +5620,16 @@
     "image": "images/market/ornaments/ornament-301.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 311,
-    "title": "«Плечо лево» №8",
+    "title": "Cмайл",
     "rawTitle": "male_shoulder_left_08",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -5019,11 +5649,16 @@
     "image": "images/market/ornaments/ornament-311.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 47,
+      "title": "Cмайл",
+      "itemCount": 3
     }
   },
   {
     "id": 322,
-    "title": "«Плечо лево» №8",
+    "title": "Смайл",
     "rawTitle": "female_shoulder_left_08",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -5043,11 +5678,16 @@
     "image": "images/market/ornaments/ornament-322.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 48,
+      "title": "Смайл",
+      "itemCount": 3
     }
   },
   {
     "id": 345,
-    "title": "«Плечо лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_shoulder_left_august",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -5080,11 +5720,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 360,
-    "title": "«Плечо лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_shoulder_left_august",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -5117,11 +5762,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 377,
-    "title": "«Плечо лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_shoulder_left_boss",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -5154,11 +5804,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 380,
-    "title": "«Плечо лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_shoulder_left_boss",
     "slotId": 7,
     "slotTitle": "Плечо лево",
@@ -5191,6 +5846,11 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -5255,7 +5915,7 @@
   },
   {
     "id": 21,
-    "title": "«Рука право» №3",
+    "title": "Нью-скул",
     "rawTitle": "male_arm_right_03''",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5281,6 +5941,11 @@
     "image": "images/market/ornaments/ornament-21.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 20,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
@@ -5345,7 +6010,7 @@
   },
   {
     "id": 63,
-    "title": "«Рука право» №3",
+    "title": "Нью-скул",
     "rawTitle": "female_arm_right_03''",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5371,6 +6036,11 @@
     "image": "images/market/ornaments/ornament-63.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 40,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
@@ -5435,7 +6105,7 @@
   },
   {
     "id": 150,
-    "title": "«Рука право» №4",
+    "title": "Суисайд",
     "rawTitle": "male_arm_right_04",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5463,11 +6133,16 @@
     "image": "images/market/ornaments/ornament-150.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 6,
+      "title": "Суисайд",
+      "itemCount": 2
     }
   },
   {
     "id": 151,
-    "title": "«Рука право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "male_arm_right_05",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5495,11 +6170,16 @@
     "image": "images/market/ornaments/ornament-151.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 7,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 152,
-    "title": "«Рука право» №6",
+    "title": "Сэлтик",
     "rawTitle": "male_arm_right_06",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5527,11 +6207,16 @@
     "image": "images/market/ornaments/ornament-152.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 15,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 153,
-    "title": "«Рука право» №7",
+    "title": "Рокер",
     "rawTitle": "male_arm_right_07",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5559,11 +6244,16 @@
     "image": "images/market/ornaments/ornament-153.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 12,
+      "title": "Рокер",
+      "itemCount": 2
     }
   },
   {
     "id": 154,
-    "title": "«Рука право» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_arm_right_$1",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5597,11 +6287,16 @@
     "image": "images/market/ornaments/ornament-154.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 225,
-    "title": "«Рука право» №4",
+    "title": "Суисайд",
     "rawTitle": "female_arm_right_04",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5629,11 +6324,16 @@
     "image": "images/market/ornaments/ornament-225.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 26,
+      "title": "Суисайд",
+      "itemCount": 2
     }
   },
   {
     "id": 226,
-    "title": "«Рука право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "female_arm_right_05",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5661,11 +6361,16 @@
     "image": "images/market/ornaments/ornament-226.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 27,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 227,
-    "title": "«Рука право» №6",
+    "title": "Сэлтик",
     "rawTitle": "female_arm_right_06",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5693,11 +6398,16 @@
     "image": "images/market/ornaments/ornament-227.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 35,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 228,
-    "title": "«Рука право» №7",
+    "title": "Рокер",
     "rawTitle": "female_arm_right_07",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5725,11 +6435,16 @@
     "image": "images/market/ornaments/ornament-228.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 32,
+      "title": "Рокер",
+      "itemCount": 2
     }
   },
   {
     "id": 229,
-    "title": "«Рука право» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_arm_right_$1",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5763,11 +6478,16 @@
     "image": "images/market/ornaments/ornament-229.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 287,
-    "title": "«Рука право» $2",
+    "title": "Летописец",
     "rawTitle": "male_arm_right_$2",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5801,11 +6521,16 @@
     "image": "images/market/ornaments/ornament-287.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 302,
-    "title": "«Рука право» $2",
+    "title": "Летописец",
     "rawTitle": "female_arm_right_$2",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5839,11 +6564,16 @@
     "image": "images/market/ornaments/ornament-302.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 312,
-    "title": "«Рука право» №8",
+    "title": "Фэйс-ту-фэйс",
     "rawTitle": "male_arm_right_08",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5871,11 +6601,16 @@
     "image": "images/market/ornaments/ornament-312.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 43,
+      "title": "Фэйс-ту-фэйс",
+      "itemCount": 3
     }
   },
   {
     "id": 323,
-    "title": "«Рука право» №8",
+    "title": "Фэйс-ту-фэйс",
     "rawTitle": "female_arm_right_08",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5903,11 +6638,16 @@
     "image": "images/market/ornaments/ornament-323.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 44,
+      "title": "Фэйс-ту-фэйс",
+      "itemCount": 3
     }
   },
   {
     "id": 346,
-    "title": "«Рука право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_arm_right_august",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5948,11 +6688,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 361,
-    "title": "«Рука право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_arm_right_august",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -5993,11 +6738,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 376,
-    "title": "«Рука право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_arm_right_boss",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -6038,11 +6788,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 381,
-    "title": "«Рука право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_arm_right_boss",
     "slotId": 8,
     "slotTitle": "Рука право",
@@ -6083,6 +6838,11 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -6149,7 +6909,7 @@
   },
   {
     "id": 24,
-    "title": "«Грудь право» №3",
+    "title": "Олд-скул",
     "rawTitle": "male_chest_right_03",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6175,6 +6935,11 @@
     "image": "images/market/ornaments/ornament-24.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 19,
+      "title": "Олд-скул",
+      "itemCount": 3
     }
   },
   {
@@ -6239,7 +7004,7 @@
   },
   {
     "id": 66,
-    "title": "«Грудь право» №3",
+    "title": "Олд-скул",
     "rawTitle": "female_chest_right_03",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6265,6 +7030,11 @@
     "image": "images/market/ornaments/ornament-66.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 39,
+      "title": "Олд-скул",
+      "itemCount": 3
     }
   },
   {
@@ -6329,7 +7099,7 @@
   },
   {
     "id": 155,
-    "title": "«Грудь право» №4",
+    "title": "Хирургические швы",
     "rawTitle": "male_chest_right_04",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6357,11 +7127,16 @@
     "image": "images/market/ornaments/ornament-155.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 4,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 156,
-    "title": "«Грудь право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "male_chest_right_05",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6389,11 +7164,16 @@
     "image": "images/market/ornaments/ornament-156.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 7,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 157,
-    "title": "«Грудь право» №6",
+    "title": "Рипер",
     "rawTitle": "male_chest_right_06",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6421,11 +7201,16 @@
     "image": "images/market/ornaments/ornament-157.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 14,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 158,
-    "title": "«Грудь право» №7",
+    "title": "Ориентал",
     "rawTitle": "male_chest_right_07",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6453,11 +7238,16 @@
     "image": "images/market/ornaments/ornament-158.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 159,
-    "title": "«Грудь право» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_chest_right_$1",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6491,11 +7281,16 @@
     "image": "images/market/ornaments/ornament-159.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 230,
-    "title": "«Грудь право» №4",
+    "title": "Хирургические швы",
     "rawTitle": "female_chest_right_04",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6523,11 +7318,16 @@
     "image": "images/market/ornaments/ornament-230.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 24,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 231,
-    "title": "«Грудь право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "female_chest_right_05",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6555,11 +7355,16 @@
     "image": "images/market/ornaments/ornament-231.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 27,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 232,
-    "title": "«Грудь право» №6",
+    "title": "Рипер",
     "rawTitle": "female_chest_right_06",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6587,11 +7392,16 @@
     "image": "images/market/ornaments/ornament-232.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 34,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 233,
-    "title": "«Грудь право» №7",
+    "title": "Ориентал",
     "rawTitle": "female_chest_right_07",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6619,11 +7429,16 @@
     "image": "images/market/ornaments/ornament-233.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 234,
-    "title": "«Грудь право» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_chest_right_$1",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6657,11 +7472,16 @@
     "image": "images/market/ornaments/ornament-234.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 286,
-    "title": "«Грудь право» $2",
+    "title": "Летописец",
     "rawTitle": "male_chest_right_$2",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6695,11 +7515,16 @@
     "image": "images/market/ornaments/ornament-286.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 303,
-    "title": "«Грудь право» $2",
+    "title": "Летописец",
     "rawTitle": "female_chest_right_$2",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6733,11 +7558,16 @@
     "image": "images/market/ornaments/ornament-303.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 313,
-    "title": "«Грудь право» №8",
+    "title": "Тотем",
     "rawTitle": "male_chest_right_08",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6765,11 +7595,16 @@
     "image": "images/market/ornaments/ornament-313.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 45,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 324,
-    "title": "«Грудь право» №8",
+    "title": "Тотем",
     "rawTitle": "female_chest_right_08",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6797,11 +7632,16 @@
     "image": "images/market/ornaments/ornament-324.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 46,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 332,
-    "title": "«Грудь право» №9",
+    "title": "Чужой",
     "rawTitle": "male_chest_right_09",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6829,11 +7669,16 @@
     "image": "images/market/ornaments/ornament-332.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 49,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 336,
-    "title": "«Грудь право» №9",
+    "title": "Чужой",
     "rawTitle": "female_chest_right_09",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6861,11 +7706,16 @@
     "image": "images/market/ornaments/ornament-336.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 50,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 347,
-    "title": "«Грудь право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_chest_right_august",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6906,11 +7756,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 362,
-    "title": "«Грудь право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_chest_right_august",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6951,11 +7806,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 375,
-    "title": "«Грудь право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_chest_right_boss",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -6996,11 +7856,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 382,
-    "title": "«Грудь право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_chest_right_boss",
     "slotId": 9,
     "slotTitle": "Грудь право",
@@ -7041,6 +7906,11 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -7105,7 +7975,7 @@
   },
   {
     "id": 27,
-    "title": "«Грудь лево» №3",
+    "title": "Якудза",
     "rawTitle": "male_chest_left_03",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7131,6 +8001,11 @@
     "image": "images/market/ornaments/ornament-27.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 17,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -7195,7 +8070,7 @@
   },
   {
     "id": 69,
-    "title": "«Грудь лево» №3",
+    "title": "Якудза",
     "rawTitle": "female_chest_left_03",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7221,6 +8096,11 @@
     "image": "images/market/ornaments/ornament-69.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 37,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -7285,7 +8165,7 @@
   },
   {
     "id": 160,
-    "title": "«Грудь лево» №4",
+    "title": "Хирургические швы",
     "rawTitle": "male_chest_left_04",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7313,11 +8193,16 @@
     "image": "images/market/ornaments/ornament-160.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 4,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 161,
-    "title": "«Грудь лево» №5",
+    "title": "Каттинг",
     "rawTitle": "male_chest_left_05",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7345,11 +8230,16 @@
     "image": "images/market/ornaments/ornament-161.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 8,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 162,
-    "title": "«Грудь лево» №6",
+    "title": "Рипер",
     "rawTitle": "male_chest_left_06",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7377,11 +8267,16 @@
     "image": "images/market/ornaments/ornament-162.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 14,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 163,
-    "title": "«Грудь лево» №7",
+    "title": "Ориентал",
     "rawTitle": "male_chest_left_07",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7409,11 +8304,16 @@
     "image": "images/market/ornaments/ornament-163.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 164,
-    "title": "«Грудь лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_chest_left_$1",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7441,11 +8341,16 @@
     "image": "images/market/ornaments/ornament-164.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 235,
-    "title": "«Грудь лево» №4",
+    "title": "Хирургические швы",
     "rawTitle": "female_chest_left_04",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7473,11 +8378,16 @@
     "image": "images/market/ornaments/ornament-235.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 24,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 236,
-    "title": "«Грудь лево» №5",
+    "title": "Каттинг",
     "rawTitle": "female_chest_left_05",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7505,11 +8415,16 @@
     "image": "images/market/ornaments/ornament-236.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 28,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 237,
-    "title": "«Грудь лево» №6",
+    "title": "Рипер",
     "rawTitle": "female_chest_left_06",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7537,11 +8452,16 @@
     "image": "images/market/ornaments/ornament-237.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 34,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 238,
-    "title": "«Грудь лево» №7",
+    "title": "Ориентал",
     "rawTitle": "female_chest_left_07",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7569,11 +8489,16 @@
     "image": "images/market/ornaments/ornament-238.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 239,
-    "title": "«Грудь лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_chest_left_$1",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7601,11 +8526,16 @@
     "image": "images/market/ornaments/ornament-239.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 285,
-    "title": "«Грудь лево» $2",
+    "title": "Летописец",
     "rawTitle": "male_chest_left_$2",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7633,11 +8563,16 @@
     "image": "images/market/ornaments/ornament-285.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 304,
-    "title": "«Грудь лево» $2",
+    "title": "Летописец",
     "rawTitle": "female_chest_left_$2",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7665,11 +8600,16 @@
     "image": "images/market/ornaments/ornament-304.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 314,
-    "title": "«Грудь лево» №8",
+    "title": "Тотем",
     "rawTitle": "male_chest_left_08",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7697,11 +8637,16 @@
     "image": "images/market/ornaments/ornament-314.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 45,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 325,
-    "title": "«Грудь лево» №8",
+    "title": "Тотем",
     "rawTitle": "female_chest_left_08",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7729,11 +8674,16 @@
     "image": "images/market/ornaments/ornament-325.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 46,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 333,
-    "title": "«Грудь лево» №9",
+    "title": "Чужой",
     "rawTitle": "male_chest_left_09",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7761,11 +8711,16 @@
     "image": "images/market/ornaments/ornament-333.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 49,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 337,
-    "title": "«Грудь лево» №9",
+    "title": "Чужой",
     "rawTitle": "female_chest_left_09",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7793,11 +8748,16 @@
     "image": "images/market/ornaments/ornament-337.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 50,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 348,
-    "title": "«Грудь лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_chest_left_august",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7825,11 +8785,16 @@
     "image": "images/market/ornaments/ornament-348.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 363,
-    "title": "«Грудь лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_chest_left_august",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7857,11 +8822,16 @@
     "image": "images/market/ornaments/ornament-363.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 374,
-    "title": "«Грудь лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_chest_left_boss",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7902,11 +8872,16 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 383,
-    "title": "«Грудь лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_chest_left_boss",
     "slotId": 10,
     "slotTitle": "Грудь лево",
@@ -7947,6 +8922,11 @@
           "location": "$-3"
         }
       ]
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -7995,7 +8975,7 @@
   },
   {
     "id": 30,
-    "title": "«Рука лево» №3",
+    "title": "Якудза",
     "rawTitle": "male_arm_left_03",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8013,6 +8993,11 @@
     "image": "images/market/ornaments/ornament-30.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 17,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -8061,7 +9046,7 @@
   },
   {
     "id": 72,
-    "title": "«Рука лево» №3",
+    "title": "Якудза",
     "rawTitle": "female_arm_left_03",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8079,6 +9064,11 @@
     "image": "images/market/ornaments/ornament-72.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 37,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -8127,7 +9117,7 @@
   },
   {
     "id": 165,
-    "title": "«Рука лево» №4",
+    "title": "Пакинг",
     "rawTitle": "male_arm_left_04",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8147,11 +9137,16 @@
     "image": "images/market/ornaments/ornament-165.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 5,
+      "title": "Пакинг",
+      "itemCount": 3
     }
   },
   {
     "id": 166,
-    "title": "«Рука лево» №5",
+    "title": "Каттинг",
     "rawTitle": "male_arm_left_05",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8171,11 +9166,16 @@
     "image": "images/market/ornaments/ornament-166.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 8,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 167,
-    "title": "«Рука лево» №6",
+    "title": "Байкер",
     "rawTitle": "male_arm_left_06",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8195,11 +9195,16 @@
     "image": "images/market/ornaments/ornament-167.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 16,
+      "title": "Байкер",
+      "itemCount": 3
     }
   },
   {
     "id": 168,
-    "title": "«Рука лево» №7",
+    "title": "Киберпанк",
     "rawTitle": "male_arm_left_07",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8219,11 +9224,16 @@
     "image": "images/market/ornaments/ornament-168.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 13,
+      "title": "Киберпанк",
+      "itemCount": 2
     }
   },
   {
     "id": 169,
-    "title": "«Рука лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_arm_left_$1",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8243,11 +9253,16 @@
     "image": "images/market/ornaments/ornament-169.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 240,
-    "title": "«Рука лево» №4",
+    "title": "Пакинг",
     "rawTitle": "female_arm_left_04",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8267,11 +9282,16 @@
     "image": "images/market/ornaments/ornament-240.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 25,
+      "title": "Пакинг",
+      "itemCount": 3
     }
   },
   {
     "id": 241,
-    "title": "«Рука лево» №5",
+    "title": "Каттинг",
     "rawTitle": "female_arm_left_05",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8291,11 +9311,16 @@
     "image": "images/market/ornaments/ornament-241.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 28,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 242,
-    "title": "«Рука лево» №6",
+    "title": "Байкер",
     "rawTitle": "female_arm_left_06",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8315,11 +9340,16 @@
     "image": "images/market/ornaments/ornament-242.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 36,
+      "title": "Байкер",
+      "itemCount": 3
     }
   },
   {
     "id": 243,
-    "title": "«Рука лево» №7",
+    "title": "Киберпанк",
     "rawTitle": "female_arm_left_07",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8339,11 +9369,16 @@
     "image": "images/market/ornaments/ornament-243.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 33,
+      "title": "Киберпанк",
+      "itemCount": 2
     }
   },
   {
     "id": 244,
-    "title": "«Рука лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_arm_left_$1",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8363,11 +9398,16 @@
     "image": "images/market/ornaments/ornament-244.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 284,
-    "title": "«Рука лево» $2",
+    "title": "Летописец",
     "rawTitle": "male_arm_left_$2",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8387,11 +9427,16 @@
     "image": "images/market/ornaments/ornament-284.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 305,
-    "title": "«Рука лево» $2",
+    "title": "Летописец",
     "rawTitle": "female_arm_left_$2",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8411,11 +9456,16 @@
     "image": "images/market/ornaments/ornament-305.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 315,
-    "title": "«Рука лево» №8",
+    "title": "Cмайл",
     "rawTitle": "male_arm_left_08",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8435,11 +9485,16 @@
     "image": "images/market/ornaments/ornament-315.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 47,
+      "title": "Cмайл",
+      "itemCount": 3
     }
   },
   {
     "id": 326,
-    "title": "«Рука лево» №8",
+    "title": "Смайл",
     "rawTitle": "female_arm_left_08",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8459,11 +9514,16 @@
     "image": "images/market/ornaments/ornament-326.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 48,
+      "title": "Смайл",
+      "itemCount": 3
     }
   },
   {
     "id": 349,
-    "title": "«Рука лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_arm_left_august",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8496,11 +9556,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 364,
-    "title": "«Рука лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_arm_left_august",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8533,11 +9598,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 373,
-    "title": "«Рука лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_arm_left_boss",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8557,11 +9627,16 @@
     "image": "images/market/ornaments/ornament-373.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 384,
-    "title": "«Рука лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_arm_left_boss",
     "slotId": 11,
     "slotTitle": "Рука лево",
@@ -8581,6 +9656,11 @@
     "image": "images/market/ornaments/ornament-384.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -8633,7 +9713,7 @@
   },
   {
     "id": 33,
-    "title": "«Кисть право» №3",
+    "title": "Нью-скул",
     "rawTitle": "male_wrist_right_03''",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8653,6 +9733,11 @@
     "image": "images/market/ornaments/ornament-33.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 20,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
@@ -8705,7 +9790,7 @@
   },
   {
     "id": 75,
-    "title": "«Кисть право» №3",
+    "title": "Нью-скул",
     "rawTitle": "female_wrist_right_03''",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8725,6 +9810,11 @@
     "image": "images/market/ornaments/ornament-75.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 40,
+      "title": "Нью-скул",
+      "itemCount": 4
     }
   },
   {
@@ -8777,7 +9867,7 @@
   },
   {
     "id": 170,
-    "title": "«Кисть право» №4",
+    "title": "Суисайд",
     "rawTitle": "male_wrist_right_04",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8799,11 +9889,16 @@
     "image": "images/market/ornaments/ornament-170.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 6,
+      "title": "Суисайд",
+      "itemCount": 2
     }
   },
   {
     "id": 171,
-    "title": "«Кисть право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "male_wrist_right_05",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8825,11 +9920,16 @@
     "image": "images/market/ornaments/ornament-171.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 7,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 172,
-    "title": "«Кисть право» №6",
+    "title": "Сэлтик",
     "rawTitle": "male_wrist_right_06",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8851,11 +9951,16 @@
     "image": "images/market/ornaments/ornament-172.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 15,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 173,
-    "title": "«Кисть право» №7",
+    "title": "Рокер",
     "rawTitle": "male_wrist_right_07",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8877,11 +9982,16 @@
     "image": "images/market/ornaments/ornament-173.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 12,
+      "title": "Рокер",
+      "itemCount": 2
     }
   },
   {
     "id": 174,
-    "title": "«Кисть право» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_wrist_right_$1",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8903,11 +10013,16 @@
     "image": "images/market/ornaments/ornament-174.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 245,
-    "title": "«Кисть право» №4",
+    "title": "Суисайд",
     "rawTitle": "female_wrist_right_04",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8929,11 +10044,16 @@
     "image": "images/market/ornaments/ornament-245.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 26,
+      "title": "Суисайд",
+      "itemCount": 2
     }
   },
   {
     "id": 246,
-    "title": "«Кисть право» №5",
+    "title": "Тяжёлые ожоги",
     "rawTitle": "female_wrist_right_05",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8955,11 +10075,16 @@
     "image": "images/market/ornaments/ornament-246.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 27,
+      "title": "Тяжёлые ожоги",
+      "itemCount": 7
     }
   },
   {
     "id": 247,
-    "title": "«Кисть право» №6",
+    "title": "Сэлтик",
     "rawTitle": "female_wrist_right_06",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -8981,11 +10106,16 @@
     "image": "images/market/ornaments/ornament-247.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 35,
+      "title": "Сэлтик",
+      "itemCount": 5
     }
   },
   {
     "id": 248,
-    "title": "«Кисть право» №7",
+    "title": "Рокер",
     "rawTitle": "female_wrist_right_07",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9007,11 +10137,16 @@
     "image": "images/market/ornaments/ornament-248.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 32,
+      "title": "Рокер",
+      "itemCount": 2
     }
   },
   {
     "id": 249,
-    "title": "«Кисть право» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_wrist_right_$1",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9033,11 +10168,16 @@
     "image": "images/market/ornaments/ornament-249.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 283,
-    "title": "«Кисть право» $2",
+    "title": "Летописец",
     "rawTitle": "male_wrist_right_$2",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9059,11 +10199,16 @@
     "image": "images/market/ornaments/ornament-283.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 306,
-    "title": "«Кисть право» $2",
+    "title": "Летописец",
     "rawTitle": "female_wrist_right_$2",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9085,11 +10230,16 @@
     "image": "images/market/ornaments/ornament-306.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 316,
-    "title": "«Кисть право» №8",
+    "title": "Фэйс-ту-фэйс",
     "rawTitle": "male_wrist_right_08",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9111,11 +10261,16 @@
     "image": "images/market/ornaments/ornament-316.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 43,
+      "title": "Фэйс-ту-фэйс",
+      "itemCount": 3
     }
   },
   {
     "id": 327,
-    "title": "«Кисть право» №8",
+    "title": "Фэйс-ту-фэйс",
     "rawTitle": "female_wrist_right_08",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9137,11 +10292,16 @@
     "image": "images/market/ornaments/ornament-327.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 44,
+      "title": "Фэйс-ту-фэйс",
+      "itemCount": 3
     }
   },
   {
     "id": 350,
-    "title": "«Кисть право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_wrist_right_august",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9163,11 +10323,16 @@
     "image": "images/market/ornaments/ornament-350.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 365,
-    "title": "«Кисть право» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_wrist_right_august",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9189,11 +10354,16 @@
     "image": "images/market/ornaments/ornament-365.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 372,
-    "title": "«Кисть право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_wrist_right_boss",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9215,11 +10385,16 @@
     "image": "images/market/ornaments/ornament-372.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 385,
-    "title": "«Кисть право» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_wrist_right_boss",
     "slotId": 12,
     "slotTitle": "Кисть право",
@@ -9241,6 +10416,11 @@
     "image": "images/market/ornaments/ornament-385.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -9305,7 +10485,7 @@
   },
   {
     "id": 36,
-    "title": "«Живот» №3",
+    "title": "Якудза",
     "rawTitle": "male_belly_03",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9331,6 +10511,11 @@
     "image": "images/market/ornaments/ornament-36.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 17,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -9395,7 +10580,7 @@
   },
   {
     "id": 78,
-    "title": "«Живот» №3",
+    "title": "Якудза",
     "rawTitle": "female_belly_03",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9421,6 +10606,11 @@
     "image": "images/market/ornaments/ornament-78.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 37,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -9485,7 +10675,7 @@
   },
   {
     "id": 175,
-    "title": "«Живот» №4",
+    "title": "Хирургические швы",
     "rawTitle": "male_belly_04",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9513,11 +10703,16 @@
     "image": "images/market/ornaments/ornament-175.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 4,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 176,
-    "title": "«Живот» №5",
+    "title": "Каттинг",
     "rawTitle": "male_belly_05",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9545,11 +10740,16 @@
     "image": "images/market/ornaments/ornament-176.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 8,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 177,
-    "title": "«Живот» №6",
+    "title": "Рипер",
     "rawTitle": "male_belly_06",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9577,11 +10777,16 @@
     "image": "images/market/ornaments/ornament-177.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 14,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 178,
-    "title": "«Живот» №7",
+    "title": "Ориентал",
     "rawTitle": "male_belly_07",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9609,11 +10814,16 @@
     "image": "images/market/ornaments/ornament-178.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 179,
-    "title": "«Живот» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_belly_$1",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9641,11 +10851,16 @@
     "image": "images/market/ornaments/ornament-179.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 250,
-    "title": "«Живот» №4",
+    "title": "Хирургические швы",
     "rawTitle": "female_belly_04",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9673,11 +10888,16 @@
     "image": "images/market/ornaments/ornament-250.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 24,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 251,
-    "title": "«Живот» №5",
+    "title": "Каттинг",
     "rawTitle": "female_belly_05",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9705,11 +10925,16 @@
     "image": "images/market/ornaments/ornament-251.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 28,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 252,
-    "title": "«Живот» №6",
+    "title": "Рипер",
     "rawTitle": "female_belly_06",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9737,11 +10962,16 @@
     "image": "images/market/ornaments/ornament-252.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 34,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 253,
-    "title": "«Живот» №7",
+    "title": "Ориентал",
     "rawTitle": "female_belly_07",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9769,11 +10999,16 @@
     "image": "images/market/ornaments/ornament-253.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 254,
-    "title": "«Живот» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_belly_$1",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9801,11 +11036,16 @@
     "image": "images/market/ornaments/ornament-254.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 282,
-    "title": "«Живот» $2",
+    "title": "Летописец",
     "rawTitle": "male_belly_$2",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9833,11 +11073,16 @@
     "image": "images/market/ornaments/ornament-282.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 307,
-    "title": "«Живот» $2",
+    "title": "Летописец",
     "rawTitle": "female_belly_$2",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9865,11 +11110,16 @@
     "image": "images/market/ornaments/ornament-307.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 317,
-    "title": "«Живот» №8",
+    "title": "Тотем",
     "rawTitle": "male_belly_08",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9897,11 +11147,16 @@
     "image": "images/market/ornaments/ornament-317.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 45,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 328,
-    "title": "«Живот» №8",
+    "title": "Тотем",
     "rawTitle": "female_belly_08",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9929,11 +11184,16 @@
     "image": "images/market/ornaments/ornament-328.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 46,
+      "title": "Тотем",
+      "itemCount": 5
     }
   },
   {
     "id": 334,
-    "title": "«Живот» №9",
+    "title": "Чужой",
     "rawTitle": "male_belly_09",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9961,11 +11221,16 @@
     "image": "images/market/ornaments/ornament-334.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 49,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 338,
-    "title": "«Живот» №9",
+    "title": "Чужой",
     "rawTitle": "female_belly_09",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -9993,11 +11258,16 @@
     "image": "images/market/ornaments/ornament-338.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 50,
+      "title": "Чужой",
+      "itemCount": 4
     }
   },
   {
     "id": 351,
-    "title": "«Живот» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_belly_august",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -10038,11 +11308,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 366,
-    "title": "«Живот» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_belly_august",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -10083,11 +11358,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 371,
-    "title": "«Живот» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_belly_boss",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -10115,11 +11395,16 @@
     "image": "images/market/ornaments/ornament-371.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 386,
-    "title": "«Живот» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_belly_boss",
     "slotId": 13,
     "slotTitle": "Живот",
@@ -10147,6 +11432,11 @@
     "image": "images/market/ornaments/ornament-386.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -10393,7 +11683,7 @@
   },
   {
     "id": 180,
-    "title": "«Талия» №4",
+    "title": "Хирургические швы",
     "rawTitle": "male_waist_04",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10421,11 +11711,16 @@
     "image": "images/market/ornaments/ornament-180.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 4,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 181,
-    "title": "«Талия» №5",
+    "title": "Каттинг",
     "rawTitle": "male_waist_05",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10453,11 +11748,16 @@
     "image": "images/market/ornaments/ornament-181.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 8,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 182,
-    "title": "«Талия» №6",
+    "title": "Рипер",
     "rawTitle": "male_waist_06",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10485,11 +11785,16 @@
     "image": "images/market/ornaments/ornament-182.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 14,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 183,
-    "title": "«Талия» №7",
+    "title": "Ориентал",
     "rawTitle": "male_waist_07",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10517,11 +11822,16 @@
     "image": "images/market/ornaments/ornament-183.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 10,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 184,
-    "title": "«Талия» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_waist_$1",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10547,11 +11857,16 @@
     "image": "images/market/ornaments/ornament-184.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 255,
-    "title": "«Талия» №4",
+    "title": "Хирургические швы",
     "rawTitle": "female_waist_04",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10579,11 +11894,16 @@
     "image": "images/market/ornaments/ornament-255.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 24,
+      "title": "Хирургические швы",
+      "itemCount": 4
     }
   },
   {
     "id": 256,
-    "title": "«Талия» №5",
+    "title": "Каттинг",
     "rawTitle": "female_waist_05",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10611,11 +11931,16 @@
     "image": "images/market/ornaments/ornament-256.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 28,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 257,
-    "title": "«Талия» №6",
+    "title": "Рипер",
     "rawTitle": "female_waist_06",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10643,11 +11968,16 @@
     "image": "images/market/ornaments/ornament-257.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 34,
+      "title": "Рипер",
+      "itemCount": 4
     }
   },
   {
     "id": 258,
-    "title": "«Талия» №7",
+    "title": "Ориентал",
     "rawTitle": "female_waist_07",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10675,11 +12005,16 @@
     "image": "images/market/ornaments/ornament-258.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 30,
+      "title": "Ориентал",
+      "itemCount": 8
     }
   },
   {
     "id": 259,
-    "title": "«Талия» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_waist_$1",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10713,11 +12048,16 @@
     "image": "images/market/ornaments/ornament-259.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 281,
-    "title": "«Талия» $2",
+    "title": "Летописец",
     "rawTitle": "male_waist_$2",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10751,11 +12091,16 @@
     "image": "images/market/ornaments/ornament-281.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 308,
-    "title": "«Талия» $2",
+    "title": "Летописец",
     "rawTitle": "female_waist_$2",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10789,11 +12134,16 @@
     "image": "images/market/ornaments/ornament-308.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 352,
-    "title": "«Талия» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_waist_august",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10834,11 +12184,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 367,
-    "title": "«Талия» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_waist_august",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10879,11 +12234,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 370,
-    "title": "«Талия» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_waist_boss",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10911,11 +12271,16 @@
     "image": "images/market/ornaments/ornament-370.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 388,
-    "title": "«Талия» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_waist_boss",
     "slotId": 14,
     "slotTitle": "Талия",
@@ -10941,6 +12306,11 @@
     "image": "images/market/ornaments/ornament-388.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
@@ -10993,7 +12363,7 @@
   },
   {
     "id": 42,
-    "title": "«Кисть лево» №3",
+    "title": "Якудза",
     "rawTitle": "male_wrist_left_03",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11013,6 +12383,11 @@
     "image": "images/market/ornaments/ornament-42.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 17,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -11065,7 +12440,7 @@
   },
   {
     "id": 84,
-    "title": "«Кисть лево» №3",
+    "title": "Якудза",
     "rawTitle": "female_wrist_left_03",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11085,6 +12460,11 @@
     "image": "images/market/ornaments/ornament-84.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 37,
+      "title": "Якудза",
+      "itemCount": 5
     }
   },
   {
@@ -11137,7 +12517,7 @@
   },
   {
     "id": 185,
-    "title": "«Кисть лево» №4",
+    "title": "Пакинг",
     "rawTitle": "male_wrist_left_04",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11159,11 +12539,16 @@
     "image": "images/market/ornaments/ornament-185.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 5,
+      "title": "Пакинг",
+      "itemCount": 3
     }
   },
   {
     "id": 186,
-    "title": "«Кисть лево» №5",
+    "title": "Каттинг",
     "rawTitle": "male_wrist_left_05",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11185,11 +12570,16 @@
     "image": "images/market/ornaments/ornament-186.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 8,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 187,
-    "title": "«Кисть лево» №6",
+    "title": "Байкер",
     "rawTitle": "male_wrist_left_06",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11211,11 +12601,16 @@
     "image": "images/market/ornaments/ornament-187.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 16,
+      "title": "Байкер",
+      "itemCount": 3
     }
   },
   {
     "id": 188,
-    "title": "«Кисть лево» №7",
+    "title": "Киберпанк",
     "rawTitle": "male_wrist_left_07",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11237,11 +12632,16 @@
     "image": "images/market/ornaments/ornament-188.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 13,
+      "title": "Киберпанк",
+      "itemCount": 2
     }
   },
   {
     "id": 189,
-    "title": "«Кисть лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "male_wrist_left_$1",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11269,11 +12669,16 @@
     "image": "images/market/ornaments/ornament-189.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 1,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 260,
-    "title": "«Кисть лево» №4",
+    "title": "Пакинг",
     "rawTitle": "female_wrist_left_04",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11295,11 +12700,16 @@
     "image": "images/market/ornaments/ornament-260.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 25,
+      "title": "Пакинг",
+      "itemCount": 3
     }
   },
   {
     "id": 261,
-    "title": "«Кисть лево» №5",
+    "title": "Каттинг",
     "rawTitle": "female_wrist_left_05",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11321,11 +12731,16 @@
     "image": "images/market/ornaments/ornament-261.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 28,
+      "title": "Каттинг",
+      "itemCount": 6
     }
   },
   {
     "id": 262,
-    "title": "«Кисть лево» №6",
+    "title": "Байкер",
     "rawTitle": "female_wrist_left_06",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11347,11 +12762,16 @@
     "image": "images/market/ornaments/ornament-262.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 36,
+      "title": "Байкер",
+      "itemCount": 3
     }
   },
   {
     "id": 263,
-    "title": "«Кисть лево» №7",
+    "title": "Киберпанк",
     "rawTitle": "female_wrist_left_07",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11373,11 +12793,16 @@
     "image": "images/market/ornaments/ornament-263.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 33,
+      "title": "Киберпанк",
+      "itemCount": 2
     }
   },
   {
     "id": 264,
-    "title": "«Кисть лево» $1",
+    "title": "Чистильщик",
     "rawTitle": "female_wrist_left_$1",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11405,11 +12830,16 @@
     "image": "images/market/ornaments/ornament-264.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 21,
+      "title": "Чистильщик",
+      "itemCount": 15
     }
   },
   {
     "id": 280,
-    "title": "«Кисть лево» $2",
+    "title": "Летописец",
     "rawTitle": "male_wrist_left_$2",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11437,11 +12867,16 @@
     "image": "images/market/ornaments/ornament-280.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 41,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 309,
-    "title": "«Кисть лево» $2",
+    "title": "Летописец",
     "rawTitle": "female_wrist_left_$2",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11469,11 +12904,16 @@
     "image": "images/market/ornaments/ornament-309.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 42,
+      "title": "Летописец",
+      "itemCount": 15
     }
   },
   {
     "id": 318,
-    "title": "«Кисть лево» №8",
+    "title": "Cмайл",
     "rawTitle": "male_wrist_left_08",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11495,11 +12935,16 @@
     "image": "images/market/ornaments/ornament-318.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 47,
+      "title": "Cмайл",
+      "itemCount": 3
     }
   },
   {
     "id": 329,
-    "title": "«Кисть лево» №8",
+    "title": "Смайл",
     "rawTitle": "female_wrist_left_08",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11521,11 +12966,16 @@
     "image": "images/market/ornaments/ornament-329.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 48,
+      "title": "Смайл",
+      "itemCount": 3
     }
   },
   {
     "id": 353,
-    "title": "«Кисть лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "male_wrist_left_august",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11560,11 +13010,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 51,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 368,
-    "title": "«Кисть лево» AUGUST",
+    "title": "Гайвер",
     "rawTitle": "female_wrist_left_august",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11599,11 +13054,16 @@
           "location": "$-2"
         }
       ]
+    },
+    "set": {
+      "id": 52,
+      "title": "Гайвер",
+      "itemCount": 15
     }
   },
   {
     "id": 369,
-    "title": "«Кисть лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "male_wrist_left_boss",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11625,11 +13085,16 @@
     "image": "images/market/ornaments/ornament-369.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 53,
+      "title": "Зомби",
+      "itemCount": 15
     }
   },
   {
     "id": 387,
-    "title": "«Кисть лево» [Босс]",
+    "title": "Зомби",
     "rawTitle": "female_wrist_left_boss",
     "slotId": 15,
     "slotTitle": "Кисть лево",
@@ -11649,6 +13114,11 @@
     "image": "images/market/ornaments/ornament-387.webp",
     "sources": {
       "bosses": []
+    },
+    "set": {
+      "id": 54,
+      "title": "Зомби",
+      "itemCount": 15
     }
   }
 ]
