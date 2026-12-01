@@ -552,7 +552,7 @@
     "image": "images/weapons/weapon_107.webp",
     "title": "Опасная бритва",
     "sex": "male",
-    "needsFormatted": "Уровень игрока 50+",
+    "needsFormatted": "Уровень игрока 50+; Боевой ранг: 10000",
     "upgrade": {
       "canUpgrade": true,
       "maxLevel": 10,
@@ -1113,7 +1113,7 @@
     "image": "images/weapons/weapon_454.webp",
     "title": "Хоккейная клюшка",
     "sex": "male",
-    "needsFormatted": "Доступно сразу",
+    "needsFormatted": "Боевой ранг: 13700",
     "upgrade": {
       "canUpgrade": true,
       "maxLevel": 10,
@@ -2756,7 +2756,7 @@
     "image": "images/weapons/weapon_1103.webp",
     "title": "Складной стул",
     "sex": "male",
-    "needsFormatted": "Доступно сразу",
+    "needsFormatted": "Боевой ранг: 22565",
     "upgrade": {
       "canUpgrade": true,
       "maxLevel": 25,
