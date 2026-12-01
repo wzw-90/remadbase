@@ -34,7 +34,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
