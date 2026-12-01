@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-MdXgzn2qHTniHZW1hVvdW4f6OZsKxe191AFFtwPQF44='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DzBksjysXoSVQ2Jx7+z0bivm4nPWvsjGupHh/zknF30='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -6013,6 +6013,35 @@
         const statsStr = (upg.perLevelStats || []).map(s => `<span style="color:#38bdf8;font-weight:700;">+${s.count} ${s.name}</span>`).join(', ');
         const totalMaxStr = (upg.perLevelStats || []).map(s => `<span style="color:#10b981;font-weight:700;">+${(s.count * upg.maxLevel).toLocaleString()} ${s.name}</span>`).join(', ');
 
+        const upgradeOptions = Array.isArray(upg.options) ? upg.options : [];
+        const upgradeCurrencyMeta = {
+          currency1: { label: '🪙 За монеты', titleColor: 'var(--accent-gold)', valueColor: '#cbd5e1', borderColor: '#334155', unit: ['монета', 'монеты', 'монет'] },
+          currency3: { label: '💊 За таблетки', titleColor: 'var(--accent-pills)', valueColor: '#38bdf8', borderColor: '#334155', unit: ['таблетка', 'таблетки', 'таблеток'] },
+          currency2: { label: '💵 За купюры', titleColor: 'var(--accent-green)', valueColor: '#34d399', borderColor: 'rgba(16,185,129,0.4)', unit: ['купюра', 'купюры', 'купюр'] }
+        };
+        const upgradeOptionsHtml = upgradeOptions.length > 0 ? `
+            <div style="margin-top:0.6rem;font-size:0.78rem;font-weight:700;color:#fff;">Чем и с каким шансом улучшать:</div>
+            <div style="display:grid;grid-template-columns:repeat(${Math.min(upgradeOptions.length, 3)}, minmax(0, 1fr));gap:0.4rem;margin-top:0.4rem;">
+              ${upgradeOptions.map(opt => {
+                const meta = upgradeCurrencyMeta[opt.currency] || { label: opt.label || opt.name || opt.currency, titleColor: '#cbd5e1', valueColor: '#cbd5e1', borderColor: '#334155', unit: null };
+                const probNum = typeof opt.probability === 'number' && Number.isFinite(opt.probability) ? opt.probability : null;
+                const probText = probNum !== null ? `${probNum.toLocaleString('ru-RU', { maximumFractionDigits: 2 })}%` : escapeHtml(opt.chance || '—');
+                const isGuaranteed = probNum !== null && probNum >= 100;
+                const priceText = opt.price > 0 && meta.unit ? plural(opt.price, meta.unit[0], meta.unit[1], meta.unit[2]) : '';
+                const subText = priceText || (isGuaranteed ? 'Без риска' : 'Шанс улучшения');
+                return `
+                  <div class="weapon-upgrade-option" data-currency="${escapeHtml(opt.currency || '')}" style="background:#090d16;border:1px solid ${isGuaranteed ? 'rgba(16,185,129,0.4)' : meta.borderColor};border-radius:4px;padding:0.45rem 0.35rem;text-align:center;">
+                    <div style="font-size:0.72rem;color:${meta.titleColor};font-weight:600;">${escapeHtml(opt.label || meta.label)}</div>
+                    <div style="font-size:1rem;font-weight:700;color:${isGuaranteed ? '#34d399' : meta.valueColor};margin:2px 0;font-family:var(--font-mono);">${probText}</div>
+                    <div style="font-size:0.67rem;color:${isGuaranteed ? '#10b981' : 'var(--text-muted)'};">${escapeHtml(subText)}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+        ` : `
+            <div style="margin-top:0.6rem;font-size:0.76rem;color:var(--text-muted);">ℹ️ Варианты улучшения в мастерской игры не заданы.</div>
+        `;
+
         upgradeHtml = `
           <div style="margin-top:0.85rem;background:rgba(255,255,255,0.03);border:1px solid #1e293b;border-radius:4px;padding:0.75rem;">
             <div style="font-size:0.84rem;font-weight:700;color:var(--accent-gold);margin-bottom:0.45rem;display:flex;align-items:center;gap:0.4rem;">
@@ -6023,25 +6052,7 @@
               <div>• <strong>Бонус за 1 уровень:</strong> ${statsStr}</div>
               ${upg.maxLevel > 1 ? `<div>• <strong>Суммарный бонус на ${upg.maxLevel} ур.:</strong> ${totalMaxStr}</div>` : ''}
             </div>
-
-            <div style="margin-top:0.6rem;font-size:0.78rem;font-weight:700;color:#fff;">Чем и с каким шансом улучшать:</div>
-            <div style="display:grid;grid-template-columns:repeat(3, 1fr);gap:0.4rem;margin-top:0.4rem;">
-              <div style="background:#090d16;border:1px solid #334155;border-radius:4px;padding:0.45rem 0.35rem;text-align:center;">
-                <div style="font-size:0.72rem;color:var(--accent-gold);font-weight:600;">🪙 За монеты</div>
-                <div style="font-size:1rem;font-weight:700;color:#cbd5e1;margin:2px 0;font-family:var(--font-mono);">~11%</div>
-                <div style="font-size:0.67rem;color:var(--text-muted);">Низкий шанс</div>
-              </div>
-              <div style="background:#090d16;border:1px solid #334155;border-radius:4px;padding:0.45rem 0.35rem;text-align:center;">
-                <div style="font-size:0.72rem;color:var(--accent-pills);font-weight:600;">💊 За таблетки</div>
-                <div style="font-size:1rem;font-weight:700;color:#38bdf8;margin:2px 0;font-family:var(--font-mono);">~55%</div>
-                <div style="font-size:0.67rem;color:var(--text-muted);">Средний шанс</div>
-              </div>
-              <div style="background:#090d16;border:1px solid rgba(16,185,129,0.4);border-radius:4px;padding:0.45rem 0.35rem;text-align:center;">
-                <div style="font-size:0.72rem;color:var(--accent-green);font-weight:600;">💵 За купюры</div>
-                <div style="font-size:1rem;font-weight:700;color:#34d399;margin:2px 0;font-family:var(--font-mono);">100%</div>
-                <div style="font-size:0.67rem;color:#10b981;">Без риска</div>
-              </div>
-            </div>
+            ${upgradeOptionsHtml}
           </div>
         `;
       } else {
