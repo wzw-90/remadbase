@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-DzBksjysXoSVQ2Jx7+z0bivm4nPWvsjGupHh/zknF30='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-1EVWsZizwpo18R0oPcYTy5od5xFQufqCEQfiVVFjyMQ='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -3920,12 +3920,13 @@
                   </div>
                   <div style="font-size:0.75rem;color:#f87171;font-weight:700;display:flex;align-items:center;gap:0.35rem;margin-top:2px;">
                     <span>⚔️ +${w.damage.toLocaleString()}</span>
-                    <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;">#${w.id}</span>
+                    <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;">• ${w.maxUseCount > 0 ? w.maxUseCount + ' уд.' : 'Бесконечно'}</span>
+                    <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;margin-left:auto;">#${w.id}</span>
                   </div>
                 </div>
               </div>
               <div style="font-size:0.74rem;display:flex;justify-content:space-between;color:var(--text-muted);margin-top:0.3rem;">
-                <span>${w.maxUseCount > 0 ? w.maxUseCount + ' уд.' : 'Бесконечно'}</span>
+                <span>${formatWeaponLevelAvailability(w)}</span>
                 <span style="color:var(--accent-gold);font-weight:600;">${priceStr}</span>
               </div>
             </div>
@@ -4281,12 +4282,13 @@
                     </div>
                     <div style="font-size:0.75rem;color:#f87171;font-weight:700;display:flex;align-items:center;gap:0.35rem;margin-top:2px;">
                       <span>⚔️ +${w.damage.toLocaleString()}</span>
+                      <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;">• ${w.maxUseCount > 0 ? w.maxUseCount + ' уд.' : 'Бесконечно'}</span>
                       <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;margin-left:auto;">#${w.id}</span>
                     </div>
                   </div>
                 </div>
                 <div style="font-size:0.74rem;display:flex;justify-content:space-between;color:var(--text-muted);margin-top:0.3rem;">
-                  <span>${w.maxUseCount > 0 ? w.maxUseCount + ' уд.' : 'Бесконечно'}</span>
+                  <span>${formatWeaponLevelAvailability(w)}</span>
                   <span style="color:var(--accent-gold);font-weight:600;">${priceStr}</span>
                 </div>
               </div>
@@ -4639,12 +4641,13 @@
                 </div>
                 <div style="font-size:0.75rem;color:#f87171;font-weight:700;display:flex;align-items:center;gap:0.35rem;margin-top:2px;">
                   <span>Урон: +${w.damage.toLocaleString()}</span>
+                  <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;">• ${w.maxUseCount > 0 ? w.maxUseCount + ' уд.' : 'Бесконечно'}</span>
                   <span style="font-size:0.68rem;color:var(--text-muted);font-weight:400;">#${w.id}</span>
                 </div>
               </div>
             </div>
             <div style="font-size:0.74rem;display:flex;justify-content:space-between;color:var(--text-muted);margin-top:0.3rem;">
-              <span>${w.maxUseCount > 0 ? w.maxUseCount + ' уд.' : 'Бесконечно'}</span>
+              <span>${formatWeaponLevelAvailability(w)}</span>
               <span style="color:var(--accent-gold);font-weight:600;">${priceStr}</span>
             </div>
           </div>
@@ -5968,6 +5971,11 @@
       setHtml(UI.modalBody, bodyHtml);
       UI.modal.classList.add('open');
       document.body.style.overflow = 'hidden';
+    }
+
+    function formatWeaponLevelAvailability(w) {
+      const minLevel = w && w.needs && Number(w.needs.min_level);
+      return Number.isFinite(minLevel) && minLevel > 0 ? `С ${minLevel} ур.` : 'С 0 ур.';
     }
 
     function openWeaponDetails(weaponId, fromBossId = null) {
