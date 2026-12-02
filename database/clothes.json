@@ -1,25 +1,5 @@
 [
   {
-    "id": 3,
-    "title": "Бинты",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
     "id": 31,
     "title": "Домашняя одежда",
     "category": "Майка",
@@ -550,106 +530,6 @@
     ],
     "image": "https://cdn.remad.me/assets/sha256/6c813fbeee5e693b11dd2e24f04930fd224fc88cd903fbc5530ca880194693a4.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/6c813fbeee5e693b11dd2e24f04930fd224fc88cd903fbc5530ca880194693a4.webp",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 53,
-    "title": "Дубинка с гвоздями",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 8,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 54,
-    "title": "Труба",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 13,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 55,
-    "title": "Скальпель",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 19,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 56,
-    "title": "Молот",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 41,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 57,
-    "title": "Нож",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 8,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
     "sources": {
       "bosses": []
     }
@@ -1626,166 +1506,6 @@
     ],
     "image": "https://cdn.remad.me/assets/sha256/ff117d5e9cbf5179859997686eec926245c224906535150a47841befa0ab2629.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/ff117d5e9cbf5179859997686eec926245c224906535150a47841befa0ab2629.webp",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 104,
-    "title": "Когти",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 105,
-    "title": "Табурет",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 33,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 106,
-    "title": "Лом",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 45,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 107,
-    "title": "Опасная бритва",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 50,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 108,
-    "title": "Кухонный нож",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 109,
-    "title": "Тесак мясника",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 110,
-    "title": "Пожарный топор",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 111,
-    "title": "Арматура",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 38,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
     "sources": {
       "bosses": []
     }
@@ -5806,6 +5526,11 @@
     "sources": {
       "bosses": [
         {
+          "bossId": 21,
+          "bossTitle": "Стефан и Ганс Крейг",
+          "probability": 1
+        },
+        {
           "bossId": 31,
           "bossTitle": "Хуго Ван Дер Вейден",
           "probability": 1
@@ -5844,6 +5569,11 @@
           "bossId": 21,
           "bossTitle": "Стефан и Ганс Крейг",
           "probability": 1
+        },
+        {
+          "bossId": 22,
+          "bossTitle": "Вальтер Шпинне",
+          "probability": 1
         }
       ]
     }
@@ -5878,6 +5608,11 @@
         {
           "bossId": 22,
           "bossTitle": "Вальтер Шпинне",
+          "probability": 1
+        },
+        {
+          "bossId": 13,
+          "bossTitle": "Зузанна и Анита Болеславски",
           "probability": 1
         }
       ]
@@ -5914,6 +5649,11 @@
           "bossId": 14,
           "bossTitle": "Геррод и Герда",
           "probability": 1
+        },
+        {
+          "bossId": 30,
+          "bossTitle": "Аделаида Шальца",
+          "probability": 1
         }
       ]
     }
@@ -5948,6 +5688,11 @@
         {
           "bossId": 13,
           "bossTitle": "Зузанна и Анита Болеславски",
+          "probability": 1
+        },
+        {
+          "bossId": 14,
+          "bossTitle": "Геррод и Герда",
           "probability": 1
         }
       ]
@@ -5984,6 +5729,11 @@
           "bossId": 30,
           "bossTitle": "Аделаида Шальца",
           "probability": 1
+        },
+        {
+          "bossId": 31,
+          "bossTitle": "Хуго Ван Дер Вейден",
+          "probability": 1
         }
       ]
     }
@@ -6015,6 +5765,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/4899c68dbdf0a9d2a9278275305679cd820d106a777e8194a44a26db109145a4.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 30,
+          "bossTitle": "Аделаида Шальца",
+          "probability": 1
+        },
         {
           "bossId": 31,
           "bossTitle": "Хуго Ван Дер Вейден",
@@ -6227,106 +5982,6 @@
     }
   },
   {
-    "id": 451,
-    "title": "Кувалда",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 60,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 452,
-    "title": "Фредди Крюгер",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 68,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 453,
-    "title": "Цепь",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 50,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 454,
-    "title": "Хоккейная клюшка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 455,
-    "title": "Палаш",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
     "id": 462,
     "title": "Биомех",
     "category": "Головной убор",
@@ -6392,6 +6047,11 @@
           "bossId": 22,
           "bossTitle": "Вальтер Шпинне",
           "probability": 1
+        },
+        {
+          "bossId": 14,
+          "bossTitle": "Геррод и Герда",
+          "probability": 1
         }
       ]
     }
@@ -6423,6 +6083,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/6cbc9783ec238bccbec7cec14f850897688abd825bafdef6d09b6bb77fc43087.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 13,
+          "bossTitle": "Зузанна и Анита Болеславски",
+          "probability": 1
+        },
         {
           "bossId": 14,
           "bossTitle": "Геррод и Герда",
@@ -6458,6 +6123,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/d8bdee234e3ff269159cab3ccb91253c36c3966c6fec6f4a6ae2340e2dd7fff8.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 21,
+          "bossTitle": "Стефан и Ганс Крейг",
+          "probability": 1
+        },
         {
           "bossId": 14,
           "bossTitle": "Геррод и Герда",
@@ -6529,6 +6199,11 @@
     "sources": {
       "bosses": [
         {
+          "bossId": 22,
+          "bossTitle": "Вальтер Шпинне",
+          "probability": 1
+        },
+        {
           "bossId": 30,
           "bossTitle": "Аделаида Шальца",
           "probability": 1
@@ -6566,6 +6241,11 @@
         {
           "bossId": 13,
           "bossTitle": "Зузанна и Анита Болеславски",
+          "probability": 1
+        },
+        {
+          "bossId": 14,
+          "bossTitle": "Геррод и Герда",
           "probability": 1
         }
       ]
@@ -7351,126 +7031,6 @@
     ],
     "image": "https://cdn.remad.me/assets/sha256/1c6bd64ea5fd81fef327b160fd6adf38bb9bceb01ce706d88a76e7685817e2ad.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/1c6bd64ea5fd81fef327b160fd6adf38bb9bceb01ce706d88a76e7685817e2ad.webp",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 532,
-    "title": "Лопата",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 78,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 535,
-    "title": "Коса",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 537,
-    "title": "Копьё",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 539,
-    "title": "Цепная пила",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 65,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 541,
-    "title": "Болгарка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 55,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 543,
-    "title": "Шокер",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 63,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
     "sources": {
       "bosses": []
     }
@@ -10871,146 +10431,6 @@
     }
   },
   {
-    "id": 777,
-    "title": "Колотушка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 75,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 779,
-    "title": "Капельница",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 85,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 781,
-    "title": "Кукла Вуду",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 80,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 783,
-    "title": "Пило-кулак",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 75,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 785,
-    "title": "Катана",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 787,
-    "title": "Костыль",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 789,
-    "title": "Гарпун",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
     "id": 791,
     "title": "Дохлая кошка",
     "category": "Животное",
@@ -11369,46 +10789,6 @@
           "probability": 1
         }
       ]
-    }
-  },
-  {
-    "id": 813,
-    "title": "Деревянный молоток",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 81,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 815,
-    "title": "Новогодняя ёлка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 88,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
     }
   },
   {
@@ -13526,126 +12906,6 @@
     }
   },
   {
-    "id": 957,
-    "title": "Мотыга",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 28,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 959,
-    "title": "Вилы",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 29,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 961,
-    "title": "Секатор",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 963,
-    "title": "Отбойный молоток",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 965,
-    "title": "Пистолет",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 30,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 967,
-    "title": "Пила \"Дружба\"",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 28,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
     "id": 969,
     "title": "Носферату",
     "category": "Майка",
@@ -13898,26 +13158,6 @@
     }
   },
   {
-    "id": 977,
-    "title": "Деревянный крест",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
     "id": 987,
     "title": "Богомол",
     "category": "Животное",
@@ -14087,66 +13327,6 @@
     ],
     "image": "https://cdn.remad.me/assets/sha256/6f2a90472b1b7e81645f25cfda7e75aac7b1f2eff419e374c9c44b0d8230ca61.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/6f2a90472b1b7e81645f25cfda7e75aac7b1f2eff419e374c9c44b0d8230ca61.webp",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 999,
-    "title": "Нога манекена",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 1001,
-    "title": "Посох",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 1003,
-    "title": "Гроза вампиров",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
     "sources": {
       "bosses": []
     }
@@ -15544,46 +14724,6 @@
     }
   },
   {
-    "id": 1103,
-    "title": "Складной стул",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 1104,
-    "title": "Рука мертвеца",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
     "id": 1108,
     "title": "Йети",
     "category": "Животное",
@@ -15864,86 +15004,6 @@
     }
   },
   {
-    "id": 1124,
-    "title": "Рукоять",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 1126,
-    "title": "Трость",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 1128,
-    "title": "Посох Майя",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
-    "id": 1130,
-    "title": "Телефон",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
-    }
-  },
-  {
     "id": 1132,
     "title": "R2D2",
     "category": "Животное",
@@ -15977,26 +15037,6 @@
           "probability": 25
         }
       ]
-    }
-  },
-  {
-    "id": 1134,
-    "title": "Спинной хребет",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
-    "minLevel": 0,
-    "sex": "male",
-    "price": {
-      "currency1": 0,
-      "currency2": 0,
-      "currency3": 0
-    },
-    "baseStats": [],
-    "image": "images/ui/unknown.svg",
-    "remoteImage": "",
-    "sources": {
-      "bosses": []
     }
   },
   {
@@ -16146,10 +15186,10 @@
   },
   {
     "id": 1141,
-    "title": "Позвоночник",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Ангел",
+    "category": "Маска",
+    "categoryId": 1,
+    "slotId": 17,
     "minLevel": 88,
     "sex": "male",
     "price": {
@@ -16175,10 +15215,10 @@
   },
   {
     "id": 1142,
-    "title": "Акустика",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Ангел",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -16204,12 +15244,12 @@
   },
   {
     "id": 1143,
-    "title": "Батарея",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Ангелочек",
+    "category": "Майка",
+    "categoryId": 14,
+    "slotId": 10,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 0,
@@ -16233,12 +15273,12 @@
   },
   {
     "id": 1144,
-    "title": "Люминесцентная лампа",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Ангелочек",
+    "category": "Штаны",
+    "categoryId": 7,
+    "slotId": 11,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 0,
@@ -16262,12 +15302,12 @@
   },
   {
     "id": 1149,
-    "title": "Басуха",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Ангелочек",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 0,
@@ -16320,10 +15360,10 @@
   },
   {
     "id": 1151,
-    "title": "Метла дворника",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Жених",
+    "category": "Штаны",
+    "categoryId": 7,
+    "slotId": 11,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -16378,10 +15418,10 @@
   },
   {
     "id": 1153,
-    "title": "Штопор",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Жених",
+    "category": "Перчатки",
+    "categoryId": 4,
+    "slotId": 13,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -16436,10 +15476,10 @@
   },
   {
     "id": 1155,
-    "title": "Зонтик",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Жених",
+    "category": "Маска",
+    "categoryId": 1,
+    "slotId": 17,
     "minLevel": 100,
     "sex": "male",
     "price": {
@@ -16494,12 +15534,12 @@
   },
   {
     "id": 1157,
-    "title": "Английская трость",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Невеста",
+    "category": "Майка",
+    "categoryId": 14,
+    "slotId": 10,
     "minLevel": 97,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 25,
@@ -16523,12 +15563,12 @@
   },
   {
     "id": 1159,
-    "title": "Лещ",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Невеста",
+    "category": "Обувь",
+    "categoryId": 6,
+    "slotId": 12,
     "minLevel": 105,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 25,
@@ -16552,12 +15592,12 @@
   },
   {
     "id": 1161,
-    "title": "Жало",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Невеста",
+    "category": "Аксессуары",
+    "categoryId": 5,
+    "slotId": 14,
     "minLevel": 100,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 25,
@@ -16581,12 +15621,12 @@
   },
   {
     "id": 1163,
-    "title": "Матумба",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Невеста",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 25,
@@ -16639,10 +15679,10 @@
   },
   {
     "id": 1165,
-    "title": "Кирка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отбросы",
+    "category": "Майка",
+    "categoryId": 14,
+    "slotId": 10,
     "minLevel": 130,
     "sex": "male",
     "price": {
@@ -16663,7 +15703,13 @@
     "image": "images/clothes/cloth_1165.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/602c280055603538ce44a824804f37839f7f29cd7b3012d521bdd20371746bc2.webp",
     "sources": {
-      "bosses": []
+      "bosses": [
+        {
+          "bossId": 64,
+          "bossTitle": "Толстяк",
+          "probability": 10
+        }
+      ]
     }
   },
   {
@@ -16703,12 +15749,12 @@
   },
   {
     "id": 1167,
-    "title": "Шприц",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Магнус Иверман",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 85675,
       "currency2": 0,
@@ -16761,10 +15807,10 @@
   },
   {
     "id": 1169,
-    "title": "Ржавое Мачете",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Магнус Иверман",
+    "category": "Обувь",
+    "categoryId": 6,
+    "slotId": 12,
     "minLevel": 130,
     "sex": "male",
     "price": {
@@ -16819,10 +15865,10 @@
   },
   {
     "id": 1171,
-    "title": "Гронд",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Магнус Иверман",
+    "category": "Аксессуары",
+    "categoryId": 5,
+    "slotId": 14,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -16872,15 +15918,21 @@
     "image": "https://cdn.remad.me/assets/sha256/8f0e0c05ba7f88bf1fa2d69a5b8427c17630446529e62b72ad9f0e2ffe2e274b.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/8f0e0c05ba7f88bf1fa2d69a5b8427c17630446529e62b72ad9f0e2ffe2e274b.webp",
     "sources": {
-      "bosses": []
+      "bosses": [
+        {
+          "bossId": 70,
+          "bossTitle": "Эо Арахнон",
+          "probability": 3
+        }
+      ]
     }
   },
   {
     "id": 1173,
-    "title": "Горелка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Магнус Иверман",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 130,
     "sex": "male",
     "price": {
@@ -16906,12 +15958,12 @@
   },
   {
     "id": 1175,
-    "title": "Газовый баллон",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Магнус Иверман",
+    "category": "Штаны",
+    "categoryId": 7,
+    "slotId": 11,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 85675,
       "currency2": 0,
@@ -16935,12 +15987,12 @@
   },
   {
     "id": 1177,
-    "title": "Багор",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Магнус Иверман",
+    "category": "Перчатки",
+    "categoryId": 4,
+    "slotId": 13,
     "minLevel": 100,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 85675,
       "currency2": 0,
@@ -16964,12 +16016,12 @@
   },
   {
     "id": 1179,
-    "title": "Серп",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Магнус Иверман",
+    "category": "Маска",
+    "categoryId": 1,
+    "slotId": 17,
     "minLevel": 100,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 85675,
       "currency2": 0,
@@ -17022,10 +16074,10 @@
   },
   {
     "id": 1181,
-    "title": "Гаечный ключ",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отбросы",
+    "category": "Обувь",
+    "categoryId": 6,
+    "slotId": 12,
     "minLevel": 100,
     "sex": "male",
     "price": {
@@ -17080,10 +16132,10 @@
   },
   {
     "id": 1183,
-    "title": "Клюшка для гольфа",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отбросы",
+    "category": "Аксессуары",
+    "categoryId": 5,
+    "slotId": 14,
     "minLevel": 100,
     "sex": "male",
     "price": {
@@ -17138,10 +16190,10 @@
   },
   {
     "id": 1185,
-    "title": "Плеть",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отбросы",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -17167,12 +16219,12 @@
   },
   {
     "id": 1187,
-    "title": "Коловорот",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отбросы",
+    "category": "Штаны",
+    "categoryId": 7,
+    "slotId": 11,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 0,
@@ -17196,12 +16248,12 @@
   },
   {
     "id": 1189,
-    "title": "Клинок",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отбросы",
+    "category": "Перчатки",
+    "categoryId": 4,
+    "slotId": 13,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 0,
@@ -17225,12 +16277,12 @@
   },
   {
     "id": 1191,
-    "title": "Палица",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отбросы",
+    "category": "Маска",
+    "categoryId": 1,
+    "slotId": 17,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 0,
       "currency2": 0,
@@ -17254,10 +16306,10 @@
   },
   {
     "id": 1193,
-    "title": "Череподробитель",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Тупокоп",
+    "category": "Штаны",
+    "categoryId": 7,
+    "slotId": 11,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -17282,6 +16334,11 @@
         {
           "bossId": 64,
           "bossTitle": "Толстяк",
+          "probability": 10
+        },
+        {
+          "bossId": 62,
+          "bossTitle": "Глаз",
           "probability": 10
         }
       ]
@@ -17318,16 +16375,21 @@
           "bossId": 62,
           "bossTitle": "Глаз",
           "probability": 10
+        },
+        {
+          "bossId": 63,
+          "bossTitle": "Весельчаки",
+          "probability": 10
         }
       ]
     }
   },
   {
     "id": 1195,
-    "title": "Моргенштерн Greenlight Edition",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Тупокоп",
+    "category": "Перчатки",
+    "categoryId": 4,
+    "slotId": 13,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -17385,6 +16447,11 @@
     "sources": {
       "bosses": [
         {
+          "bossId": 62,
+          "bossTitle": "Глаз",
+          "probability": 10
+        },
+        {
           "bossId": 63,
           "bossTitle": "Весельчаки",
           "probability": 10
@@ -17394,10 +16461,10 @@
   },
   {
     "id": 1197,
-    "title": "Алебарда",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Тупокоп",
+    "category": "Маска",
+    "categoryId": 1,
+    "slotId": 17,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -17422,6 +16489,11 @@
         {
           "bossId": 62,
           "bossTitle": "Глаз",
+          "probability": 10
+        },
+        {
+          "bossId": 63,
+          "bossTitle": "Весельчаки",
           "probability": 10
         }
       ]
@@ -17464,12 +16536,12 @@
   },
   {
     "id": 1199,
-    "title": "Лансер",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Тупокоп",
+    "category": "Майка",
+    "categoryId": 14,
+    "slotId": 10,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 95675,
       "currency2": 0,
@@ -17488,23 +16560,17 @@
     "image": "images/clothes/cloth_1199.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/f996199977c62922866b9fe7050acd94085bf52e11ee3b0726a9583f839b7a7f.webp",
     "sources": {
-      "bosses": [
-        {
-          "bossId": 64,
-          "bossTitle": "Толстяк",
-          "probability": 10
-        }
-      ]
+      "bosses": []
     }
   },
   {
     "id": 1201,
-    "title": "Конфета",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Тупокоп",
+    "category": "Обувь",
+    "categoryId": 6,
+    "slotId": 12,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 95675,
       "currency2": 0,
@@ -17523,23 +16589,17 @@
     "image": "images/clothes/cloth_1201.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/86a2ae9cc1bd18c2ac438798acc5598f4bf02e0188e76488f049a8ea05a87e1b.webp",
     "sources": {
-      "bosses": [
-        {
-          "bossId": 62,
-          "bossTitle": "Глаз",
-          "probability": 10
-        }
-      ]
+      "bosses": []
     }
   },
   {
     "id": 1203,
-    "title": "Череп",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Тупокоп",
+    "category": "Аксессуары",
+    "categoryId": 5,
+    "slotId": 14,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 95675,
       "currency2": 0,
@@ -17558,23 +16618,17 @@
     "image": "images/clothes/cloth_1203.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/15ff1bc9ad6e78f45bee596f0865c381310a977e06a3e4817481e7567bedc463.webp",
     "sources": {
-      "bosses": [
-        {
-          "bossId": 63,
-          "bossTitle": "Весельчаки",
-          "probability": 10
-        }
-      ]
+      "bosses": []
     }
   },
   {
     "id": 1205,
-    "title": "Трезубец",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Тупокоп",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 95675,
       "currency2": 0,
@@ -17593,21 +16647,15 @@
     "image": "images/clothes/cloth_1205.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/f1109bdaab9286eb1bb460d3191c1e43253aed1f5f24b904c599004f26bc5043.webp",
     "sources": {
-      "bosses": [
-        {
-          "bossId": 63,
-          "bossTitle": "Весельчаки",
-          "probability": 10
-        }
-      ]
+      "bosses": []
     }
   },
   {
     "id": 1207,
-    "title": "Световой меч",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Гизмо",
+    "category": "Животное",
+    "categoryId": 8,
+    "slotId": 19,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -17658,10 +16706,10 @@
   },
   {
     "id": 1209,
-    "title": "Крикетная бита",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Нанокостюм",
+    "category": "Штаны",
+    "categoryId": 7,
+    "slotId": 11,
     "minLevel": 150,
     "sex": "male",
     "price": {
@@ -17716,10 +16764,10 @@
   },
   {
     "id": 1211,
-    "title": "Нунчаки",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Нанокостюм",
+    "category": "Перчатки",
+    "categoryId": 4,
+    "slotId": 13,
     "minLevel": 150,
     "sex": "male",
     "price": {
@@ -17774,10 +16822,10 @@
   },
   {
     "id": 1213,
-    "title": "Бита",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Нанокостюм",
+    "category": "Маска",
+    "categoryId": 1,
+    "slotId": 17,
     "minLevel": 150,
     "sex": "male",
     "price": {
@@ -17832,12 +16880,12 @@
   },
   {
     "id": 1215,
-    "title": "Скребок",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Нанокостюм",
+    "category": "Майка",
+    "categoryId": 14,
+    "slotId": 10,
     "minLevel": 150,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 45675,
       "currency2": 0,
@@ -17861,12 +16909,12 @@
   },
   {
     "id": 1219,
-    "title": "Сай",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Нанокостюм",
+    "category": "Аксессуары",
+    "categoryId": 5,
+    "slotId": 14,
     "minLevel": 150,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 45675,
       "currency2": 0,
@@ -17890,12 +16938,12 @@
   },
   {
     "id": 1221,
-    "title": "Хирургическая пила",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Нанокостюм",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 45675,
       "currency2": 0,
@@ -17952,10 +17000,10 @@
   },
   {
     "id": 1223,
-    "title": "Вилка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Смертоклык",
+    "category": "Животное",
+    "categoryId": 8,
+    "slotId": 19,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -17981,10 +17029,10 @@
   },
   {
     "id": 1225,
-    "title": "Ручная пила",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отшельник",
+    "category": "Майка",
+    "categoryId": 14,
+    "slotId": 10,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -18013,6 +17061,11 @@
         {
           "bossId": 69,
           "bossTitle": "Уна Мортана",
+          "probability": 3
+        },
+        {
+          "bossId": 70,
+          "bossTitle": "Эо Арахнон",
           "probability": 3
         }
       ]
@@ -18050,6 +17103,11 @@
     "sources": {
       "bosses": [
         {
+          "bossId": 69,
+          "bossTitle": "Уна Мортана",
+          "probability": 3
+        },
+        {
           "bossId": 70,
           "bossTitle": "Эо Арахнон",
           "probability": 3
@@ -18059,10 +17117,10 @@
   },
   {
     "id": 1227,
-    "title": "Серп",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отшельник",
+    "category": "Обувь",
+    "categoryId": 6,
+    "slotId": 12,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -18128,6 +17186,11 @@
     "sources": {
       "bosses": [
         {
+          "bossId": 69,
+          "bossTitle": "Уна Мортана",
+          "probability": 3
+        },
+        {
           "bossId": 70,
           "bossTitle": "Эо Арахнон",
           "probability": 3
@@ -18137,10 +17200,10 @@
   },
   {
     "id": 1229,
-    "title": "Убийственная курица",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отшельник",
+    "category": "Аксессуары",
+    "categoryId": 5,
+    "slotId": 14,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -18169,6 +17232,11 @@
         {
           "bossId": 69,
           "bossTitle": "Уна Мортана",
+          "probability": 3
+        },
+        {
+          "bossId": 70,
+          "bossTitle": "Эо Арахнон",
           "probability": 3
         }
       ]
@@ -18206,6 +17274,11 @@
     "sources": {
       "bosses": [
         {
+          "bossId": 69,
+          "bossTitle": "Уна Мортана",
+          "probability": 3
+        },
+        {
           "bossId": 70,
           "bossTitle": "Эо Арахнон",
           "probability": 3
@@ -18215,10 +17288,10 @@
   },
   {
     "id": 1231,
-    "title": "Утка всевластия",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отшельник",
+    "category": "Головной убор",
+    "categoryId": 3,
+    "slotId": 18,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -18254,12 +17327,12 @@
   },
   {
     "id": 1233,
-    "title": "Колючий друг",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отшельник",
+    "category": "Штаны",
+    "categoryId": 7,
+    "slotId": 11,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 103475,
       "currency2": 0,
@@ -18282,23 +17355,17 @@
     "image": "images/clothes/cloth_1233.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/5249f047eaaea8d5c5713ad1f9efe43674e652ad9ce77d863b8730ca1d9914dd.webp",
     "sources": {
-      "bosses": [
-        {
-          "bossId": 70,
-          "bossTitle": "Эо Арахнон",
-          "probability": 3
-        }
-      ]
+      "bosses": []
     }
   },
   {
     "id": 1235,
-    "title": "Колесо любви",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отшельник",
+    "category": "Перчатки",
+    "categoryId": 4,
+    "slotId": 13,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 103475,
       "currency2": 0,
@@ -18321,23 +17388,17 @@
     "image": "images/clothes/cloth_1235.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/98a366ea335ffe8f0e5d34194fdbf3f9812c8326b4390c2b25cf59b44e3c05bf.webp",
     "sources": {
-      "bosses": [
-        {
-          "bossId": 70,
-          "bossTitle": "Эо Арахнон",
-          "probability": 3
-        }
-      ]
+      "bosses": []
     }
   },
   {
     "id": 1237,
-    "title": "Успокоительное",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Отшельник",
+    "category": "Маска",
+    "categoryId": 1,
+    "slotId": 17,
     "minLevel": 0,
-    "sex": "male",
+    "sex": "female",
     "price": {
       "currency1": 103475,
       "currency2": 0,
@@ -18360,21 +17421,15 @@
     "image": "images/clothes/cloth_1237.webp",
     "remoteImage": "https://cdn.remad.me/assets/sha256/639a8515005e6a74ff543e4044d53243a0c2d669c859a1fdcc2719d2ab9c4b46.webp",
     "sources": {
-      "bosses": [
-        {
-          "bossId": 70,
-          "bossTitle": "Эо Арахнон",
-          "probability": 3
-        }
-      ]
+      "bosses": []
     }
   },
   {
     "id": 1239,
-    "title": "Лошадка",
-    "category": "Оружие",
-    "categoryId": 9,
-    "slotId": null,
+    "title": "Зомби",
+    "category": "Майка",
+    "categoryId": 14,
+    "slotId": 10,
     "minLevel": 0,
     "sex": "male",
     "price": {
@@ -23611,6 +22666,11 @@
           "bossId": 81,
           "bossTitle": "Госпожа",
           "probability": 1
+        },
+        {
+          "bossId": 82,
+          "bossTitle": "Амбал",
+          "probability": 1
         }
       ]
     }
@@ -23883,6 +22943,11 @@
         {
           "bossId": 83,
           "bossTitle": "Фурия",
+          "probability": 1
+        },
+        {
+          "bossId": 84,
+          "bossTitle": "Зверь",
           "probability": 1
         }
       ]
@@ -24160,6 +23225,11 @@
           "bossId": 57,
           "bossTitle": "Леди Бенедикт",
           "probability": 1
+        },
+        {
+          "bossId": 58,
+          "bossTitle": "Серый программист",
+          "probability": 1
         }
       ]
     }
@@ -24195,6 +23265,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/ab98e8a79f32e2530d81ec4d722ae8c92271bc5d0011c5805b2b67f89eaaf1b1.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 57,
+          "bossTitle": "Леди Бенедикт",
+          "probability": 1
+        },
         {
           "bossId": 58,
           "bossTitle": "Серый программист",
@@ -24238,6 +23313,11 @@
           "bossId": 57,
           "bossTitle": "Леди Бенедикт",
           "probability": 1
+        },
+        {
+          "bossId": 58,
+          "bossTitle": "Серый программист",
+          "probability": 1
         }
       ]
     }
@@ -24273,6 +23353,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/a65cbde4b079c78c68cf78af510f208b099c1577e9daa1a8f88df0cb730bd161.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 57,
+          "bossTitle": "Леди Бенедикт",
+          "probability": 1
+        },
         {
           "bossId": 58,
           "bossTitle": "Серый программист",
@@ -24316,6 +23401,11 @@
           "bossId": 57,
           "bossTitle": "Леди Бенедикт",
           "probability": 1
+        },
+        {
+          "bossId": 58,
+          "bossTitle": "Серый программист",
+          "probability": 1
         }
       ]
     }
@@ -24351,6 +23441,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/eef4d3a89af66cf783b39b1dc5189292e3c1f49734666e41d4ddf4addb10a552.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 57,
+          "bossTitle": "Леди Бенедикт",
+          "probability": 1
+        },
         {
           "bossId": 58,
           "bossTitle": "Серый программист",
@@ -24393,6 +23488,11 @@
         {
           "bossId": 57,
           "bossTitle": "Леди Бенедикт",
+          "probability": 1
+        },
+        {
+          "bossId": 58,
+          "bossTitle": "Серый программист",
           "probability": 1
         }
       ]
@@ -25966,6 +25066,11 @@
           "bossId": 87,
           "bossTitle": "Вильгельм Гольц",
           "probability": 1
+        },
+        {
+          "bossId": 88,
+          "bossTitle": "Госпожа Де Вит",
+          "probability": 1
         }
       ]
     }
@@ -26001,6 +25106,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/36f20074869cda361a080cdad88d342a05ecaf31630a3e8d15e6d9d7c172158b.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 87,
+          "bossTitle": "Вильгельм Гольц",
+          "probability": 1
+        },
         {
           "bossId": 88,
           "bossTitle": "Госпожа Де Вит",
@@ -26044,6 +25154,11 @@
           "bossId": 85,
           "bossTitle": "Румпельштильцхен",
           "probability": 1
+        },
+        {
+          "bossId": 86,
+          "bossTitle": "Арнольд Мецгер",
+          "probability": 1
         }
       ]
     }
@@ -26079,6 +25194,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/b054e2d942c5e84e4a43eb747f48eb2e620d9277146d522b900a611f2ee9d9f5.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 85,
+          "bossTitle": "Румпельштильцхен",
+          "probability": 1
+        },
         {
           "bossId": 86,
           "bossTitle": "Арнольд Мецгер",
@@ -26122,6 +25242,11 @@
           "bossId": 85,
           "bossTitle": "Румпельштильцхен",
           "probability": 1
+        },
+        {
+          "bossId": 86,
+          "bossTitle": "Арнольд Мецгер",
+          "probability": 1
         }
       ]
     }
@@ -26161,6 +25286,11 @@
           "bossId": 87,
           "bossTitle": "Вильгельм Гольц",
           "probability": 1
+        },
+        {
+          "bossId": 88,
+          "bossTitle": "Госпожа Де Вит",
+          "probability": 1
         }
       ]
     }
@@ -26196,6 +25326,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/706c392552236947b9fc1cf9cc3dcd54726a44c932bcaf366b4a0bb434096d50.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 87,
+          "bossTitle": "Вильгельм Гольц",
+          "probability": 1
+        },
         {
           "bossId": 88,
           "bossTitle": "Госпожа Де Вит",
@@ -26239,6 +25374,11 @@
           "bossId": 89,
           "bossTitle": "Маркус Рауш",
           "probability": 1
+        },
+        {
+          "bossId": 90,
+          "bossTitle": "Вольфганг Мясник",
+          "probability": 1
         }
       ]
     }
@@ -26274,6 +25414,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/526bea37f4f0597d734e9a0ccbaead6891f8287142e3d1583a9fce16a52fd939.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 89,
+          "bossTitle": "Маркус Рауш",
+          "probability": 1
+        },
         {
           "bossId": 90,
           "bossTitle": "Вольфганг Мясник",
@@ -26313,6 +25458,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/4ffcac34a7ce068797529de8984cc51c45a8bbef3451d0b2bfa6c87f2cf7aade.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 85,
+          "bossTitle": "Румпельштильцхен",
+          "probability": 1
+        },
         {
           "bossId": 86,
           "bossTitle": "Арнольд Мецгер",
@@ -26356,6 +25506,11 @@
           "bossId": 85,
           "bossTitle": "Румпельштильцхен",
           "probability": 1
+        },
+        {
+          "bossId": 86,
+          "bossTitle": "Арнольд Мецгер",
+          "probability": 1
         }
       ]
     }
@@ -26391,6 +25546,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/d66e216455286a29ed7786a0dab5b7bb8837079058c9f4e55d27ff93d50440ea.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 85,
+          "bossTitle": "Румпельштильцхен",
+          "probability": 1
+        },
         {
           "bossId": 86,
           "bossTitle": "Арнольд Мецгер",
@@ -26434,6 +25594,11 @@
           "bossId": 89,
           "bossTitle": "Маркус Рауш",
           "probability": 1
+        },
+        {
+          "bossId": 90,
+          "bossTitle": "Вольфганг Мясник",
+          "probability": 1
         }
       ]
     }
@@ -26469,6 +25634,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/59d912608548885f8c48b352c07b9d61932f574433663f927bffea3f2f96315e.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 89,
+          "bossTitle": "Маркус Рауш",
+          "probability": 1
+        },
         {
           "bossId": 90,
           "bossTitle": "Вольфганг Мясник",
@@ -26541,6 +25711,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/3e75e19dfec3415b9498d0f23819fd096e90ed9a05c70e2e9598f181bfea63bb.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 87,
+          "bossTitle": "Вильгельм Гольц",
+          "probability": 1
+        },
         {
           "bossId": 88,
           "bossTitle": "Госпожа Де Вит",
@@ -26679,6 +25854,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/36a4004fa541b2b787259efe42aad21e5d9d7139f34bdf225f6a2bea65adc854.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 89,
+          "bossTitle": "Маркус Рауш",
+          "probability": 1
+        },
         {
           "bossId": 90,
           "bossTitle": "Вольфганг Мясник",
@@ -27070,6 +26250,11 @@
     "sources": {
       "bosses": [
         {
+          "bossId": 96,
+          "bossTitle": "Чёрная Бетти",
+          "probability": 0.1
+        },
+        {
           "bossId": 98,
           "bossTitle": "Ронин",
           "probability": 0.01
@@ -27108,6 +26293,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/1d5e4da1386384dd9bf27e4ca11c0390827570798b5f54c130364674288ac88f.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 94,
+          "bossTitle": "Кукловод",
+          "probability": 0.1
+        },
         {
           "bossId": 99,
           "bossTitle": "Эксперимент",
@@ -27349,6 +26539,11 @@
           "bossId": 94,
           "bossTitle": "Кукловод",
           "probability": 0.1
+        },
+        {
+          "bossId": 98,
+          "bossTitle": "Ронин",
+          "probability": 0.01
         }
       ]
     }
@@ -27384,6 +26579,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/8b53feab798e57ca3d6482d44d7b1fecd51216b95233cb7c5330929df33beb08.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 94,
+          "bossTitle": "Кукловод",
+          "probability": 0.1
+        },
         {
           "bossId": 98,
           "bossTitle": "Ронин",
@@ -27423,6 +26623,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/faec21fd87f22ea5fbafd377a6b6f9860cc1f42583d870d3b619780dde2071c0.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 101,
+          "bossTitle": "Пироман",
+          "probability": 0.1
+        },
         {
           "bossId": 99,
           "bossTitle": "Эксперимент",
@@ -27466,6 +26671,11 @@
           "bossId": 101,
           "bossTitle": "Пироман",
           "probability": 0.1
+        },
+        {
+          "bossId": 99,
+          "bossTitle": "Эксперимент",
+          "probability": 0.1
         }
       ]
     }
@@ -27501,6 +26711,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/907bdcd04135eb9a21037f9a3a037000467e629ec9c98ad809ba00aafcfc568e.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 101,
+          "bossTitle": "Пироман",
+          "probability": 0.1
+        },
         {
           "bossId": 99,
           "bossTitle": "Эксперимент",
@@ -27544,6 +26759,11 @@
           "bossId": 101,
           "bossTitle": "Пироман",
           "probability": 0.1
+        },
+        {
+          "bossId": 99,
+          "bossTitle": "Эксперимент",
+          "probability": 0.1
         }
       ]
     }
@@ -27579,6 +26799,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/5bc022639b39b013531d77cf3aaf14f85c17f8a589e801c36c80f131b19f530c.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 101,
+          "bossTitle": "Пироман",
+          "probability": 0.1
+        },
         {
           "bossId": 99,
           "bossTitle": "Эксперимент",
@@ -27622,6 +26847,11 @@
           "bossId": 94,
           "bossTitle": "Кукловод",
           "probability": 0.1
+        },
+        {
+          "bossId": 98,
+          "bossTitle": "Ронин",
+          "probability": 0.01
         }
       ]
     }
@@ -27657,6 +26887,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/d27451b22a77fa4deea0bcc3be28717935f02ad6b11546c6185cb05dce34a5de.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 94,
+          "bossTitle": "Кукловод",
+          "probability": 0.1
+        },
         {
           "bossId": 98,
           "bossTitle": "Ронин",
@@ -27696,6 +26931,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/ade670787a2adb6b2e41210c3d84c6019c29a351a6cfb36c0a5f0953285a1047.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 95,
+          "bossTitle": "Снорк",
+          "probability": 0.1
+        },
         {
           "bossId": 96,
           "bossTitle": "Чёрная Бетти",
@@ -27739,6 +26979,11 @@
           "bossId": 95,
           "bossTitle": "Снорк",
           "probability": 0.1
+        },
+        {
+          "bossId": 96,
+          "bossTitle": "Чёрная Бетти",
+          "probability": 0.1
         }
       ]
     }
@@ -27774,6 +27019,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/8b1597d8a65e840b4a5b077f3f7fc71b44b8be06a8730a6b816236baad91fd32.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 95,
+          "bossTitle": "Снорк",
+          "probability": 0.1
+        },
         {
           "bossId": 96,
           "bossTitle": "Чёрная Бетти",
@@ -27817,6 +27067,11 @@
           "bossId": 95,
           "bossTitle": "Снорк",
           "probability": 0.1
+        },
+        {
+          "bossId": 96,
+          "bossTitle": "Чёрная Бетти",
+          "probability": 0.1
         }
       ]
     }
@@ -27852,6 +27107,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/ca464b5531547168aae909e679285e3739d154a159c145f3b71a18d910bd9f27.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 95,
+          "bossTitle": "Снорк",
+          "probability": 0.1
+        },
         {
           "bossId": 96,
           "bossTitle": "Чёрная Бетти",
@@ -27895,6 +27155,11 @@
           "bossId": 94,
           "bossTitle": "Кукловод",
           "probability": 0.1
+        },
+        {
+          "bossId": 98,
+          "bossTitle": "Ронин",
+          "probability": 0.01
         }
       ]
     }
@@ -27930,6 +27195,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/060e1f3bf18d99c31330f49f7c7a1985b4e0b38c852a852bfad97fe43576074b.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 94,
+          "bossTitle": "Кукловод",
+          "probability": 0.1
+        },
         {
           "bossId": 98,
           "bossTitle": "Ронин",
@@ -27969,6 +27239,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/d076fa7cb641b76c842b5bfa7690baf30ff5f346c56f5ae495aef741e498807b.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 97,
+          "bossTitle": "Гарпия",
+          "probability": 0.1
+        },
         {
           "bossId": 100,
           "bossTitle": "Шива",
@@ -28012,6 +27287,11 @@
           "bossId": 97,
           "bossTitle": "Гарпия",
           "probability": 0.1
+        },
+        {
+          "bossId": 100,
+          "bossTitle": "Шива",
+          "probability": 0.1
         }
       ]
     }
@@ -28047,6 +27327,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/8ca9fa517807bd4b2dda2f892b0004d636df4a0f2acb64660044867d7c447ce8.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 97,
+          "bossTitle": "Гарпия",
+          "probability": 0.1
+        },
         {
           "bossId": 100,
           "bossTitle": "Шива",
@@ -28090,6 +27375,11 @@
           "bossId": 97,
           "bossTitle": "Гарпия",
           "probability": 0.1
+        },
+        {
+          "bossId": 100,
+          "bossTitle": "Шива",
+          "probability": 0.1
         }
       ]
     }
@@ -28125,6 +27415,11 @@
     "remoteImage": "https://cdn.remad.me/assets/sha256/a037bab3c4f71aaf324d97c0d6214c3a9beb353d2d55d38d42ba2df9cf60a26c.webp",
     "sources": {
       "bosses": [
+        {
+          "bossId": 97,
+          "bossTitle": "Гарпия",
+          "probability": 0.1
+        },
         {
           "bossId": 100,
           "bossTitle": "Шива",

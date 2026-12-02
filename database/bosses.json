@@ -9792,21 +9792,21 @@
       {
         "type": "access_cloth",
         "id": 1165,
-        "title": "Доступ: Кирка [Оружие]",
+        "title": "Доступ: Отбросы [Майка]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1199,
-        "title": "Доступ: Лансер [Оружие]",
+        "id": 1166,
+        "title": "Доступ: Тупокоп [Майка]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1193,
-        "title": "Доступ: Череподробитель [Оружие]",
+        "title": "Доступ: Тупокоп [Штаны]",
         "once": true,
         "probability": 10
       }
@@ -10452,28 +10452,28 @@
       {
         "type": "access_cloth",
         "id": 1193,
-        "title": "Доступ: Череподробитель [Оружие]",
+        "title": "Доступ: Тупокоп [Штаны]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1201,
-        "title": "Доступ: Конфета [Оружие]",
+        "id": 1194,
+        "title": "Доступ: Тупокоп [Обувь]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1203,
-        "title": "Доступ: Череп [Оружие]",
+        "id": 1196,
+        "title": "Доступ: Тупокоп [Аксессуары]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1197,
-        "title": "Доступ: Алебарда [Оружие]",
+        "title": "Доступ: Тупокоп [Маска]",
         "once": true,
         "probability": 10
       }
@@ -10631,35 +10631,35 @@
       {
         "type": "access_cloth",
         "id": 1195,
-        "title": "Доступ: Моргенштерн Greenlight Edition [Оружие]",
+        "title": "Доступ: Тупокоп [Перчатки]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1201,
-        "title": "Доступ: Конфета [Оружие]",
+        "id": 1194,
+        "title": "Доступ: Тупокоп [Обувь]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
         "id": 1197,
-        "title": "Доступ: Алебарда [Оружие]",
+        "title": "Доступ: Тупокоп [Маска]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1205,
-        "title": "Доступ: Трезубец [Оружие]",
+        "id": 1198,
+        "title": "Доступ: Тупокоп [Головной убор]",
         "once": true,
         "probability": 10
       },
       {
         "type": "access_cloth",
-        "id": 1203,
-        "title": "Доступ: Череп [Оружие]",
+        "id": 1196,
+        "title": "Доступ: Тупокоп [Аксессуары]",
         "once": true,
         "probability": 10
       },
@@ -11140,49 +11140,49 @@
       {
         "type": "access_cloth",
         "id": 1225,
-        "title": "Доступ: Ручная пила [Оружие]",
+        "title": "Доступ: Отшельник [Майка]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1231,
-        "title": "Доступ: Утка всевластия [Оружие]",
+        "title": "Доступ: Отшельник [Головной убор]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1227,
-        "title": "Доступ: Серп [Оружие]",
+        "title": "Доступ: Отшельник [Обувь]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1233,
-        "title": "Доступ: Колючий друг [Оружие]",
+        "id": 1226,
+        "title": "Доступ: Отшельник [Штаны]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1229,
-        "title": "Доступ: Убийственная курица [Оружие]",
+        "title": "Доступ: Отшельник [Аксессуары]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1235,
-        "title": "Доступ: Колесо любви [Оружие]",
+        "id": 1228,
+        "title": "Доступ: Отшельник [Перчатки]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1237,
-        "title": "Доступ: Успокоительное [Оружие]",
+        "id": 1230,
+        "title": "Доступ: Отшельник [Маска]",
         "once": true,
         "probability": 3
       }
@@ -11340,42 +11340,42 @@
       {
         "type": "access_cloth",
         "id": 1225,
-        "title": "Доступ: Ручная пила [Оружие]",
+        "title": "Доступ: Отшельник [Майка]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1233,
-        "title": "Доступ: Колючий друг [Оружие]",
+        "id": 1226,
+        "title": "Доступ: Отшельник [Штаны]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1179,
-        "title": "Доступ: Серп [Оружие]",
+        "id": 1172,
+        "title": "Доступ: Магнус Иверман [Маска]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1235,
-        "title": "Доступ: Колесо любви [Оружие]",
+        "id": 1228,
+        "title": "Доступ: Отшельник [Перчатки]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
         "id": 1229,
-        "title": "Доступ: Убийственная курица [Оружие]",
+        "title": "Доступ: Отшельник [Аксессуары]",
         "once": true,
         "probability": 3
       },
       {
         "type": "access_cloth",
-        "id": 1237,
-        "title": "Доступ: Успокоительное [Оружие]",
+        "id": 1230,
+        "title": "Доступ: Отшельник [Маска]",
         "once": true,
         "probability": 3
       },
