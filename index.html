@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QpEh+SDPkotjX7f8ABQ6QmbPvFuXWDuZXcC8WvIErxA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-vWdXoOoJ6OXFDxKsbV3KBg2u4nFJnkxLzfRgR6Sq93I='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -2871,7 +2871,7 @@
       const currencies = [
         ['currency1', 'мон.', 'монета', 'монеты', 'монет'],
         ['currency2', 'куп.', 'купюра', 'купюры', 'купюр'],
-        ['currency3', 'табл.', 'таблетка', 'таблетки', 'таблеток']
+        ['currency3', 'пил.', 'пилюля', 'пилюли', 'пилюль']
       ];
       const parts = currencies
         .filter(([key]) => price[key] > 0)
@@ -2947,7 +2947,7 @@
       { key: 'xp', label: 'Опыт', icon: 'icon_xp.png', compact: true, suffix: ' XP', color: 'var(--accent-purple)' },
       { key: 'coins', label: 'Монеты', icon: 'icon_coin.png', compact: true, probabilityKey: 'coinProbability', color: 'var(--accent-gold)' },
       { key: 'banknotes', label: 'Купюры', icon: 'icon_real.png', color: 'var(--accent-green)' },
-      { key: 'tablets', label: 'Таблетки', icon: 'icon_pill.png', compact: true, color: 'var(--accent-blue)' }
+      { key: 'tablets', label: 'Пилюли', icon: 'icon_pill.png', compact: true, color: 'var(--accent-blue)' }
     ];
 
     function getBossReward(boss, definition) {
@@ -3897,7 +3897,7 @@
           const priceStr = [
             p.currency1 ? `${p.currency1.toLocaleString()} мон.` : '',
             p.currency2 ? `${p.currency2} куп.` : '',
-            p.currency3 ? `${p.currency3.toLocaleString()} табл.` : ''
+            p.currency3 ? `${p.currency3.toLocaleString()} пил.` : ''
           ].filter(Boolean).join(', ') || 'Бесплатно';
 
           const bosses = (w.sources && w.sources.bosses) || [];
@@ -3944,7 +3944,7 @@
           const priceParts = [];
           if (p.currency1) priceParts.push(`${p.currency1.toLocaleString()} мон.`);
           if (p.currency2) priceParts.push(`${p.currency2.toLocaleString()} куп.`);
-          if (p.currency3) priceParts.push(`${p.currency3.toLocaleString()} табл.`);
+          if (p.currency3) priceParts.push(`${p.currency3.toLocaleString()} пил.`);
           const priceStr = priceParts.join(', ') || ((c.sources && c.sources.bosses && c.sources.bosses.length > 0) ? 'Выбивается с боссов' : 'Бесплатно');
           const bosses = (c.sources && c.sources.bosses) || [];
           const badgeSource = bosses.length > 0
@@ -3995,7 +3995,7 @@
           const priceParts = [];
           if (pr.currency1) priceParts.push(`${pr.currency1.toLocaleString()} мон.`);
           if (pr.currency2) priceParts.push(`${pr.currency2.toLocaleString()} куп.`);
-          if (pr.currency3) priceParts.push(`${pr.currency3.toLocaleString()} табл.`);
+          if (pr.currency3) priceParts.push(`${pr.currency3.toLocaleString()} пил.`);
           const priceStr = priceParts.join(', ') || ((p.sources && p.sources.bosses && p.sources.bosses.length > 0) ? 'Выбивается с боссов' : 'Бесплатно');
           const bosses = (p.sources && p.sources.bosses) || [];
           const badgeSource = bosses.length > 0
@@ -4039,7 +4039,7 @@
           const priceParts = [];
           if (pr.currency1) priceParts.push(`${pr.currency1.toLocaleString()} мон.`);
           if (pr.currency2) priceParts.push(`${pr.currency2.toLocaleString()} куп.`);
-          if (pr.currency3) priceParts.push(`${pr.currency3.toLocaleString()} табл.`);
+          if (pr.currency3) priceParts.push(`${pr.currency3.toLocaleString()} пил.`);
           const priceStr = priceParts.join(', ') || 'Бесплатно';
           const bosses = (t.sources && t.sources.bosses) || [];
           const badgeSource = bosses.length > 0
@@ -4181,7 +4181,7 @@
       function getCurrTitle(curr) {
         if (curr === 'currency1') return 'Монеты';
         if (curr === 'currency2') return 'Купюры';
-        if (curr === 'currency3') return 'Таблетки';
+        if (curr === 'currency3') return 'Пилюли';
         if (curr === 'boss') return 'Дроп с боссов';
         if (curr === 'free') return 'Бесплатное';
         return 'Все';
@@ -4203,7 +4203,7 @@
         const parts = [];
         if (p.currency1) parts.push(`${p.currency1.toLocaleString()} мон.`);
         if (p.currency2) parts.push(`${p.currency2.toLocaleString()} куп.`);
-        if (p.currency3) parts.push(`${p.currency3.toLocaleString()} табл.`);
+        if (p.currency3) parts.push(`${p.currency3.toLocaleString()} пил.`);
         if (parts.length > 0) return parts.join(', ');
         if (item.sources && item.sources.bosses && item.sources.bosses.length > 0) return 'Выбивается с боссов';
         return 'Бесплатно';
@@ -4220,7 +4220,7 @@
               <span>🪙 Монеты</span>
             </button>
             <button class="market-side-btn ${state.marketCurrency === 'currency3' ? 'active' : ''}" data-action="market-currency" data-value="currency3">
-              <span>💊 Таблетки</span>
+              <span>💊 Пилюли</span>
             </button>
             <button class="market-side-btn ${state.marketCurrency === 'currency2' ? 'active' : ''}" data-action="market-currency" data-value="currency2">
               <span>💵 Купюры</span>
@@ -4606,7 +4606,7 @@
         <div class="weapon-filter-ribbon">
           <button class="weapon-filter-btn ${state.weaponCurrency === 'all' ? 'active' : ''}" data-action="weapon-currency" data-value="all">Все валюты</button>
           <button class="weapon-filter-btn ${state.weaponCurrency === 'currency1' ? 'active' : ''}" data-action="weapon-currency" data-value="currency1">🪙 Монеты</button>
-          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency3' ? 'active' : ''}" data-action="weapon-currency" data-value="currency3">💊 Таблетки</button>
+          <button class="weapon-filter-btn ${state.weaponCurrency === 'currency3' ? 'active' : ''}" data-action="weapon-currency" data-value="currency3">💊 Пилюли</button>
           <button class="weapon-filter-btn ${state.weaponCurrency === 'currency2' ? 'active' : ''}" data-action="weapon-currency" data-value="currency2">💵 Купюры</button>
           <button class="weapon-filter-btn ${state.weaponCurrency === 'free' ? 'active' : ''}" data-action="weapon-currency" data-value="free">🎁 Бесплатное</button>
         </div>
@@ -4618,7 +4618,7 @@
         const priceStr = [
           p.currency1 ? `${p.currency1.toLocaleString()} мон.` : '',
           p.currency2 ? `${p.currency2} куп.` : '',
-          p.currency3 ? `${p.currency3.toLocaleString()} табл.` : ''
+          p.currency3 ? `${p.currency3.toLocaleString()} пил.` : ''
         ].filter(Boolean).join(', ') || 'Бесплатно';
 
         const bosses = (w.sources && w.sources.bosses) || [];
@@ -6059,14 +6059,14 @@
       const priceStr = [
         p.currency1 ? plural(p.currency1, 'монета', 'монеты', 'монет') : '',
         p.currency2 ? plural(p.currency2, 'купюра', 'купюры', 'купюр') : '',
-        p.currency3 ? plural(p.currency3, 'таблетка', 'таблетки', 'таблеток') : ''
+        p.currency3 ? plural(p.currency3, 'пилюля', 'пилюли', 'пилюль') : ''
       ].filter(Boolean).join(', ') || 'Бесплатно';
 
       const rp = w.rechargePrice || {};
       const rechargeStr = [
         rp.currency1 ? plural(rp.currency1, 'монета', 'монеты', 'монет') : '',
         rp.currency2 ? plural(rp.currency2, 'купюра', 'купюры', 'купюр') : '',
-        rp.currency3 ? plural(rp.currency3, 'таблетка', 'таблетки', 'таблеток') : ''
+        rp.currency3 ? plural(rp.currency3, 'пилюля', 'пилюли', 'пилюль') : ''
       ].filter(Boolean).join(', ') || 'Бесплатно / Не требует';
 
       // Upgrade section
@@ -6079,7 +6079,7 @@
         const upgradeOptions = Array.isArray(upg.options) ? upg.options : [];
         const upgradeCurrencyMeta = {
           currency1: { label: '🪙 За монеты', titleColor: 'var(--accent-gold)', valueColor: '#cbd5e1', borderColor: '#334155', unit: ['монета', 'монеты', 'монет'] },
-          currency3: { label: '💊 За таблетки', titleColor: 'var(--accent-pills)', valueColor: '#38bdf8', borderColor: '#334155', unit: ['таблетка', 'таблетки', 'таблеток'] },
+          currency3: { label: '💊 За пилюли', titleColor: 'var(--accent-pills)', valueColor: '#38bdf8', borderColor: '#334155', unit: ['пилюля', 'пилюли', 'пилюль'] },
           currency2: { label: '💵 За купюры', titleColor: 'var(--accent-green)', valueColor: '#34d399', borderColor: 'rgba(16,185,129,0.4)', unit: ['купюра', 'купюры', 'купюр'] }
         };
         const upgradeOptionsHtml = upgradeOptions.length > 0 ? `
@@ -6225,7 +6225,7 @@
       const priceStr = [
         p.currency1 ? plural(p.currency1, 'монета', 'монеты', 'монет') : '',
         p.currency2 ? plural(p.currency2, 'купюра', 'купюры', 'купюр') : '',
-        p.currency3 ? plural(p.currency3, 'таблетка', 'таблетки', 'таблеток') : ''
+        p.currency3 ? plural(p.currency3, 'пилюля', 'пилюли', 'пилюль') : ''
       ].filter(Boolean).join(', ') || 'Не продается (выбивается с боссов)';
 
 
@@ -6373,7 +6373,7 @@
       const priceStr = [
         p.currency1 ? plural(p.currency1, 'монета', 'монеты', 'монет') : '',
         p.currency2 ? plural(p.currency2, 'купюра', 'купюры', 'купюр') : '',
-        p.currency3 ? plural(p.currency3, 'таблетка', 'таблетки', 'таблеток') : ''
+        p.currency3 ? plural(p.currency3, 'пилюля', 'пилюли', 'пилюль') : ''
       ].filter(Boolean).join(', ') || 'Бесплатно / Не продается';
       const setRow = t.set
         ? `<tr><th>Комплект</th><td><strong>${escapeHtml(t.set.title)}</strong> • ${plural(t.set.itemCount, 'часть', 'части', 'частей')}</td></tr>`
