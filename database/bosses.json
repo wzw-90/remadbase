@@ -2547,13 +2547,6 @@
         "title": "Доступ: Оружие «Кухонный нож»",
         "once": true,
         "probability": 100
-      },
-      {
-        "type": "access_weapon",
-        "id": 142,
-        "title": "Доступ: Оружие «Кухонный нож»",
-        "once": true,
-        "probability": 100
       }
     ],
     "xp": 650,
@@ -2996,7 +2989,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 143,
+        "id": 109,
         "title": "Доступ: Оружие «Тесак мясника»",
         "once": true,
         "probability": 1
@@ -3712,7 +3705,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 144,
+        "id": 110,
         "title": "Доступ: Оружие «Пожарный топор»",
         "once": true,
         "probability": 1
@@ -4213,13 +4206,6 @@
         "probability": 1
       },
       {
-        "type": "access_weapon",
-        "id": 534,
-        "title": "Доступ: Оружие «Коса»",
-        "once": true,
-        "probability": 1
-      },
-      {
         "type": "access_room",
         "id": 18,
         "title": "Доступ: Палата «Пыточная»",
@@ -4374,13 +4360,6 @@
         "type": "access_cloth",
         "id": 156,
         "title": "Доступ: Кибер-костюм [Штаны]",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_weapon",
-        "id": 536,
-        "title": "Доступ: Оружие «Копьё»",
         "once": true,
         "probability": 1
       },
@@ -5045,13 +5024,6 @@
         "probability": 1
       },
       {
-        "type": "access_weapon",
-        "id": 786,
-        "title": "Доступ: Оружие «Катана»",
-        "once": true,
-        "probability": 1
-      },
-      {
         "type": "access_room",
         "id": 21,
         "title": "Доступ: Палата «Газовые камеры»",
@@ -5370,13 +5342,6 @@
       {
         "type": "access_weapon",
         "id": 787,
-        "title": "Доступ: Оружие «Костыль»",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_weapon",
-        "id": 788,
         "title": "Доступ: Оружие «Костыль»",
         "once": true,
         "probability": 1
@@ -5705,13 +5670,6 @@
         "probability": 1
       },
       {
-        "type": "access_weapon",
-        "id": 790,
-        "title": "Доступ: Оружие «Гарпун»",
-        "once": true,
-        "probability": 1
-      },
-      {
         "type": "access_room",
         "id": 23,
         "title": "Доступ: Палата «Коллектор»",
@@ -6011,13 +5969,6 @@
         "probability": 1
       },
       {
-        "type": "access_weapon",
-        "id": 1131,
-        "title": "Доступ: Оружие «Телефон»",
-        "once": true,
-        "probability": 1
-      },
-      {
         "type": "access_cloth",
         "id": 1572,
         "title": "Доступ: Супермен [Майка]",
@@ -6122,13 +6073,6 @@
       {
         "type": "access_weapon",
         "id": 1124,
-        "title": "Доступ: Оружие «Рукоять»",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_weapon",
-        "id": 1125,
         "title": "Доступ: Оружие «Рукоять»",
         "once": true,
         "probability": 1
@@ -6671,13 +6615,6 @@
         "probability": 1
       },
       {
-        "type": "access_weapon",
-        "id": 986,
-        "title": "Доступ: Оружие «Деревянный крест»",
-        "once": true,
-        "probability": 1
-      },
-      {
         "type": "access_room",
         "id": 31,
         "title": "Доступ: Палата «Кладбище»",
@@ -6739,21 +6676,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1202,
-        "title": "Доступ: Оружие «Конфета»",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_weapon",
         "id": 1144,
-        "title": "Доступ: Оружие «Люминесцентная лампа»",
-        "once": true,
-        "probability": 1
-      },
-      {
-        "type": "access_weapon",
-        "id": 1148,
         "title": "Доступ: Оружие «Люминесцентная лампа»",
         "once": true,
         "probability": 1
@@ -6838,13 +6761,6 @@
         "title": "Доступ: Оружие «Трость»",
         "once": true,
         "probability": 25
-      },
-      {
-        "type": "access_weapon",
-        "id": 1127,
-        "title": "Доступ: Оружие «Трость»",
-        "once": true,
-        "probability": 25
       }
     ],
     "xp": 1600,
@@ -6909,13 +6825,6 @@
       {
         "type": "access_weapon",
         "id": 1134,
-        "title": "Доступ: Оружие «Спинной хребет»",
-        "once": true,
-        "probability": 25
-      },
-      {
-        "type": "access_weapon",
-        "id": 1135,
         "title": "Доступ: Оружие «Спинной хребет»",
         "once": true,
         "probability": 25
@@ -7010,21 +6919,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1222,
-        "title": "Доступ: Оружие «Хирургическая пила»",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_weapon",
         "id": 1223,
-        "title": "Доступ: Оружие «Вилка»",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_weapon",
-        "id": 1224,
         "title": "Доступ: Оружие «Вилка»",
         "once": true,
         "probability": 1.5
@@ -7038,21 +6933,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1226,
-        "title": "Доступ: Оружие «Ручная пила»",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_weapon",
         "id": 1227,
-        "title": "Доступ: Оружие «Серп»",
-        "once": true,
-        "probability": 1.5
-      },
-      {
-        "type": "access_weapon",
-        "id": 1228,
         "title": "Доступ: Оружие «Серп»",
         "once": true,
         "probability": 1.5
@@ -7656,7 +7537,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1002,
+        "id": 1001,
         "title": "Доступ: Оружие «Посох»",
         "once": true,
         "probability": 5
@@ -8789,13 +8670,6 @@
         "probability": 1
       },
       {
-        "type": "access_weapon",
-        "id": 962,
-        "title": "Доступ: Оружие «Секатор»",
-        "once": true,
-        "probability": 1
-      },
-      {
         "type": "access_room",
         "id": 27,
         "title": "Доступ: Палата «Парадная»",
@@ -9758,13 +9632,6 @@
         "probability": 1
       },
       {
-        "type": "access_weapon",
-        "id": 964,
-        "title": "Доступ: Оружие «Отбойный молоток»",
-        "once": true,
-        "probability": 1
-      },
-      {
         "type": "access_room",
         "id": 30,
         "title": "Доступ: Палата «Красный угол»",
@@ -10102,13 +9969,6 @@
         "probability": 10
       },
       {
-        "type": "access_weapon",
-        "id": 1146,
-        "title": "Доступ: Оружие «Акустика»",
-        "once": true,
-        "probability": 10
-      },
-      {
         "type": "access_room",
         "id": 34,
         "title": "Доступ: Палата «Переход»",
@@ -10274,13 +10134,6 @@
         "probability": 10
       },
       {
-        "type": "access_weapon",
-        "id": 1150,
-        "title": "Доступ: Оружие «Басуха»",
-        "once": true,
-        "probability": 10
-      },
-      {
         "type": "access_room",
         "id": 36,
         "title": "Доступ: Палата «Катакомбы»",
@@ -10437,13 +10290,6 @@
         "title": "Мутаген S-6",
         "count": 1,
         "probability": 25
-      },
-      {
-        "type": "access_weapon",
-        "id": 1147,
-        "title": "Доступ: Оружие «Батарея»",
-        "once": true,
-        "probability": 10
       },
       {
         "type": "access_weapon",
@@ -11855,13 +11701,6 @@
         "title": "Доступ: Оружие «Матумба»",
         "once": true,
         "probability": 3
-      },
-      {
-        "type": "access_weapon",
-        "id": 1164,
-        "title": "Доступ: Оружие «Матумба»",
-        "once": true,
-        "probability": 3
       }
     ],
     "xp": 2170,
@@ -12217,13 +12056,6 @@
       {
         "type": "access_weapon",
         "id": 1167,
-        "title": "Доступ: Оружие «Шприц»",
-        "once": true,
-        "probability": 3
-      },
-      {
-        "type": "access_weapon",
-        "id": 1168,
         "title": "Доступ: Оружие «Шприц»",
         "once": true,
         "probability": 3
@@ -12917,13 +12749,6 @@
         "probability": 3
       },
       {
-        "type": "access_weapon",
-        "id": 1176,
-        "title": "Доступ: Оружие «Газовый баллон»",
-        "once": true,
-        "probability": 3
-      },
-      {
         "type": "access_room",
         "id": 42,
         "title": "Доступ: Палата «Камера профессора»",
@@ -13585,7 +13410,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1186,
+        "id": 1185,
         "title": "Доступ: Оружие «Плеть»",
         "once": true,
         "probability": 1
@@ -13936,7 +13761,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1188,
+        "id": 1187,
         "title": "Доступ: Оружие «Коловорот»",
         "once": true,
         "probability": 1
@@ -15476,13 +15301,6 @@
         "probability": 0.1
       },
       {
-        "type": "access_weapon",
-        "id": 1204,
-        "title": "Доступ: Оружие «Череп»",
-        "once": true,
-        "probability": 0.1
-      },
-      {
         "type": "access_room",
         "id": 55,
         "title": "Доступ: Палата «Келья»",
@@ -15649,7 +15467,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1206,
+        "id": 1205,
         "title": "Доступ: Оружие «Трезубец»",
         "once": true,
         "probability": 0.1
@@ -15866,13 +15684,6 @@
       {
         "type": "access_weapon",
         "id": 1207,
-        "title": "Доступ: Оружие «Световой меч»",
-        "once": true,
-        "probability": 0.001
-      },
-      {
-        "type": "access_weapon",
-        "id": 1208,
         "title": "Доступ: Оружие «Световой меч»",
         "once": true,
         "probability": 0.001
@@ -16163,13 +15974,6 @@
         "title": "Доступ: Оружие «Убийственная курица»",
         "once": true,
         "probability": 0.01
-      },
-      {
-        "type": "access_weapon",
-        "id": 1230,
-        "title": "Доступ: Оружие «Убийственная курица»",
-        "once": true,
-        "probability": 0.01
       }
     ],
     "xp": 40000,
@@ -16213,13 +16017,6 @@
       {
         "type": "access_weapon",
         "id": 1231,
-        "title": "Доступ: Оружие «Утка всевластия»",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_weapon",
-        "id": 1232,
         "title": "Доступ: Оружие «Утка всевластия»",
         "once": true,
         "probability": 0.01
@@ -16430,21 +16227,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1234,
-        "title": "Доступ: Оружие «Колючий друг»",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_weapon",
         "id": 1235,
-        "title": "Доступ: Оружие «Колесо любви»",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_weapon",
-        "id": 1236,
         "title": "Доступ: Оружие «Колесо любви»",
         "once": true,
         "probability": 0.01
@@ -16458,21 +16241,7 @@
       },
       {
         "type": "access_weapon",
-        "id": 1238,
-        "title": "Доступ: Оружие «Успокоительное»",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_weapon",
         "id": 1239,
-        "title": "Доступ: Оружие «Лошадка»",
-        "once": true,
-        "probability": 0.01
-      },
-      {
-        "type": "access_weapon",
-        "id": 1240,
         "title": "Доступ: Оружие «Лошадка»",
         "once": true,
         "probability": 0.01
