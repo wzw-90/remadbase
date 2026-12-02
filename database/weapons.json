@@ -244,7 +244,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -359,7 +384,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -497,7 +547,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -542,7 +617,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -848,7 +948,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -914,7 +1039,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1104,7 +1254,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1403,7 +1578,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -1470,7 +1670,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -1531,7 +1756,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1581,7 +1831,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1631,7 +1906,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1681,7 +1981,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1801,7 +2126,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1851,7 +2201,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -1902,7 +2277,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -1964,7 +2364,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -2031,7 +2456,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -2092,7 +2542,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -2142,7 +2617,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -2257,7 +2757,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -2308,7 +2833,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -2370,7 +2920,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -2426,7 +3001,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -2471,7 +3071,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -2527,7 +3152,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 1100,
+          "probability": 35.6435643564,
+          "chance": "35.64%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 150,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 9,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -2594,7 +3244,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -2645,7 +3320,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -2878,7 +3578,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -2929,7 +3654,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -2996,7 +3746,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3136,7 +3911,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3203,7 +4003,32 @@
           "count": 2
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3264,7 +4089,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -3320,7 +4170,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3387,7 +4262,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3454,7 +4354,32 @@
           "count": 2
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3521,7 +4446,32 @@
           "count": 2
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3588,7 +4538,32 @@
           "count": 2
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -3649,7 +4624,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -3699,7 +4699,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -3749,7 +4774,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -3799,7 +4849,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -3849,7 +4924,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -3905,7 +5005,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -3966,7 +5091,32 @@
           "count": 2
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4022,7 +5172,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -4078,7 +5253,32 @@
           "count": 3
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4129,7 +5329,32 @@
           "count": 3
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4179,7 +5404,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4235,7 +5485,32 @@
           "count": 2
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -4301,7 +5576,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4356,7 +5656,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4411,7 +5736,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4466,7 +5816,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4527,7 +5902,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -4609,7 +6009,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -4691,7 +6116,32 @@
           "count": 10
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 99999,
+          "probability": 5.9405940594,
+          "chance": "5.94%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 10,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4752,7 +6202,32 @@
           "count": 10
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 99999,
+          "probability": 5.9405940594,
+          "chance": "5.94%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 10,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4813,7 +6288,32 @@
           "count": 10
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 99999,
+          "probability": 5.9405940594,
+          "chance": "5.94%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 10,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -4960,7 +6460,32 @@
           "count": 10
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 99999,
+          "probability": 5.9405940594,
+          "chance": "5.94%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 10,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -5021,7 +6546,32 @@
           "count": 10
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 99999,
+          "probability": 5.9405940594,
+          "chance": "5.94%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 10,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -5082,7 +6632,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5154,7 +6729,24 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5226,7 +6818,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5308,7 +6925,32 @@
           "count": 10
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 99999,
+          "probability": 5.9405940594,
+          "chance": "5.94%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 10,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5374,7 +7016,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -5429,7 +7096,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -5484,7 +7176,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -5539,7 +7256,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -5594,7 +7336,32 @@
           "count": 1
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [],
@@ -5655,7 +7422,32 @@
           "count": 16
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5727,7 +7519,32 @@
           "count": 16
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5799,7 +7616,32 @@
           "count": 16
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5871,7 +7713,32 @@
           "count": 16
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 3333,
+          "probability": 10.8910891089,
+          "chance": "10.89%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 345,
+          "probability": 55.4455445545,
+          "chance": "55.45%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 11,
+          "probability": 100,
+          "chance": "100%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -5943,7 +7810,32 @@
           "count": 100
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 999999,
+          "probability": 1.9801980198,
+          "chance": "1.98%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 100,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -6015,7 +7907,32 @@
           "count": 100
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 999999,
+          "probability": 5.9405940594,
+          "chance": "5.94%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 100,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -6087,7 +8004,32 @@
           "count": 100
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 999999,
+          "probability": 1.9801980198,
+          "chance": "1.98%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 100,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -6159,7 +8101,32 @@
           "count": 100
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 999999,
+          "probability": 1.9801980198,
+          "chance": "1.98%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 100,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -6231,7 +8198,32 @@
           "count": 100
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 999999,
+          "probability": 1.9801980198,
+          "chance": "1.98%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 100,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
@@ -6303,7 +8295,32 @@
           "count": 100
         }
       ],
-      "options": []
+      "options": [
+        {
+          "currency": "currency1",
+          "name": "Монеты",
+          "price": 999999,
+          "probability": 1.9801980198,
+          "chance": "1.98%",
+          "label": "🪙 За монеты"
+        },
+        {
+          "currency": "currency3",
+          "name": "Таблетки",
+          "price": 10000,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💊 За таблетки"
+        },
+        {
+          "currency": "currency2",
+          "name": "Купюры",
+          "price": 100,
+          "probability": 90.099009901,
+          "chance": "90.1%",
+          "label": "💵 За купюры"
+        }
+      ]
     },
     "sources": {
       "bosses": [
