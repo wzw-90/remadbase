@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WTksXAb/hSclH/kgEn5NZqE1mQCjtDqA9/UTMnNweY4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-LMmnt9OEhvmEuieQ3VHGWnXAWXHChVANpON8clwo7Jo='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -5288,6 +5288,7 @@
       if (res && res.active) {
         const cur = res.active;
         const diffScore = cur.after.totalScore - cur.before.totalScore;
+        const diffStam = cur.after.stamina - cur.before.stamina;
         const diffMad = cur.after.madness - cur.before.madness;
         const diffAgg = cur.after.aggression - cur.before.aggression;
         const diffFury = cur.after.fury - cur.before.fury;
@@ -5305,6 +5306,7 @@
           }
           return null;
         };
+        const gameStamBonus = getBonus(getStatSource('stamina'));
         const gameMadBonus = getBonus(getStatSource('madness'));
         const gameAggBonus = getBonus(getStatSource('aggression'));
         const gameFuryBonus = getBonus(getStatSource('fury'));
@@ -5337,7 +5339,7 @@
                   <span class="calc-stat-diff ${diffMad >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diffMad >= 0 ? '+' + diffMad : diffMad}</span>
                 </div>
                 <div style="font-size:0.72rem;color:#94a3b8;line-height:1.3;">
-                  Мутагены серий I, X, S, W
+                  Мутагены серий A, Z, X, W
                   ${gameMadBonus != null ? `<br><span style="color:#cbd5e1;">Бонус в игре: +${(gameMadBonus + diffMad).toLocaleString()} (было +${gameMadBonus.toLocaleString()})</span>` : ''}
                 </div>
               </div>
@@ -5351,22 +5353,22 @@
                   <span class="calc-stat-diff ${diffAgg >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diffAgg >= 0 ? '+' + diffAgg : diffAgg}</span>
                 </div>
                 <div style="font-size:0.72rem;color:#94a3b8;line-height:1.3;">
-                  Мутагены серий A, Z, X, W
+                  Мутагены серий F, Z, S, W
                   ${gameAggBonus != null ? `<br><span style="color:#cbd5e1;">Бонус в игре: +${(gameAggBonus + diffAgg).toLocaleString()} (было +${gameAggBonus.toLocaleString()})</span>` : ''}
                 </div>
               </div>
 
-              <!-- Ярость -->
-              <div class="calc-stat-box" style="border-color:#a855f7;background:rgba(168,85,247,0.05);">
-                <div class="calc-stat-title" style="color:#c084fc;">💀 Ярость (от мутагенов)</div>
+              <!-- Выносливость -->
+              <div class="calc-stat-box" style="border-color:#10b981;background:rgba(16,185,129,0.05);">
+                <div class="calc-stat-title" style="color:#34d399;">🛡️ Выносливость (от мутагенов)</div>
                 <div class="calc-stat-val-row">
-                  <span class="calc-stat-num" style="color:#c084fc;">${cur.after.fury}</span>
-                  <span style="font-size:0.8rem;color:#94a3b8;">(было ${cur.before.fury})</span>
-                  <span class="calc-stat-diff ${diffFury >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diffFury >= 0 ? '+' + diffFury : diffFury}</span>
+                  <span class="calc-stat-num" style="color:#34d399;">${cur.after.stamina}</span>
+                  <span style="font-size:0.8rem;color:#94a3b8;">(было ${cur.before.stamina})</span>
+                  <span class="calc-stat-diff ${diffStam >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diffStam >= 0 ? '+' + diffStam : diffStam}</span>
                 </div>
                 <div style="font-size:0.72rem;color:#94a3b8;line-height:1.3;">
-                  Мутагены серий F, Z, S, W
-                  ${gameFuryBonus != null ? `<br><span style="color:#cbd5e1;">Бонус в игре: +${(gameFuryBonus + diffFury).toLocaleString()} (было +${gameFuryBonus.toLocaleString()})</span>` : ''}
+                  Мутагены серий I, X, S, W
+                  ${gameStamBonus != null ? `<br><span style="color:#cbd5e1;">Бонус в игре: +${(gameStamBonus + diffStam).toLocaleString()} (было +${gameStamBonus.toLocaleString()})</span>` : ''}
                 </div>
               </div>
 
@@ -5454,6 +5456,7 @@
                           id: it.id,
                           title: it.title,
                           count: 0,
+                          stamina: it.stamina || 0,
                           madness: it.madness || 0,
                           aggression: it.aggression || 0,
                           fury: it.fury || 0,
@@ -5464,7 +5467,7 @@
                     });
                     const list = Object.values(grouped).sort((a, b) => {
                       if (b.count !== a.count) return b.count - a.count;
-                      return (b.madness + b.aggression + b.fury) - (a.madness + a.aggression + a.fury);
+                      return (b.madness + b.aggression + b.stamina + b.fury) - (a.madness + a.aggression + a.stamina + a.fury);
                     });
                     return list.map(g => {
                       const totalSocket = g.count * g.socketCost;
@@ -5478,6 +5481,7 @@
                             <div style="font-size:0.75rem;color:#94a3b8;display:flex;gap:0.5rem;align-items:center;">
                               ${g.madness > 0 ? `<span style="color:#f87171;font-weight:600;">Б: +${g.madness}</span>` : ''}
                               ${g.aggression > 0 ? `<span style="color:#fb923c;font-weight:600;">А: +${g.aggression}</span>` : ''}
+                              ${g.stamina > 0 ? `<span style="color:#34d399;font-weight:600;">В: +${g.stamina}</span>` : ''}
                               ${g.fury > 0 ? `<span style="color:#c084fc;font-weight:600;">Я: +${g.fury}</span>` : ''}
                             </div>
                           </div>
@@ -5607,7 +5611,7 @@
                     <span class="calc-opt-tag calc-opt-tag-green">Максимальный прирост</span>
                   </div>
                   <div class="calc-opt-desc">
-                    Извлечь мутагены обратно в инвентарь. Количество доступных мутагенов <strong>увеличится</strong> для крафта топовых серий (Z-14, W-14). Извлечение каждого мутагена стоит пилюли 💊 (согласно каталогу цен).
+                    Извлечь мутагены обратно в инвентарь. Количество доступных мутагенов <strong>увеличится</strong> для крафта топовых серий (Z, W). Извлечение каждого мутагена стоит пилюли 💊 (согласно каталогу цен).
                   </div>
                 </div>
 
@@ -5625,7 +5629,7 @@
 
             <div>
               <button class="calc-btn calc-btn-primary" style="padding:0.65rem 1.4rem;font-size:0.88rem;width:100%;justify-content:center;" data-action="calculate">
-                ⚡ Рассчитать оптимизацию (Безумие, Агрессия, Ярость)
+                ⚡ Рассчитать оптимизацию (Безумие, Агрессия, Выносливость)
               </button>
             </div>
           </div>
