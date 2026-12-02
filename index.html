@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-swMa4ZgROKWwuRRKB2Eevksd3cLei5gArV0O8VtobTA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-QpEh+SDPkotjX7f8ABQ6QmbPvFuXWDuZXcC8WvIErxA='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://remad.me; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>База знаний «Безумие» (Remad.me)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -4945,22 +4945,33 @@
       };
 
       const seriesList = ['A', 'F', 'Z', 'W', 'X', 'S', 'I'];
-      const synthCandidates = [];
-      for (let s of seriesList) {
-        if (!seriesLevels[s]) continue;
-        for (let lvl = 1; lvl < 20; lvl++) {
+      const planChainSynthesis = (curInv, s, targetLvl) => {
+        if (!seriesLevels[s] || !seriesLevels[s][targetLvl]) return null;
+        let need = 5;
+        const rawSteps = [];
+        for (let lvl = targetLvl - 1; lvl >= 1; lvl--) {
           const cEnc = seriesLevels[s][lvl];
           const nEnc = seriesLevels[s][lvl + 1];
-          if (!cEnc || !nEnc) continue;
-          synthCandidates.push({
+          if (!cEnc || !nEnc) return null;
+          const have = curInv[cEnc.id] || 0;
+          const useDirect = Math.min(have, need);
+          const missing = need - useDirect;
+          const cost = (nEnc.price && nEnc.price.currency3) != null ? nEnc.price.currency3 : 0;
+          rawSteps.push({
+            lvl,
             cid: cEnc.id,
             nid: nEnc.id,
-            lvl,
+            crafts: need / 5,
             desc: `Синтез: 5 шт. «${cEnc.title}» ➔ 1 шт. «${nEnc.title}»`,
-            cost: (nEnc.price && nEnc.price.currency3) != null ? nEnc.price.currency3 : 0
+            cost,
           });
+          if (missing === 0) {
+            return rawSteps.reverse();
+          }
+          need = missing * 5;
         }
-      }
+        return null;
+      };
 
       const exCandidates = [];
       (exchanges || []).forEach(ex => {
@@ -4969,43 +4980,46 @@
         const drops = ex.drops || [];
         const inStr = rec.map(r => `${r.count}x ${encMap[r.id] ? encMap[r.id].title : r.id}`).join(' + ');
         const outStr = drops.map(d => `${d.count}x ${encMap[d.id] ? encMap[d.id].title : d.id}`).join(' + ');
-        const createsHybrid = drops.some(d => {
-          const title = encMap[d.id] ? encMap[d.id].title : '';
-          return title.includes('Z-') || title.includes('W-');
-        });
         exCandidates.push({
           rec,
           drops,
-          createsHybrid,
           desc: `Обмен в Лаборатории (вкладка «Обмен»): ${inStr} ➔ ${outStr}`,
           cost: (ex.price && ex.price.currency3) != null ? ex.price.currency3 : 50
         });
       });
 
       let iteration = 0;
-      while (iteration < 200) {
+      while (iteration < 1000) {
         iteration++;
         const currScore = fastEvalStats(inv).totalScore;
 
         let bestAction = null;
-        let bestDelta = -999999;
+        let bestDelta = 0;
 
-        // 1. Candidate standard syntheses (5 -> 1)
-        for (let i = 0; i < synthCandidates.length; i++) {
-          const sc = synthCandidates[i];
-          if ((inv[sc.cid] || 0) >= 5) {
-            inv[sc.cid] -= 5;
-            inv[sc.nid] = (inv[sc.nid] || 0) + 1;
+        // 1. Candidate single-step and cascading syntheses (5 -> 1)
+        for (let s of seriesList) {
+          if (!seriesLevels[s]) continue;
+          for (let targetLvl = 2; targetLvl <= 20; targetLvl++) {
+            const chain = planChainSynthesis(inv, s, targetLvl);
+            if (!chain) continue;
+
+            for (const step of chain) {
+              inv[step.cid] -= step.crafts * 5;
+              inv[step.nid] = (inv[step.nid] || 0) + step.crafts;
+            }
             const testEv = fastEvalStats(inv);
             const delta = testEv.totalScore - currScore;
             const okMin = meetsMinStats(testEv);
-            inv[sc.cid] += 5;
-            inv[sc.nid] -= 1;
+            for (let k = chain.length - 1; k >= 0; k--) {
+              const step = chain[k];
+              inv[step.cid] += step.crafts * 5;
+              inv[step.nid] -= step.crafts;
+            }
 
             if (!okMin) continue;
             if (delta > bestDelta) {
               bestDelta = delta;
-              bestAction = { kind: 'synth', ref: sc, delta };
+              bestAction = { kind: 'chain', chain, delta };
             }
           }
         }
@@ -5023,27 +5037,27 @@
             for (let j = 0; j < ex.drops.length; j++) inv[ex.drops[j].id] -= ex.drops[j].count;
 
             if (!okMin) continue;
-            if (numSlots != null) {
-              const effectiveDelta = delta + (ex.createsHybrid && delta >= 0 ? 0.01 : 0);
-              if (effectiveDelta > 0 && effectiveDelta > bestDelta) {
-                bestDelta = effectiveDelta;
-                bestAction = { kind: 'ex', ref: ex, delta };
-              }
-            } else {
-              if (delta >= 0 && delta > bestDelta) {
-                bestDelta = delta;
-                bestAction = { kind: 'ex', ref: ex, delta };
-              }
+            if (delta > 0 && delta > bestDelta) {
+              bestDelta = delta;
+              bestAction = { kind: 'ex', ref: ex, delta };
             }
           }
         }
 
         if (bestAction && bestDelta > 0) {
-          if (bestAction.kind === 'synth') {
-            const sc = bestAction.ref;
-            inv[sc.cid] -= 5;
-            inv[sc.nid] = (inv[sc.nid] || 0) + 1;
-            steps.push({ type: 'synthesis', desc: sc.desc, delta: bestAction.delta, cost: sc.cost });
+          if (bestAction.kind === 'chain') {
+            bestAction.chain.forEach((step, idx) => {
+              inv[step.cid] -= step.crafts * 5;
+              inv[step.nid] = (inv[step.nid] || 0) + step.crafts;
+              for (let c = 0; c < step.crafts; c++) {
+                steps.push({
+                  type: 'synthesis',
+                  desc: step.desc,
+                  delta: idx === bestAction.chain.length - 1 && c === 0 ? bestAction.delta : 0,
+                  cost: step.cost,
+                });
+              }
+            });
           } else {
             const ex = bestAction.ref;
             for (let j = 0; j < ex.rec.length; j++) inv[ex.rec[j].id] -= ex.rec[j].count;
@@ -5126,18 +5140,15 @@
 
       function evaluateMode(modeType) {
         let pool = Object.assign({}, userInv);
-        let extractionCost = 0;
-        const extractedCounts = {};
+        const equippedCounts = {};
+        occupiedSlots.forEach(eq => {
+          equippedCounts[eq.enchantId] = (equippedCounts[eq.enchantId] || 0) + 1;
+        });
 
-        // В режиме извлечения достаем мутагены ТОЛЬКО из занятых слотов
+        // В режиме извлечения учитываем надетые мутагены в общем пуле, но потом вычитаем только реально затронутые
         if (modeType === 'extract' && occupiedSlots.length > 0) {
-          occupiedSlots.forEach(eq => {
-            const eid = eq.enchantId;
-            pool[eid] = (pool[eid] || 0) + 1;
-            extractedCounts[eid] = (extractedCounts[eid] || 0) + 1;
-            const enc = encMap[eid];
-            const p = (enc && enc.price && enc.price.currency3 != null) ? enc.price.currency3 : 0;
-            extractionCost += p;
+          Object.entries(equippedCounts).forEach(([eid, cnt]) => {
+            pool[eid] = (pool[eid] || 0) + cnt;
           });
         }
 
@@ -5152,13 +5163,49 @@
         const opt = runMutagenOptimization(pool, enchants, exchanges, numSlots, minStats);
         const afterEval = evaluateMutagenInventory(opt.optimizedInv, enchants, numSlots);
 
+        const afterCounts = {};
+        afterEval.equipped.forEach(it => {
+          afterCounts[it.id] = (afterCounts[it.id] || 0) + 1;
+        });
+
+        const keptCounts = {};
+        if (numSlots != null) {
+          Object.keys(equippedCounts).forEach(eid => {
+            keptCounts[eid] = Math.min(equippedCounts[eid] || 0, afterCounts[eid] || 0);
+          });
+        }
+
+        const extractedCounts = {};
+        let totalExtractedCount = 0;
+        let extractionCost = 0;
+        if (modeType === 'extract' && occupiedSlots.length > 0) {
+          Object.entries(equippedCounts).forEach(([eid, cnt]) => {
+            const needExtract = cnt - (keptCounts[eid] || 0);
+            if (needExtract > 0) {
+              extractedCounts[eid] = needExtract;
+              totalExtractedCount += needExtract;
+              const enc = encMap[eid];
+              const p = (enc && enc.price && enc.price.currency3 != null) ? enc.price.currency3 : 0;
+              extractionCost += needExtract * p;
+            }
+          });
+        }
+
         const totalSynthesisCost = opt.steps.reduce((acc, s) => acc + (s.totalCost || 0), 0);
-        // Стоимость установки каждого нового рекомендованного мутагена по его цене
-        const totalSocketCost = (numSlots != null) ? afterEval.equipped.reduce((sum, it) => {
-          const e = encMap[it.id];
-          const cost = (e && e.price && e.price.currency3 != null) ? e.price.currency3 : 1;
-          return sum + cost;
-        }, 0) : 0;
+        // Стоимость установки только новых мутагенов (те, что остались в слотах, не переставляются)
+        let totalInsertedCount = 0;
+        let totalSocketCost = 0;
+        if (numSlots != null) {
+          Object.entries(afterCounts).forEach(([eid, cnt]) => {
+            const needInsert = cnt - (keptCounts[eid] || 0);
+            if (needInsert > 0) {
+              totalInsertedCount += needInsert;
+              const e = encMap[eid];
+              const cost = (e && e.price && e.price.currency3 != null) ? e.price.currency3 : 1;
+              totalSocketCost += needInsert * cost;
+            }
+          });
+        }
         const grandTotalCost = totalSynthesisCost + totalSocketCost + extractionCost;
 
         return {
@@ -5166,6 +5213,8 @@
           pool,
           extractionCost,
           extractedCounts,
+          totalExtractedCount,
+          totalInsertedCount,
           before: beforeEval,
           after: afterEval,
           steps: opt.steps,
@@ -5315,6 +5364,28 @@
         const extPlan = res.extractPlan;
         const repPlan = res.replacePlan;
 
+        const renderCalcStatBox = ({ icon, title, borderColor, bgColor, titleColor, numColor, before, after, diff, gameBonus, seriesText }) => {
+          const hasGameBonus = gameBonus != null;
+          const mainAfter = hasGameBonus ? `+${(gameBonus + diff).toLocaleString()}` : after;
+          const mainBefore = hasGameBonus ? `+${gameBonus.toLocaleString()}` : before;
+          const subMutagens = hasGameBonus
+            ? `<br><span style="color:#cbd5e1;">От мутагенов: ${after.toLocaleString()} (было ${before.toLocaleString()})</span>`
+            : '';
+          return `
+            <div class="calc-stat-box" style="border-color:${borderColor};background:${bgColor};">
+              <div class="calc-stat-title" style="color:${titleColor};">${icon} ${title} (${hasGameBonus ? 'общий бонус' : 'от мутагенов'})</div>
+              <div class="calc-stat-val-row">
+                <span class="calc-stat-num"${numColor ? ` style="color:${numColor};"` : ''}>${mainAfter}</span>
+                <span style="font-size:0.8rem;color:#94a3b8;">(было ${mainBefore})</span>
+                <span class="calc-stat-diff ${diff >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diff >= 0 ? '+' + diff : diff}</span>
+              </div>
+              <div style="font-size:0.72rem;color:#94a3b8;line-height:1.3;">
+                Мутагены серий ${seriesText}${subMutagens}
+              </div>
+            </div>
+          `;
+        };
+
         resultsHtml = `
           <div id="calc-results" class="calc-card" style="border-color:#38bdf8;background:linear-gradient(180deg, #111827 0%, #0c101a 100%);">
             <div style="font-family:var(--font-header);font-size:1.1rem;font-weight:700;color:#fff;margin-bottom:0.75rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem;">
@@ -5330,47 +5401,18 @@
             </div>
 
             <div class="calc-stats-grid">
-              <!-- Безумие -->
-              <div class="calc-stat-box" style="border-color:#e53935;background:rgba(229,57,53,0.05);">
-                <div class="calc-stat-title" style="color:#f87171;">🧠 Безумие (от мутагенов)</div>
-                <div class="calc-stat-val-row">
-                  <span class="calc-stat-num">${cur.after.madness}</span>
-                  <span style="font-size:0.8rem;color:#94a3b8;">(было ${cur.before.madness})</span>
-                  <span class="calc-stat-diff ${diffMad >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diffMad >= 0 ? '+' + diffMad : diffMad}</span>
-                </div>
-                <div style="font-size:0.72rem;color:#94a3b8;line-height:1.3;">
-                  Мутагены серий I, X, S, W
-                  ${gameMadBonus != null ? `<br><span style="color:#cbd5e1;">Бонус в игре: +${(gameMadBonus + diffMad).toLocaleString()} (было +${gameMadBonus.toLocaleString()})</span>` : ''}
-                </div>
-              </div>
-
-              <!-- Агрессия -->
-              <div class="calc-stat-box" style="border-color:#f97316;background:rgba(249,115,22,0.05);">
-                <div class="calc-stat-title" style="color:#fb923c;">⚔️ Агрессия (от мутагенов)</div>
-                <div class="calc-stat-val-row">
-                  <span class="calc-stat-num">${cur.after.aggression}</span>
-                  <span style="font-size:0.8rem;color:#94a3b8;">(было ${cur.before.aggression})</span>
-                  <span class="calc-stat-diff ${diffAgg >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diffAgg >= 0 ? '+' + diffAgg : diffAgg}</span>
-                </div>
-                <div style="font-size:0.72rem;color:#94a3b8;line-height:1.3;">
-                  Мутагены серий A, Z, X, W
-                  ${gameAggBonus != null ? `<br><span style="color:#cbd5e1;">Бонус в игре: +${(gameAggBonus + diffAgg).toLocaleString()} (было +${gameAggBonus.toLocaleString()})</span>` : ''}
-                </div>
-              </div>
-
-              <!-- Ярость -->
-              <div class="calc-stat-box" style="border-color:#a855f7;background:rgba(168,85,247,0.05);">
-                <div class="calc-stat-title" style="color:#c084fc;">💀 Ярость (от мутагенов)</div>
-                <div class="calc-stat-val-row">
-                  <span class="calc-stat-num" style="color:#c084fc;">${cur.after.fury}</span>
-                  <span style="font-size:0.8rem;color:#94a3b8;">(было ${cur.before.fury})</span>
-                  <span class="calc-stat-diff ${diffFury >= 0 ? 'calc-diff-pos' : 'calc-diff-zero'}">${diffFury >= 0 ? '+' + diffFury : diffFury}</span>
-                </div>
-                <div style="font-size:0.72rem;color:#94a3b8;line-height:1.3;">
-                  Мутагены серий F, Z, S, W
-                  ${gameFuryBonus != null ? `<br><span style="color:#cbd5e1;">Бонус в игре: +${(gameFuryBonus + diffFury).toLocaleString()} (было +${gameFuryBonus.toLocaleString()})</span>` : ''}
-                </div>
-              </div>
+              ${renderCalcStatBox({
+                icon: '🧠', title: 'Безумие', borderColor: '#e53935', bgColor: 'rgba(229,57,53,0.05)', titleColor: '#f87171',
+                before: cur.before.madness, after: cur.after.madness, diff: diffMad, gameBonus: gameMadBonus, seriesText: 'I, X, S, W'
+              })}
+              ${renderCalcStatBox({
+                icon: '⚔️', title: 'Агрессия', borderColor: '#f97316', bgColor: 'rgba(249,115,22,0.05)', titleColor: '#fb923c',
+                before: cur.before.aggression, after: cur.after.aggression, diff: diffAgg, gameBonus: gameAggBonus, seriesText: 'A, Z, X, W'
+              })}
+              ${renderCalcStatBox({
+                icon: '💀', title: 'Ярость', borderColor: '#a855f7', bgColor: 'rgba(168,85,247,0.05)', titleColor: '#c084fc', numColor: '#c084fc',
+                before: cur.before.fury, after: cur.after.fury, diff: diffFury, gameBonus: gameFuryBonus, seriesText: 'F, Z, S, W'
+              })}
 
               <!-- Полная стоимость в пилюлях -->
               <div class="calc-stat-box" style="border-color:#eab308;background:rgba(234,179,8,0.06);">
@@ -5382,7 +5424,7 @@
                 <div style="font-size:0.73rem;color:#94a3b8;margin-top:4px;line-height:1.35;">
                   • Синтез и обмен: <strong style="color:#fde047;">${(cur.totalSynthesisCost || 0).toLocaleString()} 💊</strong><br>
                   • Извлечение старых: <strong style="${cur.extractionCost > 0 ? 'color:#c084fc;' : 'color:#4ade80;'}">${cur.extractionCost > 0 ? (cur.extractionCost.toLocaleString() + ' 💊') : '0 💊 (со сгоранием)'}</strong><br>
-                  ${mode === 'slots' ? `• Установка в слоты (${cur.after.equipped.length} шт.): <strong style="color:#fde047;">${(cur.totalSocketCost || 0).toLocaleString()} 💊</strong> (по цене уровня каждого)<br>` : ''}
+                  ${mode === 'slots' ? `• Установка новых в слоты (${cur.totalInsertedCount != null ? cur.totalInsertedCount : cur.after.equipped.length} шт.): <strong style="color:#fde047;">${(cur.totalSocketCost || 0).toLocaleString()} 💊</strong> (остальные остаются на месте)<br>` : ''}
                 </div>
               </div>
             </div>
@@ -5396,11 +5438,20 @@
                 </span>
               </div>
 
-              ${isExtract && occupiedSlots.length > 0 ? `
-                <div style="background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.3);border-radius:4px;padding:0.6rem 0.8rem;margin-bottom:0.6rem;font-size:0.8rem;color:#e9d5ff;">
-                  <strong>Шаг 0 (Извлечение):</strong> Перейдите во вкладку «Извлечение» в Лаборатории и извлеките <strong>${occupiedSlots.length} шт.</strong> мутагенов из ваших вещей. Стоимость извлечения составит <strong>${cur.extractionCost} 💊</strong>. После этого мутагены попадут в инвентарь и будут использованы для синтеза более сильных мутагенов:
-                </div>
-              ` : ''}
+              ${isExtract && occupiedSlots.length > 0 ? (() => {
+                const extEntries = Object.entries(cur.extractedCounts || {}).filter(([, c]) => c > 0);
+                const extCount = cur.totalExtractedCount != null ? cur.totalExtractedCount : occupiedSlots.length;
+                const extDetails = extEntries.map(([eid, c]) => `${(encMap[eid] && encMap[eid].title) || ('#' + eid)} — ${c} шт.`).join(', ');
+                return extCount > 0 ? `
+                  <div style="background:rgba(168,85,247,0.1);border:1px solid rgba(168,85,247,0.3);border-radius:4px;padding:0.6rem 0.8rem;margin-bottom:0.6rem;font-size:0.8rem;color:#e9d5ff;">
+                    <strong>Шаг 0 (Извлечение):</strong> Перейдите во вкладку «Извлечение» в Лаборатории и извлеките <strong>${extCount} шт.</strong> мутагенов из ваших вещей${extDetails ? ` (${extDetails})` : ''}. Стоимость извлечения составит <strong>${cur.extractionCost.toLocaleString()} 💊</strong>. Остальные мутагены остаются в слотах.
+                  </div>
+                ` : `
+                  <div style="background:rgba(168,85,247,0.08);border:1px solid rgba(168,85,247,0.25);border-radius:4px;padding:0.6rem 0.8rem;margin-bottom:0.6rem;font-size:0.8rem;color:#e9d5ff;">
+                    <strong>Шаг 0 (Извлечение):</strong> Извлекать ничего не нужно — все уже установленные мутагены остаются в своих слотах (<strong>0 💊</strong>).
+                  </div>
+                `;
+              })() : ''}
 
               ${!isExtract && occupiedSlots.length > 0 ? `
                 <div style="background:rgba(249,115,22,0.1);border:1px solid rgba(249,115,22,0.3);border-radius:4px;padding:0.6rem 0.8rem;margin-bottom:0.6rem;font-size:0.8rem;color:#fed7aa;">
